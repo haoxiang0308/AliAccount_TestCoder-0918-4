@@ -1,1 +1,8 @@
-(sample_text.txt is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Executables
+find_max
+
+# Temporary files
+*.tmp
+*.txt
+```
