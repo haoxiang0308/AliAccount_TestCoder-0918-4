@@ -2,9 +2,34 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.ali
-*.adb
+*.out
 
-# Executables
-parallel_task
+# Editors
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
