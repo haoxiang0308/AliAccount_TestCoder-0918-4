@@ -1,33 +1,3 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(lambda_function_success.py and uattql41lh.py are Python source files, which should not be ignored according to rule 7, and there are no build artifacts, dependencies, or temp files in the changes)
 
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-build/
-dist/
-target/
-```
+(empty — output nothing)
