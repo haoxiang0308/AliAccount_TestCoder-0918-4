@@ -1,22 +1,4 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-
-# Dependencies
-lib/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# Temporary docker-compose files
+docker-compose-*.yml
 ```
