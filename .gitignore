@@ -1,35 +1,5 @@
+(service-config.yaml is a source/config file, so no ignores needed)
+
+```yaml
+
 ```
-# Compiled and build artifacts
-*.beam
-*.ez
-ebin/
-_build/
-
-# Dependencies
-deps/
-mix.lock
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-cover/
-.coverage
-```
-elixir.zip
