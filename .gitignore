@@ -1,3 +1,37 @@
-(postgres_connect_12345.py is a source file, so no .gitignore content is needed)
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
 
-(empty - output nothing)
+# Dependencies
+cpan/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.bak
+*.old
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
