@@ -1,15 +1,12 @@
 ```
-#Generated rules based on detected file changes
-#Proto files are source code - not ignored
+# Compiled and build artifacts
+*.o
+*.ali
+parallel_print
+random_*.adb
 
-#If there are compiled artifacts from proto files, add relevant patterns
-*.pb.go
-*.py
-*.java
-*.class
-*.js
-*.ts
-
-#Keep original detection of proto files as source
-!*.proto
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 ```
