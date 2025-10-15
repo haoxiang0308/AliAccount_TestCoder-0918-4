@@ -1,3 +1,37 @@
-(server_config.json is a config file, so it should not be ignored)
+```
+# Build artifacts and generated files
+*.json
+dist/
+build/
+target/
 
-(empty)
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS files
+.DS_Store
+Thumbs.db
+```
