@@ -1,29 +1,33 @@
 ```
-# VBA specific
-*.frx
-*.ctl
-*.vbw
-*.cache
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Office files
-*.tmp
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
 *.log
-*.bak
 
-# Environment
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
-*.swp
-*.swo
+*.pyc
+__pycache__/
 
-# Temp files
-*.tmp
-*.temp
-Thumbs.db
-.DS_Store
+# Build/dist directories
+dist/
+build/
 ```
