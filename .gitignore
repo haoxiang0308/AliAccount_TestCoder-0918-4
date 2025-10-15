@@ -2,19 +2,13 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.class
-*.pyc
-__pycache__/
-*.swiftmodule
-*.swiftdoc
+*.hi
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
+.cabal-sandbox/
+dist/
+dist-newstyle/
+.cabal/
 
 # Logs and temp files
 *.log
@@ -28,14 +22,4 @@ venv/
 # System files
 .DS_Store
 Thumbs.db
-
-# Build directories
-build/
-dist/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
 ```
