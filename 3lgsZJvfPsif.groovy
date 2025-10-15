@@ -7,3 +7,9 @@ def items = ['apple', 'banana', 'cherry', 'date', 'elderberry']
 items.each { item ->
     println item
 }
+
+// Alternative approach using for loop
+println "\nUsing for loop:"
+for (item in items) {
+    println item
+}
