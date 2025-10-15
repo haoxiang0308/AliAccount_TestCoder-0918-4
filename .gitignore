@@ -1,32 +1,7 @@
 ```
-# Elixir specific ignores
-*.beam
-*.ez
-ebin/
-_build/
-cover/
-erl_crash.dump
-
-# Dependencies
-deps/
-node_modules/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+sort_array
 ```
