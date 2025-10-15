@@ -1,1 +1,28 @@
-Nothing should be ignored based on the provided file changes. The added file 'add_numbers_859999.lua' is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.class
+*.dex
+*.so
+*.aar
+
+# Dependencies
+.gradle/
+build/
+app/build/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local configuration
+local.properties
+```
