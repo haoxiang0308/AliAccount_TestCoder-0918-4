@@ -1,8 +1,4 @@
 ```
-# Executables
-find_max
-
-# Temporary files
-*.tmp
-*.txt
+# API response files
+api_response_*.json
 ```
