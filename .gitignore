@@ -1,14 +1,16 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-ebin/
 *.o
 *.obj
+*.hi
+*.chi
+*.chs
 
 # Dependencies
-deps/
-_build/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+.stack-work/
 
 # Logs and temp files
 *.log
@@ -19,7 +21,8 @@ _build/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
