@@ -1,3 +1,11 @@
-(server_config.json is a config file, so it should not be ignored)
-
-(empty)
+```
+# R plots and output files
+Rplots.pdf
+*.r
+*.R
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+```
