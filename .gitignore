@@ -1,1 +1,4 @@
-(thrift file is a source file, no build artifacts or temp files in the changes, so output nothing)
+```
+# Generated files
+even_numbers_*.json
+```
