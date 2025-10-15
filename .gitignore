@@ -1,31 +1,28 @@
 ```
-# Build artifacts and generated files
-*.js.map
-*.min.js
-dist/
-build/
-coverage/
-htmlcov/
-.nyc_output/
+# Configuration and temporary files
+*.ini
+*.txt
+!*.ini
+!*.txt
 
-# Dependencies
-node_modules/
+# Temp files
+temp_*
 
-# Environment files
-.env
-.env.local
-.env.
+# Environment and config files
+*.env
+*.env.local
+*.env.*
 
-# Editor/IDE files
-.vscode/
-.idea/
+# Backup and temp files
+*.tmp
+*.bak
 *.swp
 *.swo
-*.tmp
 
-# Logs
+# Log files
 *.log
 
-# Generated output files
-output_*.json
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
