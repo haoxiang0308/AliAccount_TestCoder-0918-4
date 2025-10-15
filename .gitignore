@@ -1,4 +1,9 @@
 ```
-# Build system
-Makefile_8f7d8ab1
+#Temp files
+*.tmp
+temp_filename.txt
+
+#PHP specific
+*.php~
+*.php.bak
 ```
