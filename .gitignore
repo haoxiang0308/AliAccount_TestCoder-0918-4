@@ -1,8 +1,28 @@
 ```
-# Configuration and task files
-*.yml
-*.yaml
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Ansible specific
-ansible_task_copy_file.yml
+# Generated code
+gen-py/
+
+# Dependencies
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
 ```
