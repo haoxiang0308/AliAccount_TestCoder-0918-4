@@ -1,14 +1,36 @@
 ```
-# Elixir compiled files
-*.beam
-
-# Temporary compilation files
-*.ex~
-
-# Build artifacts
-_build/
-ebin/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
 # Dependencies
+lib/
 deps/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
