@@ -1,0 +1,30 @@
+/* CSS styles for a button with shadow effect */
+.shadow-button {
+  background-color: #4CAF50; /* Green background */
+  border: none; /* Remove borders */
+  color: white; /* White text */
+  padding: 15px 32px; /* Some padding */
+  text-align: center; /* Center the text */
+  text-decoration: none; /* Remove underline */
+  display: inline-block; /* Make it appear inline */
+  font-size: 16px; /* Increase font size */
+  margin: 4px 2px; /* Add some margin */
+  cursor: pointer; /* Add pointer cursor on hover */
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); /* Add shadow */
+  transition: all 0.3s ease; /* Smooth transition for hover effect */
+  border-radius: 4px; /* Slightly rounded corners */
+}
+
+/* Hover effect for the button */
+.shadow-button:hover {
+  background-color: #45a049; /* Darker green on hover */
+  box-shadow: 0 6px 12px 0 rgba(0,0,0,0.3); /* Deeper shadow on hover */
+  transform: translateY(-2px); /* Slight lift effect on hover */
+}
+
+/* Active effect for the button */
+.shadow-button:active {
+  background-color: #3d8b40; /* Even darker green when clicked */
+  box-shadow: 0 2px 4px 0 rgba(0,0,0,0.2); /* Reduced shadow when clicked */
+  transform: translateY(0); /* Return to original position when clicked */
+}
