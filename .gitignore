@@ -1,52 +1,35 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
+# Zig build artifacts and tools
+zig-*/
+zig-cache/
+zig-out/
+
+# Dependencies and build directories
 build/
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
+dist/
 target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-htmlcov/
-.coverage
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
-*.swo
+*.temp
+*.log
 
-# Environment
+# Environment files
 .env
 .env.local
 .env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# OS-specific files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-
-# Common compressed files
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -69,4 +52,5 @@ coverage/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
 ```
