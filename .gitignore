@@ -1,3 +1,31 @@
-(server_config.json is a config file, so it should not be ignored)
+```
+# Build artifacts and generated files
+*.js.map
+*.min.js
+dist/
+build/
+coverage/
+htmlcov/
+.nyc_output/
 
-(empty)
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Generated output files
+output_*.json
+```
