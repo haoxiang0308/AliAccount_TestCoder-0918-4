@@ -1,0 +1,3 @@
+this is a sample text file
+this file contains some sample words
+words are repeated like this this and sample sample
