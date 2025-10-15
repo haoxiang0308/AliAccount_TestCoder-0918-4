@@ -1,37 +1,20 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.d
-*.o
-*.a
-*.dylib
-*.so
-*.bundle
-
-# Dependencies
-Packages/
-.build/
-DerivedData/
-
-# Logs and temp files
+# Jenkins artifacts
+*.xml
 *.log
 *.tmp
-*.swp
 
-# Environment
+# Environment and temporary files
 .env
 .env.local
-.env.
+*.tmp
+*.log
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# macOS
+# OS generated files
 .DS_Store
+Thumbs.db
 ```
