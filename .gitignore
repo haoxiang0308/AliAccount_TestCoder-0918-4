@@ -1,34 +1,14 @@
 ```bash
-# Temporary shell scripts
+# Temporary and backup scripts
+*.sh.swp
 *.sh~
-
-# Logs and temp files
 *.tmp
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
 
 # Backup files
 *~
 *.bak
 *.backup
 
-# OS generated files
-.DS_Store
-Thumbs.db
-```
-
-Wait, let me reconsider. The added files are shell scripts (.sh files) which are source code, not build artifacts or temporary files. Looking at the file names `generate_random_memory_script.sh`, `memory_check.sh`, and `memory_check_1760530120_197.sh` - these appear to be actual shell scripts that should be version controlled, not ignored.
-
-Since only source code files (.sh) were added and no build artifacts, dependencies, or temp files were detected, the output should be empty.
-
-```bash
-
+# Logs
+*.log
 ```
