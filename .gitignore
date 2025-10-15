@@ -1,28 +1,25 @@
 ```
-# Configuration and temporary files
-*.ini
-*.txt
-!*.ini
-!*.txt
+# Compiled and build artifacts
+*.beam
+*.app
+ebin/
+*.o
+*.obj
 
-# Temp files
-temp_*
+# Dependencies
+deps/
+_build/
 
-# Environment and config files
-*.env
-*.env.local
-*.env.*
-
-# Backup and temp files
-*.tmp
-*.bak
-*.swp
-*.swo
-
-# Log files
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# OS generated files
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
 ```
