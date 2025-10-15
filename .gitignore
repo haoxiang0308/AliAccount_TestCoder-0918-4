@@ -1,21 +1,12 @@
 ```
-# Lua build artifacts and dependencies
-*.luac
-?.lua
-?.luac
-luac.out
+# Shell script backups/temps
+*.sh.swp
+*.sh~
 
-# Environment and temp files
-.env
-.env.local
+# Temp files
 *.tmp
+*.temp
+
+# Logs
 *.log
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
