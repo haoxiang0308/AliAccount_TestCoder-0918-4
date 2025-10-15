@@ -1,12 +1,29 @@
 ```
-# Shell script backups/temps
-*.sh.swp
-*.sh~
+# Compiled files
+*.class
 
-# Temp files
-*.tmp
-*.temp
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+build/
+dist/
+target/
 ```
