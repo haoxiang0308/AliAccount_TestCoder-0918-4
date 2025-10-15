@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added file `grades_1760527803.lua` is a source code file that should be tracked in version control.
+```
+#Generated rules based on detected file changes
+#Proto files are source code - not ignored
+
+#If there are compiled artifacts from proto files, add relevant patterns
+*.pb.go
+*.py
+*.java
+*.class
+*.js
+*.ts
+
+#Keep original detection of proto files as source
+!*.proto
+```
