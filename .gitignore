@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes. The added file 'add_numbers_859999.lua' is a source code file that should be tracked in version control.
+```
+# JSON files that appear to be temporary/api response files
+*.json
+
+# Preserve the specific JSON files that were added
+!7ibYtsOa46Lt.json
+!api_response.json
+```
