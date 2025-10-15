@@ -1,20 +1,23 @@
 ```
-# Jenkins artifacts
-*.xml
+# Compiled and build artifacts
+*.js
+dist/
+build/
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Environment and temporary files
+# Environment
 .env
 .env.local
-*.tmp
-*.log
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
