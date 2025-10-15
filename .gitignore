@@ -1,1 +1,36 @@
-Nothing should be ignored since the added file '3lgsZJvfPsif.groovy' is a source code file (.groovy extension) and there are no build artifacts, dependencies, or temporary files in the changes.
+```fsharp
+# F# specific
+*.fsproj.user
+*.fsi
+*.fsx
+*.fsscript
+*.fsxproj.user
+
+# Build artifacts
+bin/
+obj/
+out/
+dist/
+
+# Dependencies
+.paket/
+packages/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+```
