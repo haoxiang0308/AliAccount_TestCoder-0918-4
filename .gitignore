@@ -1,3 +1,29 @@
-(server_config.json is a config file, so it should not be ignored)
+```
+# VBA specific
+*.frx
+*.ctl
+*.vbw
+*.cache
 
-(empty)
+# Office files
+*.tmp
+*.log
+*.bak
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp files
+*.tmp
+*.temp
+Thumbs.db
+.DS_Store
+```
