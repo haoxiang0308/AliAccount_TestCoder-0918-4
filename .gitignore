@@ -1,29 +1,35 @@
 ```
 # Compiled and build artifacts
-*.mex*
+*.class
 *.o
 *.obj
-*.dll
+*.out
+*.jar
+*.war
+*.ear
 *.so
-*.a
-*.lib
-*.dylib
+*.dll
 *.exe
 
 # Dependencies
-octave-workspace/
-__pycache__/
-*.octave-workspace
+lib/
+target/
+.libs/
+.libs/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# Scala specific
+*.tasty
+*.scala_*_*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
 
 # System files
 .DS_Store
