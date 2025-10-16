@@ -1,14 +1,1 @@
-```
-# Elixir compiled files
-*.beam
-
-# Temporary compilation files
-*.ex~
-
-# Build artifacts
-_build/
-ebin/
-
-# Dependencies
-deps/
-```
+(empty)
