@@ -1,31 +1,22 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
+# Prolog related
+*.pl~
 
-# Dependencies
-Pods/
-Carthage/
-DerivedData/
-build/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Environment
-.env
-.env.local
-.env.*
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# macOS
+# System files
 .DS_Store
+Thumbs.db
 ```
