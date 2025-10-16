@@ -1,10 +1,17 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
+*.ex
+*.o
+*.obj
+*.out
 
 # Dependencies
-lib/
+.venv/
+venv/
+node_modules/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
@@ -19,4 +26,8 @@ lib/
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
