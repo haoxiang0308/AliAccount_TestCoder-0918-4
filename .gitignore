@@ -1,1 +1,13 @@
-Nothing should be ignored since the added file '6veAOxyipR.jl' is a Julia source code file (.jl extension) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Assembly files build artifacts
+*.o
+*.obj
+*.out
+
+# Temp files
+*.tmp
+*.swp
+
+# Logs
+*.log
+```
