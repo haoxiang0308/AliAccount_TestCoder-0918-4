@@ -1,56 +1,52 @@
 ```
-# Configuration files
-*.yaml
-*.yml
-
-# Kubernetes related
-*k8s*
-*.kubeconfig
-
-# Temporary and backup files
-*.tmp
-*.backup
-*.bak
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Build artifacts
-dist/
-build/
-target/
-*.out
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
 *.exe
 *.dll
 *.so
 *.a
+*.out
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-__pycache__/
-*.egg-info/
-.Python
-.pytest_cache/
+venv/
+node_modules/
+dist/
+build/
+target/
+.gradle/
 .mypy_cache/
+.pytest_cache/
 
-# Compression files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
 *.zip
 *.gz
 *.tar
