@@ -1,35 +1,3 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.ez
-ebin/
-_build/
-
-# Dependencies
-deps/
-mix.lock
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-cover/
-.coverage
+todo-list-component-8492.jsx
 ```
-elixir.zip
