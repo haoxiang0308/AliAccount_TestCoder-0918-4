@@ -1,10 +1,47 @@
 ```
-# Compiled and build artifacts
+# Compiled files
+*.mex*
 *.o
 *.obj
-*.ali
-*.adb
+*.dll
+*.so
+*.a
+*.lib
 
-# Executables
-parallel_task
+# MATLAB/Simulink specific
+*.fig
+*.mat
+*.mexw64
+*.mexa64
+*.mexmaci64
+*.p
+slprj/
+sldv_report.*
+
+# Dependencies
+lib/
+libs/
+dependencies/
+
+# Build outputs
+build/
+dist/
+target/
+out/
+
+# Logs
+*.log
+*.lst
+
+# Temp files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*
 ```
