@@ -1,33 +1,11 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
-
-# Dependencies
-.venv/
-venv/
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
 
-# Editors
-.vscode/
-.idea/
+# Kubernetes manifests (if generated)
+*.yaml
+*.yml
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# Logs
+*.log
 ```
