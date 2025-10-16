@@ -1,42 +1,51 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.ENV
-.pytest_cache/
-.mypy_cache/
-.coverage
-htmlcov/
-
-# Generated files
-*.log
-*.tmp
-*.swp
-*.swo
-
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Configuration files that might contain sensitive data
+*.toml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Editor/IDE files
 .vscode/
 .idea/
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
 
-# Build and distribution
-dist/
-build/
-*.egg-info/
+# Coverage reports
+coverage/
+htmlcov/
 .coverage
 
 # Compressed files
