@@ -1,1 +1,9 @@
-(matrix_mult_ba9efade.py is a source file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Temporary shell scripts
+*.sh.swp
+*.sh~
+*.tmp
+
+# Logs
+*.log
+```
