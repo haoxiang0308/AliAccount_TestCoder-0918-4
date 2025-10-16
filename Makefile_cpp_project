@@ -1,0 +1,39 @@
+# Makefile for C++ project with build, test, and clean targets
+
+# Compiler and flags
+CXX = g++
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+TARGET = my_program
+SOURCES = $(wildcard *.cpp)
+OBJECTS = $(SOURCES:.cpp=.o)
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+	@echo "Build completed successfully!"
+
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $(TARGET)
+	@echo "Linking complete!"
+
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+	@echo "Compiled $<"
+
+# Test target
+test: build
+	@echo "Running tests..."
+	# Add your test commands here
+	# For example: ./$(TARGET) --run-tests
+	./$(TARGET)
+	@echo "Tests completed!"
+
+# Clean target
+clean:
+	rm -f $(OBJECTS) $(TARGET)
+	@echo "Clean completed!"
+
+# Phony targets
+.PHONY: all build test clean
