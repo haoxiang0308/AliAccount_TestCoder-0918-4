@@ -1,95 +1,37 @@
 ```
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.groovy.class
-*.classfile
-
 # Dependencies
-.gradle/
-build/
-target/
-out/
+node_modules/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.iml
-*.iws
-*.ipr
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
 
-# Python (if Python files detected)
+# Build artifacts
+dist/
+build/
+target/
+
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.pytest_cache/
-.mypy_cache/
-
-# Node.js (if Node.js files detected)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-
-# Java/Maven (if Java files detected)
-*.class
-*.jar
-*.war
-*.ear
-target/
-!.factorypath
-*.launch
-.classpath
-.project
-.settings/
-bin/
-gen-idea/
-*.iws
-*.ipr
-*.iml
-out/
-
-# C/C++ (if C/C++ files detected)
-*.o
-*.obj
 *.so
-*.a
-*.dll
-*.exe
-*.out
-*.dSYM/
-*.dylib
+*.egg-info/
 
-# Archives
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -112,23 +54,4 @@ out/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.directory
-*.nib
-*~
-.DS_Store?
-.Trashes
-.Spotlight-V100
-.VolumeIcon.icns
-.com.apple.timemachine.donotpresent
-.AppleDouble
-.LSOverride
-.DocumentRevisions-V100
-.FBCIndex
-.SavedApplicationState
 ```
