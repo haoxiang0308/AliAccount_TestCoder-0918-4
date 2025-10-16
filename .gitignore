@@ -1,35 +1,29 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.ez
-ebin/
-_build/
+*.class
+*.jar
+*.war
+*.scalac
+*.sbt
 
 # Dependencies
-deps/
-mix.lock
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
+lib_managed/
+project/project/
+target/
 
 # Editors
-.vscode/
 .idea/
-*.swp
-*.swo
+.vscode/
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Coverage
-cover/
-.coverage
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
-elixir.zip
