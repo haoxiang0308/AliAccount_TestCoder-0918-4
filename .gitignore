@@ -1,12 +1,32 @@
 ```
-# Compiled and build artifacts
+# R-specific compiled files
+*.rds
+*.RData
+*.rda
+*.so
 *.o
-*.ali
-parallel_print
-random_*.adb
 
-# Logs and temp files
-*.log
+# Dependencies and packages
+.Rprofile
+.Renviron
+packrat/
+renv/
+
+# Temporary files
 *.tmp
-*.swp
+*.temp
+*~
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.Rproj.user/
+.Rhistory
+.DS_Store
 ```
