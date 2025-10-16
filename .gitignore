@@ -1,18 +1,23 @@
-```
+```crystal
 # Compiled and build artifacts
-*.m
 *.o
 *.obj
 *.out
+*.so
+*.dll
+*.exe
 
 # Dependencies
-.julia/
-.zig-cache/
+lib/
+deps/
+.crystal/
+.sass-cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -22,6 +27,13 @@
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # System files
 .DS_Store
