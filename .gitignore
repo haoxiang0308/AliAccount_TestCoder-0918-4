@@ -1,67 +1,23 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Kubernetes/YAML deployment files
+*.yaml
+*.yml
 
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution
-dist/
-build/
-target/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Go specific
-*.a
-*.exe
-*.dll
-*.so
-*.dylib
-*.test
-*.prof
-
-# Node.js
+# If this is a Node.js project (based on the deployment file name)
 node_modules/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Virtual environments
-venv/
-.venv/
-env/
-.venv.bak/
-env.bak/
+# Environment and config
+.env
+.env.local
+*.env.*
 
-# IDE
+# Logs
+*.log
+
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
@@ -69,63 +25,5 @@ env.bak/
 
 # OS generated files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
-
-# Testing
-*.log
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pytest
-.pytest_cache/
-
-# Gradle
-.gradle/
-build/
-
-# Temporary files
-*.tmp
-*.temp
-*~
-```
-
-Wait, let me reconsider. The added files are only Go source files (.go), which are source code and should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
-
-```
-
 ```
