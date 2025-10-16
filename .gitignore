@@ -1,13 +1,13 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+.venv/
+venv/
 
 # Logs and temp files
 *.log
@@ -17,10 +17,9 @@ vendor/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-
 ```
