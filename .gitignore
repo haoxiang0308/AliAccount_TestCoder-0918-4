@@ -1,36 +1,38 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Compiled Python files
+*.pyc
 __pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
 
-# Logs and temp files
+# Django specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.db
 *.log
-*.tmp
-*.swp
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Dependencies
+venv/
+.venv/
+env/
+.ENV/
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+```
+
+Wait, let me reconsider. The added files are just Python source files (`django_view.py`, `view_63o55vnm.py`), which are source code files. There are no build artifacts, dependency directories, or temporary files in the change list that would require adding ignore rules.
+
+```
+
 ```
