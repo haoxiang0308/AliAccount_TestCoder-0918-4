@@ -1,14 +1,37 @@
 ```
-# VBA specific ignores
-*.vba~
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
 
-# Backup files
-*~
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.exe
 
-# Temporary files
-*.tmp
-*.temp
+# Dependencies
+lib/
+library/
+.packrat/
+renv/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.Rhistory
+.RData
+.Rproj.user/
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
