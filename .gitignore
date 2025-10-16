@@ -1,3 +1,17 @@
-(postgres_connect_12345.py is a source file, so no .gitignore content is needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-(empty - output nothing)
+# Assembly related
+*.s
+*.asm
+
+# Temp files
+*.tmp
+*.swp
+
+# Logs
+*.log
+```
