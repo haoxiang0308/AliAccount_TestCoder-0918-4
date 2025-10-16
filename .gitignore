@@ -1,39 +1,18 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Executables
+find_max
 
-# Dependencies
-pip-wheel-metadata/
-.tox/
-.eggs/
-
-# Logs
+# Logs and temp files
+*.tmp
 *.log
 
-# Temporary files
-*.tmp
-*.swp
-*~
-
-# Coverage reports
-.coverage
-htmlcov/
-.coverage.*
-
-# Pytest cache
-.pytest_cache/
-
-# Mypy cache
-.mypy_cache/
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
+# Results/output files
+*.txt
+!README.md
+!*.md
 ```
