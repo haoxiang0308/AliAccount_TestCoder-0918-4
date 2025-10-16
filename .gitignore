@@ -1,68 +1,9 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.exe
+# Configuration files
+*.env
+*.env.local
+*.env.*
 
-# Dependencies
-build/
-dist/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nox/
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Julia
-julia-*/
-
-# Zig
-zig*/
-
-# Gradle
-.gradle/
-
-# Target
-target/
-
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
-
+# Docker
+docker-compose-*.yml
 ```
