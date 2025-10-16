@@ -1,21 +1,10 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# Script files
+*.sh
 
-#Temp files
+# Temp files
 *.tmp
-*.swp
-*.swo
 
-#Logs
+# Logs
 *.log
-
-#Environment
-.env
-.env.local
-*.env.*
-
-#Editors
-.vscode/
-.idea/
 ```
