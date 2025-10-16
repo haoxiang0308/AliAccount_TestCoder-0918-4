@@ -1,10 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
-*.adb
-
-# Executables
-parallel_task
-```
+Nothing should be ignored in this case. The added files are PHP source files (.php), which are source code files that should be tracked in version control. There are no build artifacts, dependency directories, temporary files, or other items that need to be ignored based on the provided file changes.
