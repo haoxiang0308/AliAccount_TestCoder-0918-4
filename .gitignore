@@ -1,21 +1,14 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# VBA specific ignores
+*.vba~
 
-#Temp files
+# Backup files
+*~
+
+# Temporary files
 *.tmp
-*.swp
-*.swo
+*.temp
 
-#Logs
+# Logs
 *.log
-
-#Environment
-.env
-.env.local
-*.env.*
-
-#Editors
-.vscode/
-.idea/
 ```
