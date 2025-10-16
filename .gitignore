@@ -1,45 +1,59 @@
 ```
-# Ruby specific
-*.gem
-*.rbc
-coverage/
-InstalledFiles
-pkg/
-*.lock
-*.tmp
-*.timing
-.rspec
-Guardfile
-.rspec_status
-spec/reports/
-test/reports/
+# Compiled and build artifacts
+*.obj
+*.exe
+*.dll
 *.so
-*.bundle
-lib/bundler/man/
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.o
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.pip/
+.tox/
+dist/
+build/
+target/
+.gradle/
+.cargo/
+.cmake/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.~*
 
 # Environment
 .env
 .env.local
 .env.*
+.envrc
 
-# Logs
-*.log
-.log
-
-# Temp files
-*.tmp
-*.temp
-*~
-.DS_Store
-Thumbs.db
-
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
 
-# Dependencies
-vendor/bundle/
-.bundle/
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Build directories (common in C++/Unreal projects)
+Binaries/
+Intermediate/
+Saved/
 ```
