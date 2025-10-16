@@ -1,11 +1,8 @@
 ```
-# Swap result files
-swap_result_*.txt
+# Configuration and Ansible files
+*.yml
+*.yaml
 
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
+# Preserve original rule
 *.log
 ```
