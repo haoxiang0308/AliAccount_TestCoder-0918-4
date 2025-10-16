@@ -1,22 +1,15 @@
 ```
-# Environment and config files
-*.env
-*.env.local
-*.env.*
-
-# Logs and temporary files
+# LaTeX build artifacts
+*.aux
 *.log
-*.tmp
-*.swp
-
-# JSON files that might be temporary/config
-*.json
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
