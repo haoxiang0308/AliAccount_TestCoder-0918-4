@@ -1,17 +1,8 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
 *.out
-
-# Dependencies
-.venv/
-venv/
-.env
-.env.local
-*.env.*
 
 # Logs and temp files
 *.log
@@ -21,13 +12,4 @@ venv/
 # Editors
 .vscode/
 .idea/
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
 ```
