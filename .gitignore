@@ -1,41 +1,4 @@
 ```
-# Thrift generated files
-*.thrift.g
-*.thrift.c
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.java
-*.thrift.rb
-*.thrift.php
-*.thrift.go
-*.thrift.perl
-*.thrift.cpp
-*.thrift.st
-*.thrift.csharp
-*.thrift.swift
-*.thrift.d
-*.thrift.js
-*.thrift.py
-*.thrift.rb
-*.thrift.php
-*.thrift.go
-*.thrift.perl
-*.thrift.cpp
-*.thrift.st
-*.thrift.csharp
-*.thrift.swift
-*.thrift.d
-
-# Backup files
-*.bak
-*~
-
-# Temporary files
-*.tmp
-*.temp
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Configuration files
+*.hcl
 ```
