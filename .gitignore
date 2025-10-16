@@ -1,15 +1,18 @@
 ```
 # Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
+*.tsbuildinfo
+*.js
+*.js.map
+*.d.ts
 
 # Dependencies
-Pods/
-Carthage/
-.swiftlint.yml
-DerivedData/
+node_modules/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Logs and temp files
 *.log
@@ -18,17 +21,10 @@ DerivedData/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# iOS specific
-*.ipa
-*.app
-*.xcworkspace
-xcuserdata/
+# Coverage and test
+coverage/
+.nyc_output/
+.jest/
 ```
