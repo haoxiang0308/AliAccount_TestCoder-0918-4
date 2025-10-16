@@ -1,22 +1,8 @@
 ```
-# Temporary files
+# JSON files that might be temporary/api responses
+*.json
+
+# Temp files
 *.tmp
-*.sh.swp
-*.sh.swo
-
-# Shell script temp files
-*.sh~
-
-# Environment and config
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Backup files
-*~
-*.bak
-*.backup
+*.temp
 ```
