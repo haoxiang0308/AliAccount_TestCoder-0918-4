@@ -1,16 +1,10 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Dependencies
-lib/
-libs/
-jars/
-
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
@@ -19,21 +13,14 @@ jars/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
-
-# Build directories
-build/
-target/
-dist/
-out/
 
 # Python specific
 __pycache__/
@@ -41,33 +28,29 @@ __pycache__/
 *.pyo
 *.pyd
 .Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nox/
-.pytest_cache/
-.mypy_cache/
+*.so
+*.egg-info/
+.eggs/
 
-# Node.js specific
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
+# Build artifacts
 dist/
 build/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
 
-# Java specific
-*.class
-*.jar
-*.war
-*.ear
-.DS_Store
-Thumbs.db
+# Dependencies
+node_modules/
+.venv/
+venv/
+.env/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip
