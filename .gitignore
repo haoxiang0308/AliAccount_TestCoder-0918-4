@@ -1,10 +1,20 @@
 ```
-# Jenkins-related files
-Jenkinsfile
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.pl~
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
@@ -15,29 +25,10 @@ Jenkinsfile
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
+# Perl-specific
+*.al
+blib/
+*x*
+pm_to_blib
 *.out
-
-# System files
-.DS_Store
-Thumbs.db
 ```
