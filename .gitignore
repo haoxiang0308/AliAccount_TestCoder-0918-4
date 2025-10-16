@@ -1,41 +1,41 @@
 ```
-# Thrift generated files
-*.thrift.g
-*.thrift.c
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.java
-*.thrift.rb
-*.thrift.php
-*.thrift.go
-*.thrift.perl
-*.thrift.cpp
-*.thrift.st
-*.thrift.csharp
-*.thrift.swift
-*.thrift.d
-*.thrift.js
-*.thrift.py
-*.thrift.rb
-*.thrift.php
-*.thrift.go
-*.thrift.perl
-*.thrift.cpp
-*.thrift.st
-*.thrift.csharp
-*.thrift.swift
-*.thrift.d
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.out
 
-# Backup files
-*.bak
-*~
+# Dependencies
+matlab/
+MATLAB/
+__pycache__/
+.venv/
+venv/
+node_modules/
 
-# Temporary files
+# Logs and temp files
+*.log
 *.tmp
-*.temp
+*.swp
 
-# OS generated files
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# System files
 .DS_Store
 Thumbs.db
 ```
