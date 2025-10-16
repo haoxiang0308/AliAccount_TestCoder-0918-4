@@ -1,4 +1,52 @@
 ```
-# No build artifacts, dependencies, or temporary files detected
-# Only source/config files present
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.bin
+*.hex
+*.vcd
+*.fst
+*.log
+
+# Dependencies and build directories
+build/
+dist/
+target/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Simulation and synthesis tools
+*.vvp
+*.blif
+*.eblif
+*.svf
+*.pcf
+*.xdc
+*.sdf
+*.sdc
+*.tcl
+*.xdc
+*.bit
+*.bin
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
