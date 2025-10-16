@@ -1,32 +1,12 @@
 ```
-# R-specific compiled files
-*.rds
-*.RData
-*.rda
-*.so
-*.o
-
-# Dependencies and packages
-.Rprofile
-.Renviron
-packrat/
-renv/
+# PowerShell script backup/swap files
+*.ps1~
 
 # Temporary files
 *.tmp
-*.temp
-*~
+*.swp
+*.swo
 
 # Logs
 *.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.Rproj.user/
-.Rhistory
-.DS_Store
 ```
