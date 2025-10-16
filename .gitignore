@@ -1,29 +1,37 @@
 ```
-# Compiled and build artifacts
-*.m
-*.o
-*.obj
-*.out
+# Compiled files
+*.class
 
 # Dependencies
-.julia/
-.zig-cache/
+lib/
+libs/
+jars/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
+# IDE files
 .idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+```
+
+Wait, let me reconsider. The added files are just Java test files, which are source code. There are no build artifacts, dependency directories, or temporary files in the change list. According to rule #6, if the change list contains only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+
+```
+
 ```
