@@ -1,31 +1,11 @@
 ```
-# Build artifacts and generated files
-*.js.map
-*.min.js
-dist/
-build/
-coverage/
-htmlcov/
-.nyc_output/
-
-# Dependencies
-node_modules/
-
-# Environment files
-.env
-.env.local
-.env.
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Temporary files and generated content
 *.tmp
+*.temp
+
+# Generated JSON files with timestamps
+*_*.json
 
 # Logs
 *.log
-
-# Generated output files
-output_*.json
 ```
