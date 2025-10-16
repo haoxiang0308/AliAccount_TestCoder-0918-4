@@ -1,1 +1,32 @@
-Nothing should be ignored since only a Dart source file was added and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Temporary PHP files
+*.tmp
+*.temp
+
+# Environment and config files
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# PHP-specific
+*.php~
+.php_cs.cache
+```
