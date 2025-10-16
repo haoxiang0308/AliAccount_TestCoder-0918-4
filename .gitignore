@@ -1,73 +1,32 @@
-```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+```gitignore
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Dependencies
-lib/
-libs/
-jars/
-
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# Build directories
-build/
-target/
-dist/
-out/
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nox/
-.pytest_cache/
+# Python cache
 .mypy_cache/
-
-# Node.js specific
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-dist/
-build/
-
-# Java specific
-*.class
-*.jar
-*.war
-*.ear
-.DS_Store
-Thumbs.db
+.pytest_cache/
 
 # Compressed files
 *.zip
