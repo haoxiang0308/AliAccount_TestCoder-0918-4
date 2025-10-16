@@ -1,10 +1,16 @@
 ```
-# Temp files
-*.tmp
-*temp*
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Logs
+# Dependencies
+vendor/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -14,34 +20,64 @@
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Build artifacts
+# Distribution
 dist/
 build/
+target/
+
+# Python
+__pycache__/
 *.pyc
-*.o
-*.obj
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Go specific
+*.a
 *.exe
 *.dll
 *.so
-*.a
-*.out
+*.dylib
+*.test
+*.prof
 
-# System files
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Virtual environments
+venv/
+.venv/
+env/
+.venv.bak/
+env.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 
-# Coverage
+# Testing
+*.log
 coverage/
 htmlcov/
 .coverage
@@ -69,4 +105,27 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pytest
+.pytest_cache/
+
+# Gradle
+.gradle/
+build/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+```
+
+Wait, let me reconsider. The added files are only Go source files (.go), which are source code and should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
+
+```
+
 ```
