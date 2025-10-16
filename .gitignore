@@ -1,28 +1,30 @@
 ```
-# Configuration and temporary files
-*.ini
-*.txt
-!*.ini
-!*.txt
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
 
-# Temp files
-temp_*
-
-# Environment and config files
-*.env
-*.env.local
-*.env.*
-
-# Backup and temp files
-*.tmp
-*.bak
-*.swp
-*.swo
-
-# Log files
+# Logs
 *.log
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 ```
