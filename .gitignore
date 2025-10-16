@@ -1,28 +1,58 @@
 ```
-# Python
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfbackup
+.terraform/
+.terraform.lock.hcl
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
 __pycache__/
+*.egg-info/
+.Python
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Build artifacts
+dist/
+build/
+target/
 *.pyc
 *.pyo
 *.pyd
+*.so
+*.dylib
+*.dll
+*.exe
+*.o
+*.obj
+*.a
+*.lib
 
-# Generated code
-gen-py/
-
-# Dependencies
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+# Logs
+*.log
+*.out
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
 
-# Logs
-*.log
-
-# OS
+# System
 .DS_Store
 Thumbs.db
 ```
