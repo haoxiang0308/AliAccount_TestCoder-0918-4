@@ -1,42 +1,126 @@
-```perl
-# Perl-specific
-*.pl~
-*.plx~
-*.pm~
-*.pod~
-
-# Compiled files
+```
+# Compiled and build artifacts
 *.o
 *.obj
-*.out
 *.exe
 *.dll
 *.so
 *.a
+*.out
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.env.local
+.env.
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+.npm
+.npmrc
+.cache/
+dist/
+build/
+target/
+.gradle/
+.cargo/
+Cargo.lock
+*.gem
+*.lock
+Podfile.lock
+Cartfile.resolved
+spm-checkout/
+.packages
+.swift-version
+.swift
+.cocoapods/
+.swiftlint.yml
+.DS_Store
+Thumbs.db
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
+*~
+.DS_Store
+Thumbs.db
 
-# Environment
+# Environment specific
 .env
 .env.local
-*.env.*
+.env.
+.envrc
 
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
+.DS_Store
+Thumbs.db
 
-# Coverage and testing
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
+*.coverage
 
-# Compressed files
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.pyc
+*.pyo
+*.pyd
+.Python
+__pycache__/
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+*.pyc
+*.pyo
+*.pyd
+.Python
+__pycache__/
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
 *.zip
 *.gz
 *.tar
