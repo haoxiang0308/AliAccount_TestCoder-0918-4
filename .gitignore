@@ -1,23 +1,75 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.a
-*.so
-*.dll
-*.exe
+# Julia dependencies and build artifacts
+julia-*/
+!.jl
 
-# Dependencies
-build/
-dist/
+# Compressed files
+*.tar.gz
+*.gz
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Julia specific compiled files
+*.ji
 
-# Editors
-.vscode/
-.idea/
+# Julia stdlib compiled files
+julia-*/share/julia/compiled/
+
+# Julia base cache
+julia-*/share/julia/base.cache
+
+# Julia artifacts
+julia-*/share/julia/Artifacts.toml
+
+# Julia test packages
+julia-*/share/julia/stdlib/*/test/
+julia-*/share/julia/test/
+
+# Julia documentation
+julia-*/share/doc/julia/
+
+# Julia man pages
+julia-*/share/man/man1/
+
+# Julia depot (if present)
+julia-*/share/julia/depot/
+
+# Julia gitignore files (from the Julia installation)
+julia-*/share/julia/stdlib/*/.gitignore
+julia-*/share/julia/test/.gitignore
+julia-*/share/julia/base/.gitignore
+
+# Julia config
+julia-*/share/julia/julia-config.jl
+
+# Julia certificates
+julia-*/share/julia/cert.pem
+
+# Julia desktop entry and appdata
+julia-*/share/applications/
+julia-*/share/appdata/
+
+# Julia libraries
+julia-*/lib/julia/*.so*
+julia-*/lib/julia/*.dylib
+julia-*/lib/julia/*.dll
+julia-*/lib/libjulia*
+
+# Julia base source (if you want to exclude the full Julia source installation)
+julia-*/share/julia/base/
+
+# Julia stdlib source (if you want to exclude the full Julia stdlib source)
+julia-*/share/julia/stdlib/v*/**/*.jl
+!julia-*/share/julia/stdlib/v*/**/*.jl
+
+# Julia build artifacts
+julia-*/share/julia/stdlib/v*/**/build.jl
+
+# Julia generated files
+julia-*/share/julia/stdlib/v*/**/gen/
+
+# Julia local test packages
+julia-*/share/julia/stdlib/*/test/test_packages/
+
+# Julia resolvedata
+julia-*/share/julia/stdlib/*/test/resolvedata.tar.gz
+
 ```
