@@ -1,39 +1,4 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Dependencies
-pip-wheel-metadata/
-.tox/
-.eggs/
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*~
-
-# Coverage reports
-.coverage
-htmlcov/
-.coverage.*
-
-# Pytest cache
-.pytest_cache/
-
-# Mypy cache
-.mypy_cache/
-
-# Distribution / packaging
-dist/
-build/
-*.egg-info/
+# Compiled and build artifacts
+*.fs
 ```
