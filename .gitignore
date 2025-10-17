@@ -1,14 +1,15 @@
 ```
-# Elixir compiled files
-*.beam
+# Temp files
+*.tmp
+tmp.*
 
-# Temporary compilation files
-*.ex~
+# Perl-specific
+*.pl~
 
-# Build artifacts
-_build/
-ebin/
+# Editor/IDE files
+*.swp
+*.swo
 
-# Dependencies
-deps/
+# Logs
+*.log
 ```
