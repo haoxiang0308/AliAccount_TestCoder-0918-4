@@ -1,7 +1,49 @@
 ```
-# Terraform files
-*.tf
-*.tfstate
-*.tfvars
-.terraform/
+# Executables
+multiplication_table
+*.exe
+*.out
+
+# Nim build artifacts
+*.nimble
+*.nims
+*.nim.cfg
+.nimcache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 ```
