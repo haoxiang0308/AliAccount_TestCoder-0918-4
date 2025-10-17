@@ -1,14 +1,1 @@
-```
-# VBA specific
-*.vba~
-
-# Backup files
-*~
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
-```
+Nothing should be ignored since only a source code file (.swift) was added.
