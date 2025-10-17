@@ -1,59 +1,44 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Zig build artifacts
+*.zig-cache/
+zig-cache/
+*.o
+*.obj
+*.out
 
-# Environment and local config
-.env
-.env.local
-*.env.*
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
 *.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Dependencies and build artifacts
-node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.class
-*.o
-*.obj
-*.so
-*.dll
-*.exe
-*.out
-dist/
-build/
-target/
-.venv/
-venv/
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editors and IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Coverage and testing
-.coverage
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
-.pytest_cache/
-.mypy_cache/
+.coverage
 
 # Compressed files
 *.zip
