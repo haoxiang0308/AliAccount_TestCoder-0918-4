@@ -1,11 +1,4 @@
 ```
-# Swap result files
-swap_result_*.txt
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
+# GraphQL schema
+schema.graphql
 ```
