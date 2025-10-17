@@ -1,1 +1,4 @@
-Nothing should be ignored since the added file `double_number_12345.erl` is a source code file (.erl extension) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled files
+*.pp
+```
