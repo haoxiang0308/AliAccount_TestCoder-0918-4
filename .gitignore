@@ -1,7 +1,59 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-sort_array
+# VBA and Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbp
+*.sln
+
+# Python artifacts
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Build and distribution
+dist/
+build/
+*.egg
+*.egg-info/
+*.whl
+*.zip
+
+# Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Testing
+.pytest_cache/
+.mypy_cache/
 ```
