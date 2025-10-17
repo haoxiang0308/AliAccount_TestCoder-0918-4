@@ -1,22 +1,4 @@
 ```
-# Temporary files
-*.tmp
-*.sh.swp
-*.sh.swo
-
-# Shell script temp files
-*.sh~
-
-# Environment and config
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Backup files
-*~
-*.bak
-*.backup
+# Compiled and build artifacts
+*.cr
 ```
