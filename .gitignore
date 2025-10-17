@@ -1,26 +1,16 @@
 ```
-# Gradle
-.gradle/
-build/
-.libs/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Compiled files
-*.class
+# Dependencies
+.venv/
+venv/
 
-# Archives
-*.jar
-*.zip
-*.tar
-*.gz
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.Z
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -30,37 +20,4 @@ build/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python (if present)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.venv.*
-env/
-ENV/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/
-!.gitignore
-.DS_Store
-Thumbs.db
 ```
