@@ -1,4 +1,1 @@
-```
-# Temporary markdown files
-*.md
-```
+Nothing should be ignored based on the provided file changes. The added file is a Lua source file (.lua) which is source code and should not be ignored.
