@@ -1,7 +1,1 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
-*.adb
-```
+Nothing should be ignored based on the provided file changes, as they are all Python source files (.py) which are legitimate source code files.
