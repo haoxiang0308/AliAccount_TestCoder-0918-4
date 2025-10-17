@@ -1,4 +1,9 @@
 ```
-# API response files
-api_response_*.json
+#Temp files
+*.tmp
+*.swp
+*.swo
+
+#System files
+tmp.*
 ```
