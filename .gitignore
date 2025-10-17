@@ -1,43 +1,42 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.ex~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Configuration files (if they contain sensitive data)
-server_config_*.json
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Dependencies
+# Dependency directories
 node_modules/
-venv/
-.venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
-.julia/
-.zig/
-
-# Build artifacts
-dist/
-build/
+.venv/
+venv/
 target/
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+.gradle/
+julia-*/
+zig*/
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
@@ -58,28 +57,8 @@ target/
 *.Z
 *.lz
 *.lzo
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Gradle
-.gradle/
-
-# MyPy
-.mypy_cache/
-
-# PyTest
-.pytest_cache/
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
