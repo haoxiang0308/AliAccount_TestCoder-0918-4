@@ -1,23 +1,31 @@
-```go
+```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
+*.mex
+*.mexa64
+*.mexw64
+*.mexw32
+*.oct
+*.so
+*.dll
+*.dylib
 
 # Dependencies
-vendor/
+octave-workspace
+*.mat
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
