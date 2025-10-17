@@ -1,0 +1,10 @@
+CC=gcc
+CFLAGS=-Wall -Wextra -std=c99
+
+program: hello.c
+	$(CC) $(CFLAGS) hello.c -o program
+
+clean:
+	rm -f program
+
+.PHONY: clean
