@@ -1,8 +1,18 @@
 ```
-# Configuration and Ansible files
-*.yml
-*.yaml
+# PowerShell session files
+*.ps1
 
-# Preserve original rule
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
 ```
