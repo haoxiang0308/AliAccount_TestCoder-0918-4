@@ -1,62 +1,62 @@
 ```
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.scala~
+*.pyc
+__pycache__/
 
 # Dependencies
-lib_managed/
-project/project/
-target/
+.venv/
+venv/
 
-# Editors
-.idea/
-.vscode/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage reports
-coverage/
-htmlcov/
+# Editors
+.vscode/
+.idea/
+
+# Python specific
+*.py[co]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
 .coverage
+htmlcov/
+.coverage.*
+.pytest_cache/
+.mypy_cache/
+.tox/
 
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Distribution / packaging
+.Python
+env/
+venv/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+*.pot
+*.pyc
+*.pyo
+*.pyd
+.coverage
+.pytest_cache
+.coverage.*
+htmlcov/
+.coverage.*
+.tox/
+.coverage.*
+.nox/
+__pycache__/
+*.mo
+*.pot
+.DS_Store
+Thumbs.db
 ```
