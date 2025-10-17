@@ -1,15 +1,51 @@
 ```
-# Temp files
-*.tmp
-tmp.*
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.exe
+*.out
+*.o
+*.obj
 
-# Perl-specific
-*.pl~
+# OCaml dependency directories
+_dbuild/
+.opam/
+esy.lock/
 
 # Editor/IDE files
+.vscode/
+.idea/
 *.swp
 *.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Virtual environments (if any Python dependencies)
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node modules (if any JS dependencies)
+node_modules/
+
+# Build directories (general)
+build/
+dist/
+target/
 ```
