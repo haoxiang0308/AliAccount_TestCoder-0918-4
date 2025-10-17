@@ -1,23 +1,32 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.a
-*.so
-*.dll
-*.exe
+# Compiled files
+*.beam
+*.app
+*.ez
+
+# Erlang-specific
+.eunit/
+.coverage/
+.erlang.cookie
 
 # Dependencies
-build/
-dist/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+rebar3/
+_rebuild/
+*.rebar
+rebar.lock
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
