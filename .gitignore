@@ -1,27 +1,36 @@
 ```
-# Dependencies
-node_modules/
+# Database files
+*.db
 
-# Environment
-.env
-.env.local
-.env.*
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.swp
+# Environment
+.env
+.env.local
+*.env.*
 
-# Package manager
-package-lock.json
-
-# IDE
+# Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS
+# Temp files
+*.tmp
+*~
 .DS_Store
 Thumbs.db
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+.env/
 ```
