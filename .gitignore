@@ -1,5 +1,1 @@
-```
-#Temp files
-*.tmp
-tmp.*
-```
+Nothing should be ignored based on the provided file changes. The added file 'greeting_widget_abc123.dart' is a source code file that should be tracked in version control.
