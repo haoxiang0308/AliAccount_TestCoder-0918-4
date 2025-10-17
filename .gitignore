@@ -1,41 +1,41 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.class
 *.pyc
 __pycache__/
-*.swiftmodule
-*.swiftdoc
+*.o
+*.obj
+*.out
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-.env
-.env.local
-.env.*
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Build directories
-build/
-dist/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+# Coverage
+.coverage
 coverage/
 htmlcov/
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
 ```
