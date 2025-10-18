@@ -1,9 +1,42 @@
 ```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+
 # Environment files
 .env
 .env.local
 *.env.*
 
-# Configuration files with timestamps/hashes in name
-*config_*.ini
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
 ```
