@@ -1,18 +1,12 @@
 ```
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.aar
-build/
-dist/
-out/
+*.pyc
+__pycache__/
 
 # Dependencies
-.gradle/
+.venv/
+venv/
 node_modules/
-.libs/
 
 # Logs and temp files
 *.log
@@ -27,10 +21,27 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+*.zip
+*.tar.gz
+*.whl
+
+# System files
 .DS_Store
 Thumbs.db
 ```
