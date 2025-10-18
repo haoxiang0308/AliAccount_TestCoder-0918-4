@@ -1,28 +1,25 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.ez
-ebin/
-_build/
+*.class
+*.o
+*.obj
 
 # Dependencies
-deps/
-_rebar/
-.rebar3/
+lib/
+target/
+build/
 
 # Logs and temp files
 *.log
-erl_crash.dump
-
-# Editors
-.vscode/
-.idea/
+*.tmp
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
