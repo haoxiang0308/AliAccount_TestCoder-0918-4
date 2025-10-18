@@ -1,37 +1,3 @@
-```
-# Temporary files
-*.tmp
-tmp.*
+(db_connect_l7trk3sh.php is a PHP source file, which should not be ignored)
 
-# Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
-*.out
-*.o
-*.obj
-
-# Dependencies
-.nimble/
-nimcache/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
-```
+(empty — output nothing)
