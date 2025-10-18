@@ -1,3 +1,5 @@
-(config_app_12345.toml is a config file, not a build artifact or dependency, so no ignores needed)
+(load_and_summarize.r is a source file, so no ignores needed)
 
-(empty output)
+```r
+
+```
