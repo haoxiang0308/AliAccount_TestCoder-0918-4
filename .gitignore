@@ -1,17 +1,42 @@
 ```
-# Groovy build artifacts
-*.class
+# Compiled and build artifacts
+*.dart.js
+*.js
+*.map
+*.part.js
+*.dill
+*.cache
 build/
-target/
+dist/
+out/
 
 # Dependencies
-.gradle/
+.pub/
+.dart_tool/
+.packages
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
-.idea/
 .vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
