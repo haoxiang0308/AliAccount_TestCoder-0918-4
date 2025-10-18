@@ -1,49 +1,81 @@
 ```
-# Environment files
-.env
-.env.local
-.env.*
+# GraphQL files
+*.graphql
 
-# Logs and temp files
-*.log
-*.tmp
+# Dependencies
+node_modules/
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Build artifacts
+dist/
+build/
+target/
 
 # Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-
-# Dependencies
-node_modules/
+.Python
 venv/
 .venv/
-pip-log.txt
-pipenv.lock
+.env
 
-# Build artifacts
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.war
+*.jar
+*.class
+target/
+.gradle/
 build/
-dist/
-*.egg
-*.egg-info/
-.tox/
-.coverage
-htmlcov/
 
-# OS generated files
+# C/C++
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+*.out
+
+# Compression
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
+# System
 .DS_Store
 Thumbs.db
-
-# Compression and archives
-*.zip
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.gz
-*.rar
-*.7z
 ```
