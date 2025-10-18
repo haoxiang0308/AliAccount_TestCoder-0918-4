@@ -1,24 +1,32 @@
 ```
-# Compiled files
-*.class
+# Compiled and build artifacts
+*.css.map
+*.min.css
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
+# Temp files
+*.tmp
+*.temp
 
-# Build directories
-build/
-dist/
-target/
-*.jar
-*.war
-*.ear
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 .env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Editors
 .vscode/
@@ -26,58 +34,7 @@ target/
 *.swp
 *.swo
 
-# Logs
-*.log
-
-# OS
+# System
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-*.py[cod]
-*$py.class
-*.so
-.Python
-*.egg-info/
-.eggs/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage.*
-.cache/
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-*.tar
-*.zip
-*.gz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
