@@ -1,1 +1,34 @@
-Nothing to output - the change list contains only a source file (hello.html) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Dart/Flutter
+.dart_tool/
+.dart_server/
+.ios/
+.android/
+build/
+*.iws
+*.iml
+*.ipr
+.DS_Store
+*.log
+*.tmp
+
+# Dependencies
+pubspec.lock
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+```
