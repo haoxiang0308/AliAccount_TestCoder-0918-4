@@ -1,22 +1,17 @@
 ```
 # Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.cmxs
+*.class
 *.o
 *.obj
-*.a
-*.so
-*.dll
 *.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-_dbuild/
-.opam/
-esy.lock/
+target/
+.libs/
 
 # Logs and temp files
 *.log
@@ -27,12 +22,19 @@ esy.lock/
 .vscode/
 .idea/
 
-# OCaml specific
-*.annot
-*.spot
-*.spit
-*.cmt
-*.cmti
-*.out
-.DS_Store
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Scala specific
+*.jar
+*.class
+.libs/
+project/
 ```
