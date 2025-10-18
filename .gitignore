@@ -1,3 +1,24 @@
-(db_connect_l7trk3sh.php is a PHP source file, which should not be ignored)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+*.out
 
-(empty — output nothing)
+# Dependencies
+lib/
+obj/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
