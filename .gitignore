@@ -1,20 +1,9 @@
 ```
-# Compiled and build artifacts
-*.f
-*.o
-*.obj
-*.out
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Dependencies
-.julia/
-.zig-cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# Configuration files that might contain sensitive data
+*u1V1gXcm3B1YG95j.toml
 ```
