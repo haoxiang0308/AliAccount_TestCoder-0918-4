@@ -1,1 +1,41 @@
-Nothing should be ignored in this case, as only a source code file (.zig) was added without any build artifacts, dependencies, or temporary files.
+```
+# Dart/Flutter
+.dart_tool/
+.dart_tool/
+.packages
+*.dart.js
+*.dart.js.map
+*.info.json
+*.module.in
+*.packages
+
+# Dependencies
+pubspec.lock
+
+# Build artifacts
+build/
+dist/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
