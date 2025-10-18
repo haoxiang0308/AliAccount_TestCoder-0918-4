@@ -1,4 +1,27 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Thrift generated files
+*.thrift.goc
+*.thrift.go
+*.thrift.py
+*.thrift.js
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cocoa
+*.thrift.csharp
+*.thrift.cpp
+*.thrift.d
+*.thrift.dart
+*.thrift.erl
+*.thrift.html
+*.thrift.js
+*.thrift.lua
+*.thrift.ocaml
+*.thrift.perl
+*.thrift.php
+*.thrift.py
+*.thrift.rb
+*.thrift.st
+*.thrift.wsdl
 ```
