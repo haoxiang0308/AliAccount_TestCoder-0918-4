@@ -1,5 +1,8 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.pl~
+
+# Environment
 .env
 .env.local
 .env.*
@@ -7,43 +10,9 @@
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-pip-log.txt
-pipenv.lock
-
-# Build artifacts
-build/
-dist/
-*.egg
-*.egg-info/
-.tox/
-.coverage
-htmlcov/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Compression and archives
-*.zip
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.gz
-*.rar
-*.7z
 ```
