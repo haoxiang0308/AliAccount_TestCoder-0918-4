@@ -1,34 +1,4 @@
 ```
-# Dart/Flutter
-.dart_tool/
-.dart_server/
-.ios/
-.android/
-build/
-*.iws
-*.iml
-*.ipr
-.DS_Store
-*.log
-*.tmp
-
-# Dependencies
-pubspec.lock
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Temp files
-*.tmp
+# Generated from file changes
+*.thrift
 ```
