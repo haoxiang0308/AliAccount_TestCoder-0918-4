@@ -1,7 +1,4 @@
 ```
-# Temporary files
-*.tmp
-
-# Generated files
-point_*.txt
+# Configuration files
+*.hcl
 ```
