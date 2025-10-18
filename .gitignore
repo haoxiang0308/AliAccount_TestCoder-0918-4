@@ -1,6 +1,54 @@
 ```
-# Generated from detected file changes
-*.json
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Preserve any existing rules
+# Dependencies
+.venv/
+venv/
+pip-log.txt
+pipenv/
+.Python
+*.egg-info/
+.eggs/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage reports
+.coverage
+htmlcov/
+coverage/
+
+# Distribution artifacts
+dist/
+build/
+*.egg
+*.whl
+*.pyc
+*.pyo
+*.pyd
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
