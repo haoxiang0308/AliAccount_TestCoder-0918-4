@@ -1,11 +1,1 @@
-```
-# HTML files generated/parsed
-*.html
-
-# Temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
-```
+Nothing should be ignored in this case. The added file 'vqxuhvnguy.nim' is a source code file (.nim extension) and no build artifacts, dependencies, or temporary files are present in the changes.
