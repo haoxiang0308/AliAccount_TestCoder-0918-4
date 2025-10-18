@@ -1,6 +1,11 @@
-```toml
-# Configuration files that might contain sensitive data
-*.toml.local
-*.toml.bak
-*.toml~
+```
+# Dependency directories
+zig/
+
+# Compressed files
+*.tar.xz
+
+# Data files
+*.dat
+
 ```
