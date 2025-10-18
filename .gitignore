@@ -1,5 +1,4 @@
 ```
-# PowerShell script backup/swap files
-*.ps1~
-*~
+# Compiled and build artifacts
+*.ex
 ```
