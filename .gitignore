@@ -1,34 +1,67 @@
-```python
-# Compiled Python files
+```
+# Compiled and build artifacts
 *.pyc
 __pycache__/
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Virtual environments
+# Dependencies
+node_modules/
 venv/
 .venv/
-env/
-
-# Logs
-*.log
-
-# Environment files
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# Coverage reports
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python cache
-.pytest_cache/
-.mypy_cache/
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+.jruby/
+.rake
+.rbenv/
+.rvm/
+.rbenv-gemsets/
+.rbenv-version
+.bundle/
 ```
