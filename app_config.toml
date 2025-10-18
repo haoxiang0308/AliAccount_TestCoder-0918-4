@@ -1,0 +1,30 @@
+# Application Configuration
+title = "My Application Settings"
+
+[app]
+name = "Sample App"
+version = "1.0.0"
+debug = true
+port = 8080
+
+[database]
+host = "localhost"
+port = 5432
+name = "myapp_db"
+username = "admin"
+password = "secret"
+
+[logging]
+level = "info"
+file = "app.log"
+max_size = "10MB"
+
+[features]
+enable_cache = true
+enable_auth = true
+max_connections = 100
+
+[server]
+host = "0.0.0.0"
+timeout = 30
+max_upload_size = "50MB"
