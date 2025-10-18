@@ -1,1 +1,3 @@
-(get_processes.ps1 is a PowerShell script file, which is a source code file, so nothing should be ignored)
+```
+*.xml
+```
