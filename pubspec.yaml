@@ -1,0 +1,12 @@
+name: network_data_saver
+description: A Dart application to fetch network data and save to random named files.
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  http: ^1.1.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
