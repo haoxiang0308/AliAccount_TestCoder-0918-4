@@ -1,29 +1,3 @@
-```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
+(ansible_restart_675f74ce153e.yml is a source/config file, so no ignores needed)
 
-# Dependencies
-*.m
-matlab/
-octave/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-```
+(empty — output nothing)
