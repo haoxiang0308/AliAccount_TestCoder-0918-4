@@ -1,4 +1,18 @@
 ```
+#Temp files
 *.tmp
-*.hcl
+tmp.*
+
+#PHP specific
+*.php~
+
+#Editor/IDE files
+*.swp
+*.swo
+.vscode/
+.idea/
+
+#System files
+.DS_Store
+Thumbs.db
 ```
