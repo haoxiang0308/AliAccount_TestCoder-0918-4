@@ -1,1 +1,29 @@
-Nothing should be ignored based on the provided file changes. The added file is a Swift source code file, which should not be ignored.
+```
+# Compiled and build artifacts
+*.js.map
+*.min.js
+*.bundle.js
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and test reports
+coverage/
+htmlcov/
+*.coverage
+test_*.js
+```
