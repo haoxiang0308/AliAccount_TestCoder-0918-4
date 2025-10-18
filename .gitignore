@@ -1,1 +1,39 @@
-Nothing should be ignored in this case, as only a single Python source file (`0wa5kxdp33.py`) was added without any build artifacts, dependencies, or temporary files.
+```
+# Dependencies
+.dart_tool/
+.build/
+.packages
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution
+dist/
+build/
+*.tar.gz
+*.zip
+
+# Temporary files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+```
