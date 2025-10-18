@@ -1,4 +1,30 @@
 ```
-# Docker compose temp files
-docker-compose-*.yml
+# Temporary data files
+*.json.tmp
+*.tmp
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+.env.local
 ```
