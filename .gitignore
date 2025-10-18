@@ -1,39 +1,42 @@
 ```
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.kotlin_metadata
-*.kotlin_built
+*.pyc
+__pycache__/
+*.o
+*.obj
 
 # Dependencies
-.gradle/
-build/
-out/
-
-# Editors
-.idea/
-*.iml
-*.iws
-*.swp
-*.swo
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
+# Editors
+.vscode/
+.idea/
+
+# Thrift files
+*.thrift~
+*.thrift.bak
+
+# Coverage reports
 coverage/
 htmlcov/
-*.coverage
+.coverage
 
-# System files
-.DS_Store
-Thumbs.db
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.egg-info/
+*.whl
 ```
