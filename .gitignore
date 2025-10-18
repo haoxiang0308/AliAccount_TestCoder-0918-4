@@ -1,4 +1,36 @@
 ```
-# Configuration files
-*.hcl
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.aar
+build/
+dist/
+out/
+
+# Dependencies
+.gradle/
+node_modules/
+.libs/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
