@@ -1,0 +1,4 @@
+```gitignore
+# XML files
+*.xml
+```
