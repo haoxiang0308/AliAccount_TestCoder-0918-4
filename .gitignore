@@ -1,44 +1,18 @@
 ```
-# Executables
-hello_zig_*
-
-# Zig build artifacts
-zig-cache/
-zig-out/
+# Build artifacts
 *.o
 *.obj
-*.a
-*.so
-*.dll
-*.exe
+*.out
 
-# Dependencies
-.zig-cache/
-zig-cache/
-zig-out/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment and temp files
 .env
 .env.local
-*.env.*
+*.tmp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
