@@ -1,1 +1,24 @@
-(test-workflow.yml is a source/config file, not a build artifact, dependency, or temp file - no ignores needed)
+```
+# Jenkins artifacts
+*.jpi
+*.hpi
+*.war
+**/target/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+```
