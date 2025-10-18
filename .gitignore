@@ -1,10 +1,33 @@
 ```
-# JSON data files (likely generated/output files)
-*.json
-
-# Temp files
-*.tmp
-
-# Logs
+# Compiled and build artifacts
+*.vcd
+*.fst
 *.log
+*.tmp
+*.out
+*.bin
+*.hex
+
+# Simulation and synthesis outputs
+sim/
+syn/
+work/
+*.pb
+*.jou
+*.str
+*.cache
+*.dcp
+*.bit
+*.mcs
+
+# IDE and editor files
+.vim/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
