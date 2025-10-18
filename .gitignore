@@ -1,37 +1,11 @@
-```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
-*.jar
-*.war
-*.ear
-*.so
-*.dll
-*.exe
-*.a
-
-# Dependencies
-target/
-lib_managed/
-project_target/
-.libs/
-.venv/
-venv/
-__pycache__/
-*.egg-info/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
+```bash
+# Temporary shell scripts
+*.sh~
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -41,34 +15,16 @@ htmlcov/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Common compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Dependencies
+node_modules/
+.venv/
+venv/
+.env
 ```
