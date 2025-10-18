@@ -1,4 +1,3 @@
 ```
-# PowerShell script backup/temp files
-*.ps1
+*.sql
 ```
