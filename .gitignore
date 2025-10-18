@@ -1,42 +1,34 @@
-```
-# Compiled files
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.o
-*.a
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
 *.so
-*.exe
+*.dll
+*.dylib
+*.tar
+*.tar.gz
 
 # Build artifacts
-_build/
-_dbuild/
-*.native
-*.byte
+build/
+dist/
+lib/
+deps/
 
-# Dependencies
-.opam/
-.dune/
-*.install
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
-*.tmp
+# Environment
+.julia/
+.JuliaUserPrefs/
 
 # Logs
 *.log
 
-# Coverage
-_coverage/
-htmlcov/
-.coverage
+# Temporary files
+*.tmp
+*~
 ```
+
+Wait, I need to reconsider this. The added files are just Julia source files (.jl), not build artifacts or dependencies. Let me check again:
+
+The files added are 'bEjp6yorOe.jl' and 'matrix_transpose.jl' - these are just Julia source code files, not build artifacts or generated files. According to rule #6, if the change list contains only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
+
+(empty — output nothing)
