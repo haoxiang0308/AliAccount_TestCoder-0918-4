@@ -1,6 +1,28 @@
 ```
-# Generated from detected file changes
-*.json
+# Compiled and build artifacts
+*.beam
+*.app
+*.ez
+ebin/
+_build/
 
-# Preserve any existing rules
+# Dependencies
+deps/
+_rebar/
+.rebar3/
+
+# Logs and temp files
+*.log
+erl_crash.dump
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
