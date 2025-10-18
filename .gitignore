@@ -1,4 +1,26 @@
 ```
-# Compiled and build artifacts
-*.ex
+# PHP specific
+*.php~
+*.php.bak
+*.tmp
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
