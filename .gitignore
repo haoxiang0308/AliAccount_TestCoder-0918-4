@@ -1,39 +1,5 @@
-```
-# Compiled and build artifacts
-*.dart.js
-*.js
-*.map
-build/
-dist/
-out/
+(service-config.yaml is a source/config file, so no ignores needed)
 
-# Dependencies
-.pub/
-.dart_tool/
-.packages
+```yaml
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# OS
-.DS_Store
-Thumbs.db
 ```
