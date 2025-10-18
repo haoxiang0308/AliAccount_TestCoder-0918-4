@@ -1,41 +1,7 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.fst
-*.log
-*.tmp
-*.out
-*.bin
-*.obj
-*.o
+# XML files that appear to be generated/config templates
+*.xml
 
-# Simulation and synthesis tools
-sim/
-sim_build/
-build/
-target/
-*.pb
-*.jou
-*.str
-*.log
-*.wdb
-*.vvp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Dependencies (if any Verilog projects use them)
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
+# If these are temporary/generated files, ignore them
+i8ymj2uw04.xml
 ```
