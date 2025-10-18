@@ -1,1 +1,19 @@
-Nothing to output - the change list contains only a source file (hello.html) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Logs and temp files
+*.log
+
+# Perl-specific
+*.pl~
+*.plx~
+*.pm~
+*.pod~
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Backup files
+*.bak
+*.backup
+```
