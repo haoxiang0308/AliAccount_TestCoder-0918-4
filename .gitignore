@@ -1,11 +1,84 @@
 ```
-# Dependency directories
-zig/
+# Configuration files
+*.yml
+*.yaml
 
-# Compressed files
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+env.bak/
+venv.bak/
+
+# Build artifacts
+build/
+dist/
+*.egg
+*.egg-info/
+.tox/
+.coverage
+htmlcov/
+
+# Compression files
+*.zip
+*.tar.gz
+*.tar.bz2
 *.tar.xz
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 
-# Data files
-*.dat
-
+# System files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+.Trashes
+.Spotlight-V100
+.fseventsd
 ```
