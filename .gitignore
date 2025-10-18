@@ -1,10 +1,11 @@
 ```
 # Compiled and build artifacts
-*.js.map
-*.min.js
-*.bundle.js
+*.pyc
+__pycache__/
 
 # Dependencies
+.venv/
+venv/
 node_modules/
 
 # Logs and temp files
@@ -15,15 +16,35 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Coverage and test reports
+# Coverage
+.coverage
 coverage/
 htmlcov/
-*.coverage
-test_*.js
+
+# Python specific
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+*.zip
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
