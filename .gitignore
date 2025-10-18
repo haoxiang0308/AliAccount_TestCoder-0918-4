@@ -1,24 +1,5 @@
 ```
-# Deployment and environment files
-*.env
-*.env.local
-*.env.*
-
-# Kubernetes and deployment files
-*kube*
-*.yaml
-*.yml
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# PowerShell script backup/swap files
+*.ps1~
+*~
 ```
