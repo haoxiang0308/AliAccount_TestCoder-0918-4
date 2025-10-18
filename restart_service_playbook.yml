@@ -1,0 +1,17 @@
+---
+- name: Restart Service Playbook
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart service
+      systemd:
+        name: "{{ service_name | default('nginx') }}"
+        state: restarted
+      notify: 
+        - check service status
+
+  handlers:
+    - name: check service status
+      systemd:
+        name: "{{ service_name | default('nginx') }}"
+        state: started
