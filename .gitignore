@@ -1,7 +1,8 @@
 ```
-# Temporary files
-*.tmp
+# Generated timestamp files
+*_*.json
 
-# Generated files
-point_*.txt
+# JavaScript build artifacts
+*.js.map
+*.min.js
 ```
