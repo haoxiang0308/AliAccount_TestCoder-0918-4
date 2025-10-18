@@ -1,81 +1,17 @@
 ```
-# GraphQL files
-*.graphql
+# Groovy build artifacts
+*.class
+build/
+target/
 
 # Dependencies
-node_modules/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Build artifacts
-dist/
-build/
-target/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env
-
-# Java
-*.class
-*.jar
-*.war
-*.ear
-*.war
-*.jar
-*.class
-target/
 .gradle/
-build/
 
-# C/C++
-*.o
-*.obj
-*.so
-*.a
-*.dll
-*.exe
-*.out
+# Logs and temp files
+*.log
+*.tmp
 
-# Compression
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-
-# System
-.DS_Store
-Thumbs.db
+# Editors
+.idea/
+.vscode/
 ```
