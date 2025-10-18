@@ -1,39 +1,4 @@
 ```
-# Compiled files
-*.dart.js
-*.js
-*.map
-
-# Build artifacts
-build/
-dist/
-out/
-
-# Dependencies
-.pub/
-.dart_tool/
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# OS
-.DS_Store
-Thumbs.db
+# Temporary files
+tmp.*.yml
 ```
