@@ -1,25 +1,15 @@
 ```
-# R-specific files
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
-
 # Compiled and build artifacts
 *.o
-*.so
-*.dll
-*.dylib
-*.a
+*.obj
+*.out
 
 # Dependencies
-renv/
-packrat/
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
@@ -29,10 +19,10 @@ packrat/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Docker
+*.dockerfile
+Dockerfile.*
+docker-compose*.yml
+.dockerenv
 ```
