@@ -1,25 +1,25 @@
 ```
 # Compiled and build artifacts
-*.rs.bk
-*.rs~
+*.o
+*.obj
+*.hi
 
 # Dependencies
-target/
+.cabal-sandbox/
+dist/
+dist-newstyle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Rust-specific
-Cargo.lock
+# Environment
+.env
+.env.local
+*.env.*
 ```
