@@ -1,0 +1,29 @@
+# Application Configuration
+title = "My Application Configuration"
+
+[server]
+host = "localhost"
+port = 8080
+debug = true
+timeout = 30
+
+[database]
+host = "db.example.com"
+port = 5432
+name = "myapp_db"
+user = "app_user"
+ssl = true
+
+[logging]
+level = "info"
+format = "json"
+output = "stdout"
+
+[features]
+enable_cache = true
+max_connections = 100
+rate_limit = 1000
+
+[authentication]
+jwt_secret = "your-jwt-secret-key"
+token_expiry = 3600
