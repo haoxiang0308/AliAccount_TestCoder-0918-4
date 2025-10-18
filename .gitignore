@@ -1,1 +1,39 @@
-Nothing should be ignored based on the provided file changes. The added file is a Swift source code file, which should not be ignored.
+```
+# Compiled and build artifacts
+*.dart.js
+*.js
+*.map
+build/
+dist/
+out/
+
+# Dependencies
+.pub/
+.dart_tool/
+.packages
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+```
