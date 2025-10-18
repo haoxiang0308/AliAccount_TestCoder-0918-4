@@ -1,4 +1,7 @@
 ```
-# Compiled and build artifacts
-*.ex
+# JSON files (if they are build artifacts)
+*.json
+
+# Preserve original rule
+*.log
 ```
