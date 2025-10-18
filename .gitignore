@@ -1,1 +1,26 @@
-Nothing should be ignored since the added file 'lFO0j8yCV9.f90' is a source code file (.f90 is a Fortran source file extension) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+*.lock.hcl
+
+# Dependencies
+.terraform.lock.hcl
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
