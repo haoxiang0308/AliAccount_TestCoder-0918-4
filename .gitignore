@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `keras_model_abc123.py` is a source code file that should be tracked in version control.
+Nothing should be ignored based on the provided file changes. The added file `get-user-info.ps1` is a PowerShell script file, which is source code and should not be ignored.
