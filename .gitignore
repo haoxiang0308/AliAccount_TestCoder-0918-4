@@ -1,41 +1,5 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+(dot_product_subroutine.f is a source file, so no ignores needed)
 
-# Dependencies
-.venv/
-venv/
+```f90
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-
-# Build directories
-dist/
-build/
-target/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
