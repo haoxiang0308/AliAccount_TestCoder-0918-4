@@ -1,3 +1,11 @@
-(ansible_restart_675f74ce153e.yml is a source/config file, so no ignores needed)
+```
+# HTML files generated/parsed
+*.html
 
-(empty — output nothing)
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
