@@ -1,38 +1,64 @@
 ```
-# R-specific files
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
-
-# Compiled and build artifacts
-*.o
-*.so
-*.dll
-*.dylib
-*.a
-
 # Dependencies
-renv/
-packrat/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+node_modules/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Editors
+# Package manager
+package-lock.json
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Python artifacts (if any Python files exist in project)
+*.pyc
+__pycache__/
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```
