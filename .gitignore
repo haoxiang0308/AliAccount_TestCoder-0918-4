@@ -1,40 +1,7 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
+# GraphQL schema files are source code - don't ignore them
+# user_schema.graphql should be tracked
 
-# Dependencies
-__pycache__/
-*.pyc
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-build/
-dist/
-target/
+# No build artifacts, dependencies, or temp files detected in changes
+# Only source/config files present
 ```
