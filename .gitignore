@@ -1,47 +1,65 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
+# Compiled files
+*.csproj.user
+*.useros
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
 *.obj
-*.out
+*.o
+*.dll
+*.so
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.a
+*.pyc
+*.pyo
+*.class
+*.jar
+*.war
+*.ear
+*.swp
+*.swo
 
 # Dependencies
-.venv/
-venv/
 node_modules/
-dist/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
 build/
+dist/
 target/
 .gradle/
 .mypy_cache/
 .pytest_cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+.nyc_output/
+coverage/
+htmlcov/
+.coverage
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+.envrc
 
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# System files
+*~
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Logs
+*.log
+*.tmp
 
 # Compressed files
 *.zip
