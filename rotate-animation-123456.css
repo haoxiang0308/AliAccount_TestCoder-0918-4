@@ -1,0 +1,47 @@
+/* 旋转动画 */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 应用旋转动画的元素 */
+.rotating-element {
+  animation: rotate 2s linear infinite;
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+/* 另一个旋转动画示例 - 更快的旋转 */
+@keyframes fast-rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.fast-rotating {
+  animation: fast-rotate 0.5s linear infinite;
+  width: 80px;
+  height: 80px;
+  background-color: #e74c3c;
+  margin: 50px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  border-radius: 50%;
+}
