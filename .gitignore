@@ -1,4 +1,20 @@
 ```
-# Configuration files
-*.json
+# PHP compiled files
+*.php~
+
+# Temp files
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
 ```
