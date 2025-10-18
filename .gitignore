@@ -1,3 +1,20 @@
 ```
-test_string_reverse_12345.py
+# Temporary files
+*.tmp
+*.swp
+
+# User data files
+user_data_*.txt
+
+# Environment and config
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Backup files
+*~
+*.bak
 ```
