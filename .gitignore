@@ -1,23 +1,10 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# JSON data files (likely generated/output files)
+*.json
 
-# Dependencies
-.julia/
-.zig-cache/
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```
