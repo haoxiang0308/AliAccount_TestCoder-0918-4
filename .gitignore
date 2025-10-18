@@ -1,38 +1,7 @@
 ```
-# R-specific files
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
-
-# Compiled and build artifacts
-*.o
-*.so
-*.dll
-*.dylib
-*.a
-
-# Dependencies
-renv/
-packrat/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
 ```
