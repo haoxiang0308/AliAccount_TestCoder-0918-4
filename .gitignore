@@ -1,4 +1,4 @@
-```toml
-# Configuration files
-*.toml
+```
+# Compiled and build artifacts
+*.ml
 ```
