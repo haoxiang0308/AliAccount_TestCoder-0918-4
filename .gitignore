@@ -1,39 +1,8 @@
 ```
-# Compiled and build artifacts
-*.dart.js
-*.js
-*.map
-build/
-dist/
-out/
+# Temporary shell scripts
+*.sh
 
-# Dependencies
-.pub/
-.dart_tool/
-.packages
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# OS
-.DS_Store
-Thumbs.db
+# Memory check scripts
+memory_check_*.sh
+create_memory_check*.sh
 ```
