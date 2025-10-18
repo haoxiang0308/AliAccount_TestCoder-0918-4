@@ -1,34 +1,71 @@
 ```
-# Verilog/VHDL build artifacts
-*.vcd
-*.fst
-*.log
-*.txt
-*.bin
-*.out
-*.obj
-*.o
+# GraphQL schema files (if auto-generated)
+*.graphql
 
-# Simulation and synthesis outputs
-sim/
-sim_*/
-synth_*/
+# Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
 build/
-output/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
 # Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.log
 *.tmp
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Environment files
 .env
 .env.local
 *.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
