@@ -1,1 +1,17 @@
-Nothing should be ignored based on the provided file changes. The added file 'lvbwk5qxz6.py' is a Python source file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
