@@ -1,1 +1,26 @@
-Nothing should be ignored in this case. The added files are HTML files which are source code files and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Build artifacts
+zig-cache/
+zig-out/
+
+# Dependencies
+deps/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+```
