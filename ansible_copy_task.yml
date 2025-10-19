@@ -1,0 +1,14 @@
+---
+# Ansible task to copy a file with a random name
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Generate random suffix for filename
+      set_fact:
+        random_suffix: "{{ lookup('password', '/dev/null length=8 chars=ascii_lowercase') }}"
+    
+    - name: Copy file with random name
+      copy:
+        src: source_file.txt
+        dest: "copied_file_{{ random_suffix }}.txt"
+      delegate_to: localhost
