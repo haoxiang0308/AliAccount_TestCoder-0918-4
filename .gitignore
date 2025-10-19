@@ -1,43 +1,40 @@
 ```
-# Compiled Haskell files
-*.o
-*.hi
-*.chi
-*.chs.h
-*.dyn_o
-*.dyn_hi
+# Compiled and build artifacts
+*.css.map
+*.min.css
 
-# Haskell build artifacts
-dist/
-dist-newstyle/
-.cabal-sandbox/
-cabal-dev/
-*.prof
-*.vix
-*.tix
-
-# Dependencies
-.stack-work/
-.cabal/
-.hie/
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
+*.temp
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Dependency directories
+node_modules/
+__pycache__/
+.venv/
+venv/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
