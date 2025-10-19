@@ -1,1 +1,45 @@
-(index.js is a source file, so no .gitignore rules needed)
+```
+# Compiled Java files
+*.class
+
+# Dependencies
+lib/
+libs/
+target/
+build/
+
+# IDE files
+.gradle/
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Temporary files
+*.tmp
+*.temp
+*~
+```
