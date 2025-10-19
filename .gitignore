@@ -1,13 +1,1 @@
-```
-# VBA specific
-*.vba~
-
-# Editor/IDE files
-*.swp
-*.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-```
+Nothing should be ignored based on the provided file changes, as they are only Kotlin source files (.kt) which are source code files that should be tracked in version control.
