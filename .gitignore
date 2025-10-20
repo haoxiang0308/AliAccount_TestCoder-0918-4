@@ -1,3 +1,49 @@
 ```
-*.xml
+# Configuration files
+*.yml
+*.yaml
+
+# Environment and sensitive files
+.env
+.env.local
+*.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env/
+.envs/
+
+# Build artifacts
+dist/
+build/
+*.so
+*.o
+*.a
+*.obj
+*.out
+*.exe
+*.dll
+*.class
+
+# System files
+.DS_Store
+Thumbs.db
 ```
