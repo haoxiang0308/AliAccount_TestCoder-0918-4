@@ -1,19 +1,8 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# XML files that might be generated or temporary
+*.xml
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# If these are build artifacts or generated files, ignore them
+ay51940rzb.xml
+student_info.xml
 ```
