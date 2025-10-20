@@ -1,22 +1,5 @@
-```
-# Compiled and build artifacts
-*.beam
-*.app
+(redis_script_e7a4f35b.py is a source file, so no .gitignore rules needed)
 
-# Dependencies
-ebin/
-deps/
+```python
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
