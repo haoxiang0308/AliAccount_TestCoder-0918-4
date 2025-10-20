@@ -1,35 +1,4 @@
-```julia
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.info
-.coverage/
-.julia/
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.so
-*.dylib
-*.dll
-
-# Dependencies
-.julia/
-deps/build.log
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+```
+# R build artifacts
+*.R
 ```
