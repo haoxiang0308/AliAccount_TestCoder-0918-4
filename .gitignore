@@ -1,3 +1,22 @@
-(database_config.ini is a config file that should not be ignored, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Temporary files
+*.tmp
+*.temp
 
-(empty - output nothing)
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
