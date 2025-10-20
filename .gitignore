@@ -1,34 +1,74 @@
 ```
-# Dart/Flutter
-.dart_tool/
-.dart_server/
-.ios/
-.android/
-build/
-*.iws
-*.iml
-*.ipr
-.DS_Store
+# Build system
+Makefile*
+
+# Logs and temp files
 *.log
 *.tmp
-
-# Dependencies
-pubspec.lock
+*.swp
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Editor
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Logs
-*.log
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 
-# Temp files
-*.tmp
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
