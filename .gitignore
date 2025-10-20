@@ -1,12 +1,34 @@
 ```
-# R plots and generated files
-Rplots.pdf
-*.pdf
-*.png
+# Elixir/Erlang specific ignores
+*.beam
+*.ez
+.erlang.cookie
+.eunit
+.rebar3
+_build/
+deps/
 
-# Temporary R files
-*.RData
-*.rds
-*.Rhistory
-*.Rproj.user/
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+log/
+
+# Coverage
+.coverage
+cover/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
 ```
