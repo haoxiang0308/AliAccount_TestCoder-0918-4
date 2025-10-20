@@ -1,9 +1,1 @@
-```
-# GraphQL schema files are source code - don't ignore them
-# aff9474e4eba0a65.graphql
-# schema.graphql
-```
-
-Wait, I need to reconsider. The added files are GraphQL schema files, which are source code files, not build artifacts or temporary files. According to rule #6, if the change list contains only source or config files (which .graphql files are), I should output an empty .gitignore.
-
-(empty - output nothing)
+Nothing to output - the change list contains only a source file (.vue) and no build artifacts, dependencies, or temp files that need to be ignored.
