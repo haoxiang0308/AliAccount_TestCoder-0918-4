@@ -1,16 +1,1 @@
-```
-# Puppet related
-**/modules/
-**/spec/fixtures/modules/
-**/.tmp/
-**/.vagrant/
-**/vendor/
-**/pkg/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-```
+Nothing should be ignored based on the provided file changes. The added file 'ashsslufyk.md' is a markdown source file that should be tracked in version control.
