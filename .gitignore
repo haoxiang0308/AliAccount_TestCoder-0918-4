@@ -1,1 +1,37 @@
-(button-style-2025.css is a source file, no build artifacts, dependencies, or temp files in the changes, so output nothing)
+```
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.scala
+*.sbt
+target/
+
+# Dependencies
+lib_managed/
+project/project/
+project/target/
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
