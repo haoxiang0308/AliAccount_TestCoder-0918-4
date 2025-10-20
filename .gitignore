@@ -1,38 +1,5 @@
-```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.cmxs
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
+(numbers_loop.f90 is a source code file, so no ignores are needed)
 
-# Dependencies
-_dbuild/
-.opam/
-esy.lock/
+```f90
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# OCaml specific
-*.annot
-*.spot
-*.spit
-*.cmt
-*.cmti
-*.out
-.DS_Store
 ```
