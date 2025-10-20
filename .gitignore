@@ -1,25 +1,39 @@
 ```
-# Compiled and build artifacts
-*.m
-*.o
-*.obj
-*.out
+# Kubernetes/YAML deployment files
+*.yaml
+*.yml
 
-# Dependencies
-.julia/
-.zig-cache/
+# Environment and configuration
+.env
+.env.local
+.env.*
 
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+
+# Build artifacts (if any)
+dist/
+build/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# System files
+.DS_Store
+Thumbs.db
 ```
