@@ -1,1 +1,42 @@
-Nothing should be ignored - the added files are Python source code files (.py) which should be tracked in version control.
+```
+# Jenkins artifacts
+build/
+target/
+dist/
+*.war
+*.jar
+*.ear
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
+
+# Logs
+*.log
+junit-reports/
+test-results/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
