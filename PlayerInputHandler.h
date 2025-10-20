@@ -1,7 +1,6 @@
 #pragma once
 
 #include "CoreMinimal.h"
-#include "GameFramework/Character.h"
 #include "GameFramework/PlayerController.h"
 #include "PlayerInputHandler.generated.h"
 
@@ -35,8 +34,10 @@ public:
 	void Turn(float Value);
 	void Jump();
 
-private:
-	// Movement vectors
-	FVector ForwardMoveInput;
-	FVector RightMoveInput;
+	private:
+		// Movement variables
+		float MoveForwardValue;
+		float MoveRightValue;
+
+
 };
