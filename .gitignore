@@ -1,38 +1,5 @@
 ```
-# R-specific files
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
-
-# Compiled and build artifacts
-*.o
-*.so
-*.dll
-*.dylib
-*.a
-
-# Dependencies
-renv/
-packrat/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Generated from file changes
+# No build artifacts, dependencies, or temp files detected in changes
+# Only source/config file (.thrift) was added
 ```
