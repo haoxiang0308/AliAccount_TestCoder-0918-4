@@ -1,63 +1,55 @@
 ```
-# Deployment and environment files
-*.yaml
-*.yml
+# XML files
+*.xml
 
-# Kubernetes/OpenShift deployment files
-*.yaml
-!*.yaml  # Allow YAML files unless they are build artifacts
-
-# Environment and config
-.env
-.env.local
-.env.*
+# Temporary files
+*.tmp
+*.temp
 
 # Logs
 *.log
 
-# Dependencies
-node_modules/
-.pnpm-store/
-.yarn/
-.yarn-cache/
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Build outputs
-dist/
-build/
-coverage/
-.nyc_output/
-tmp/
-temp/
-
-# Editor/IDE
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-.DS_Store
-Thumbs.db
 
-# Python
+# Dependency directories
+node_modules/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.pytest_cache/
-.mypy_cache/
-.coverage
-htmlcov/
+*.so
+*.dll
+*.exe
+*.out
 
-# Node.js
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Compiled files
+# Build artifacts
+dist/
+build/
+target/
+*.class
 *.o
 *.obj
-*.exe
-*.dll
-*.so
 *.a
-*.out
+*.lib
+*.dylib
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.cargo/
 ```
