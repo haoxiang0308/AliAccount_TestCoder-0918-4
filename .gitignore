@@ -1,17 +1,1 @@
-```
-# Groovy build artifacts
-*.class
-build/
-target/
-
-# Dependencies
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.idea/
-.vscode/
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a Vue component file (CounterComponent.vue) which is a source file and should not be ignored.
