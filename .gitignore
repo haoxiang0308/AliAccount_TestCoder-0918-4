@@ -1,31 +1,23 @@
 ```
 # Compiled and build artifacts
-*.class
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
-*.jar
-*.war
-*.ear
-*.so
-*.dll
+*.class
 *.exe
+*.dll
+*.so
 *.a
+*.out
 
 # Dependencies
-target/
-lib_managed/
-project_target/
-.libs/
-.venv/
+node_modules/
 venv/
-__pycache__/
-*.egg-info/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
@@ -33,22 +25,20 @@ htmlcov/
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Common compressed files
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
 *.zip
 *.gz
 *.tar
