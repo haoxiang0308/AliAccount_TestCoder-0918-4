@@ -1,29 +1,3 @@
-```
-# Build system
-Makefile_*.tmp
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
+Nothing should be ignored in this case, as the only added file is a MATLAB script (.m file), which is source code and should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
 
-# Backup/swap files
-*.swp
-*.swo
-*~
-
-# Logs
-*.log
-
-# Temp files
-*.tmp
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+(empty output)
