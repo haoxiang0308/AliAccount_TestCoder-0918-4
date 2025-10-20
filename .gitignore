@@ -1,23 +1,24 @@
 ```
-# Docker-related
-Dockerfile*
+# Configuration and data files
+*.json
 
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
+*.swp
 
-# Editors
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Dependencies
+# Dependencies (if present)
 node_modules/
 venv/
 .venv/
@@ -29,9 +30,6 @@ target/
 .gradle/
 .mypy_cache/
 .pytest_cache/
-coverage/
-htmlcov/
-*.coverage
 
 # System files
 .DS_Store
