@@ -1,1 +1,1 @@
-(test-workflow.yml is a source/config file, not a build artifact, dependency, or temp file - no ignores needed)
+Nothing should be ignored based on the provided file changes. The added file 'factorial_aa27c228.hs' is a source code file that should be tracked in version control.
