@@ -1,57 +1,30 @@
 ```
-# Thrift generated files
-*.thrift.gy
-*.thrift.go
-*.thrift.java
-*.thrift.js
-*.thrift.py
-*.thrift.rb
-*.thrift.php
-*.thrift.cpp
-*.thrift.c
-*.thrift.h
-*.thrift.scm
-*.thrift.clj
-*.thrift.scala
-*.thrift.st
-*.thrift.d
-*.thrift.erl
-*.thrift.hs
-*.thrift.csharp
-*.thrift.perl
-*.thrift.php
-*.thrift.swift
-*.thrift.lua
-*.thrift.rs
-*.thrift.dart
-*.thrift.ml
-*.thrift.x
-*.thrift.js
-*.thrift.ts
-*.thrift.go
-*.thrift.rs
-*.thrift.php
-*.thrift.py
-*.thrift.rb
-*.thrift.js
-*.thrift.ts
-*.thrift.go
-*.thrift.rs
-*.thrift.php
-*.thrift.py
-*.thrift.rb
-*.thrift.js
-*.thrift.ts
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
 
-# Backup files
-*.bak
+# Dependencies
+.zigmod/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
-
-# Logs
-*.log
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
