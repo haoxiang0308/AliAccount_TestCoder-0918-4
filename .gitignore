@@ -1,4 +1,16 @@
 ```
-# PowerShell script backup/temp files
-*.ps1
+# Compiled and build artifacts
+*.asm
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
