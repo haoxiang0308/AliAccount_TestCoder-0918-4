@@ -1,3 +1,1 @@
-(config_app_12345.toml is a config file, not a build artifact or dependency, so no ignores needed)
-
-(empty output)
+(button-style-2025.css is a source file, no build artifacts, dependencies, or temp files in the changes, so output nothing)
