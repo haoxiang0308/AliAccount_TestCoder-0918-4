@@ -1,9 +1,1 @@
-```
-# R-specific ignores
-*.rds
-*.RData
-*.rdata
-.Rhistory
-.Rprofile
-.Rproj.user/
-```
+Nothing should be ignored based on the provided file changes. The added file 'calculations_pkg.adb' is a source code file that should be tracked in version control.
