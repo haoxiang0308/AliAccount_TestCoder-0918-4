@@ -1,27 +1,30 @@
-```gitignore
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-python/
-venv/
-env/
-ENV/
-.venv/
-.env/
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+.julia/
+deps/
+test/
+
+# Build artifacts
+build/
+dist/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# Environment
+.env
 .env.local
-.env.
 *.env.*
-.ENV
-
-# Image processing temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
 
 # Editors
 .vscode/
@@ -29,16 +32,15 @@ ENV/
 *.swp
 *.swo
 
-# Coverage reports
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-*.whl
-MANIFEST
 ```
