@@ -1,4 +1,4 @@
 ```
-# Markdown files that appear to be temporary/generated
-*.md
+# Generated files
+*_*.json
 ```
