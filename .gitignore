@@ -1,5 +1,30 @@
 ```
-# Generated from file changes
-# No build artifacts, dependencies, or temp files detected in changes
-# Only source/config file (.thrift) was added
+# Dart/Flutter build artifacts
+.dart_tool/
+.packages
+build/
+*.g.dart
+*.freezed.dart
+
+# Dependencies
+pubspec.lock
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
