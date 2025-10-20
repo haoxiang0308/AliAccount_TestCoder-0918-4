@@ -1,46 +1,4 @@
-```haskell
-# Compiled Haskell files
-*.o
-*.hi
-*.chi
-*.chs.h
-*.dyn_o
-*.dyn_hi
-
-# Cabal and Stack build artifacts
-dist/
-dist-newstyle/
-.cabal-sandbox/
-cabal-dev/
-*.cabal.project.local
-cabal.project.local~
-
-# Stack work directory
-.stack-work/
-
-# HLS (Haskell Language Server) cache
-.hie/
-.hie-bios/
-
-# GHC environment files
-.environment
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment files
-.env
-.env.local
-*.env.*
+```
+# No build artifacts, dependencies, or temporary files detected in changes
+# Only README.md was added, which is a source/config file
 ```
