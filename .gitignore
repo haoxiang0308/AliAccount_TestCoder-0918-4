@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added files (`keras_model_code.py` and `o7rqzpt7pb.py`) are Python source code files, which should not be ignored.
+```
+# Markdown files that appear to be temporary/generated
+*.md
+```
