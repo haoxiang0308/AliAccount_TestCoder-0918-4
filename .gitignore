@@ -1,31 +1,8 @@
 ```
-# Julia installation directory
-julia-*/
-
-# Compiled binary files
-*.so
-*.so.*
-*.dll
-*.exe
-*.out
-
-# Compressed files
-*.tar
-*.gz
-*.tar.gz
-*.zip
-
-# Documentation and assets
-*.html
-*.css
-*.js
-*.ico
-*.svg
-*.tex
-*.pdf
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
+*.tmp
+*.log
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
 ```
