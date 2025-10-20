@@ -1,4 +1,41 @@
 ```
-# JSON response files
-*.json
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+target/
+lib_managed/
+project/
+*.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Scala specific
+*.class
+*.jar
+*.war
+*.ear
+.DS_Store
+Thumbs.db
 ```
