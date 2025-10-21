@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <id>67890</id>
+    <firstName>Анна</firstName>
+    <lastName>Сидорова</lastName>
+    <email>anna.sidorova@example.com</email>
+    <phone>+79876543210</phone>
+    <university>СПбГУ</university>
+    <faculty>Факультет прикладной математики</faculty>
+    <course>2</course>
+    <group>ПМ-202</group>
+    <averageGrade>4.9</averageGrade>
+    <enrollmentDate>2023-09-01</enrollmentDate>
+</student>

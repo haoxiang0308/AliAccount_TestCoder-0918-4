@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<student>
+    <id>12345</id>
+    <firstName>Иван</firstName>
+    <lastName>Петров</lastName>
+    <email>ivan.petrov@example.com</email>
+    <phone>+79123456789</phone>
+    <university>МГУ</university>
+    <faculty>Факультет вычислительной математики и кибернетики</faculty>
+    <course>3</course>
+    <group>ВМК-301</group>
+    <averageGrade>4.7</averageGrade>
+    <enrollmentDate>2022-09-01</enrollmentDate>
+</student>
