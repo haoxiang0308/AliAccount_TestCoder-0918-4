@@ -1,1 +1,50 @@
-Nothing to output - the change list contains only a source code file (.rb) and no build artifacts, dependencies, or temp files that need to be ignored.
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.class
+
+# Dependencies
+venv/
+.venv/
+node_modules/
+target/
+.gradle/
+.julia/
+.zig/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.backup
+*.rej
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
+.pytest_cache/
+.mypy_cache/
