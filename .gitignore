@@ -1,67 +1,17 @@
-```
-# Compiled files
-*.csproj.user
-*.useros
-*.userprefs
-*.suo
-*.user
-*.aps
-*.ncb
-*.obj
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
+*.obj
+*.exe
 *.dll
 *.so
-*.exe
-*.pdb
-*.ilk
-*.lib
 *.a
-*.pyc
-*.pyo
-*.class
-*.jar
-*.war
-*.ear
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-build/
-dist/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-.nyc_output/
-coverage/
-htmlcov/
-.coverage
-
-# Environment
-.env
-.env.local
-.env.*
-.envrc
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-
-# Logs
+*.out
 *.log
 *.tmp
-
-# Compressed files
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -84,4 +34,33 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+#Dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+julia-*/
+zig*/
+
+#Editors and IDE
+.vscode/
+.idea/
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
