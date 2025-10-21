@@ -1,10 +1,63 @@
-```
-# XML files that appear to be data/config files
-# (based on common patterns, but preserving if they're project-specific)
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# If these are build artifacts or temporary files, you may want to ignore them
-# *.xml
+#Dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# For now, since these appear to be data files, not ignoring
-# If this is a one-time data import, consider keeping them in version control
-```
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#System files
+.DS_Store
+Thumbs.db
