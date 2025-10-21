@@ -1,0 +1,21 @@
+/* CSS Rotation Animation */
+
+/* Define the rotation animation */
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Class to apply the rotation animation */
+.rotate-element {
+  animation: rotate 2s linear infinite;
+}
+
+/* Example usage: Apply to any element you want to rotate */
+/* You can adjust the duration (2s) to make it faster or slower */
+/* The 'linear' timing function makes the rotation smooth and constant */
+/* 'infinite' makes the animation repeat forever */
