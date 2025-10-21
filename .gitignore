@@ -47,11 +47,9 @@ build/
 target/
 .gradle/
 
-#Editors and IDE
+#Editors and IDEs
 .vscode/
 .idea/
-*.log
-*.tmp
 
 #Environment files
 .env
