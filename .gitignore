@@ -1,44 +1,66 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files that might contain sensitive data
-*.toml
-
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Cache directories
-__pycache__/
+#Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-
-# Build artifacts
+*.class
 *.o
 *.obj
-*.out
 *.exe
 *.dll
 *.so
 *.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Distribution and build directories
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
 dist/
 build/
+.mypy_cache/
+.pytest_cache/
 target/
-```
+.gradle/
+
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Other common ignores
+coverage/
+htmlcov/
+.coverage
+
+#System files
+.DS_Store
+Thumbs.db
