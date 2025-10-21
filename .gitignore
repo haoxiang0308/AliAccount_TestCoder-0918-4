@@ -30,10 +30,6 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-*.log
-*.tmp
-*.swp
-*.swo
 
 # Dependencies
 node_modules/
@@ -47,20 +43,23 @@ build/
 target/
 .gradle/
 
-# Editors and IDEs
-.vscode/
-.idea/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.log
 
 # Environment files
 .env
 .env.local
 .env.*
 
-# System files
-.DS_Store
-Thumbs.db
+# Editors and IDEs
+.vscode/
+.idea/
 
-# Coverage and test output
+# Coverage and test reports
 coverage/
 htmlcov/
 .coverage
