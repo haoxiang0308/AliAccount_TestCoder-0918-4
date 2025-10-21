@@ -1,0 +1,46 @@
+# Makefile for C++ project
+
+# Compiler
+CXX = g++
+
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+
+# Target executable name
+TARGET = main
+
+# Source files
+SOURCES = $(wildcard *.cpp)
+
+# Object files
+OBJECTS = $(SOURCES:.cpp=.o)
+
+# Test executable name
+TEST_TARGET = test
+
+# Build target
+build: $(TARGET)
+
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $(TARGET)
+
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target
+test: 
+	@echo "Looking for test files..."
+	@if [ -f test.cpp ]; then \
+		$(CXX) $(CXXFLAGS) test.cpp $(filter-out main.o, $(OBJECTS)) -o $(TEST_TARGET) && \
+		@echo "Running tests..." && \
+		./$(TEST_TARGET); \
+	else \
+		@echo "No test.cpp file found. Skipping tests."; \
+	fi
+
+# Clean target
+clean:
+	rm -f *.o $(TARGET) $(TEST_TARGET)
+
+# Phony targets
+.PHONY: build test clean
