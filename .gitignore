@@ -1,3 +1,13 @@
-```
-*.f
-```
+# Perl script files
+*.pl
+*.pl~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
