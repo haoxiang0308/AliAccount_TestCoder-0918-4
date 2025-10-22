@@ -1,0 +1,9 @@
+2023-01-01 10:00:01 INFO Application started
+2023-01-01 10:00:02 ERROR Database connection failed
+2023-01-01 10:00:03 INFO Processing request
+2023-01-01 10:00:04 ERROR Invalid user credentials
+2023-01-01 10:00:05 WARN Cache miss
+2023-01-01 10:00:06 ERROR File not found
+2023-01-01 10:00:07 INFO Request completed
+2023-01-01 10:00:08 ERROR Database connection failed
+2023-01-01 10:00:09 ERROR Invalid user credentials

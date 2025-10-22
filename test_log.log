@@ -1,0 +1,10 @@
+2023-05-15 14:20:30 INFO Server started on port 8080
+2023-05-15 14:20:31 ERROR Connection timeout to database
+2023-05-15 14:20:32 WARN Low memory warning
+2023-05-15 14:20:33 ERROR Invalid API key provided
+2023-05-15 14:20:34 ERROR Connection timeout to database
+2023-05-15 14:20:35 INFO User login successful
+2023-05-15 14:20:36 ERROR Unauthorized access attempt
+2023-05-15 14:20:37 ERROR Invalid API key provided
+2023-05-15 14:20:38 ERROR Connection timeout to database
+2023-05-15 14:20:39 INFO Request processed
