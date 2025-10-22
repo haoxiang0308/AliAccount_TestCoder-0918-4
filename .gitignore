@@ -1,1 +1,10 @@
-zig*/
+# Generated files
+*.php
+*.txt
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
