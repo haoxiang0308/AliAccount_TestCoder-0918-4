@@ -1,92 +1,44 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# VBA Macros
+*.vba
+*.VBA
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
+# Python scripts
 *.pyc
 __pycache__/
 *.pyo
 *.pyd
 .Python
-env/
-venv/
-ENV/
-.venv/
-.env/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
+.pytest_cache/
+.mypy_cache/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*~
+*.swo
 
-# Logs
-*.log
-
-# Environment specific
-.env
-.env.local
-.env.*
-
-# Editor files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS generated files
+# Environment
+.env
+.env.local
+.env.*
+
+# Build artifacts
+dist/
+build/
+target/
+node_modules/
+.venv/
+venv/
+
+# System files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
-
-# Testing
-.coverage
-htmlcov/
-.coverage.*
-.nyc_output
-coverage/
-junit.xml
-pytest_cache/
-
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
 
 # Compressed files
 *.zip
@@ -111,4 +63,3 @@ pytest_cache/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
