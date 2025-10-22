@@ -1,46 +1,18 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
+#Compiled and build artifacts
 *.o
 *.obj
-
-# Dependencies
-Pods/
-Carthage/
-.swiftlint.yml
-.packages/
-
-# Logs and temp files
+*.out
+Makefile_comp_12345
+#Dependencies
+.venv/
+venv/
+node_modules/
+#Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
+#Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Build directories
-build/
-.debug/
-.release/
-
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-*.xcuserstate
-xcuserdata/
-DerivedData/
-
-# Swift Package Manager
-.swiftpm/
 ```
