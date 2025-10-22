@@ -38,11 +38,10 @@ venv/
 __pycache__/
 dist/
 build/
+.mypy_cache/
+.pytest_cache/
 target/
 .gradle/
-.julia/
-.julia-*/
-.julia-*/
 
 # Editors and IDEs
 .vscode/
@@ -57,12 +56,7 @@ target/
 .env.local
 .env.*
 
-# System files
-.DS_Store
-Thumbs.db
-
 # Coverage and test artifacts
 coverage/
 htmlcov/
 .coverage
-.pytest_cache/
