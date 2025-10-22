@@ -1,16 +1,46 @@
-#Compiled and build artifacts
-*.pyc
+# Android/Kotlin specific ignores
+*.iml
+*.ipr
+*.iws
+.idea/
+.gradle/
+build/
+*.apk
+*.aar
+*.dex
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# IDE specific
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Gradle cache
+.gradle/
+
+# Build artifacts
 *.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.jar
+*.war
+*.ear
+*.sar
+*.par
 *.zip
-*.gz
 *.tar
+*.gz
 *.tgz
 *.bz2
 *.xz
@@ -30,36 +60,3 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-#Dependencies
-.venv/
-venv/
-node_modules/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-#Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-*.log
-
-#Environment files
-.env
-.env.local
-.env.*
-
-#Editors and IDEs
-.vscode/
-.idea/
-
-#Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
