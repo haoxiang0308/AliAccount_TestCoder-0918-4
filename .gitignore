@@ -1,4 +1,4 @@
-#Compiled and build artifacts
+# Compiled and build artifacts
 *.pyc
 *.class
 *.o
@@ -41,18 +41,24 @@ target/
 *.env.*
 .env
 .env.local
-.coverage
-coverage/
-htmlcov/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.node_modules/
+.env.
+# Dependencies
 .venv/
 venv/
+node_modules/
 .julia/
 julia-*/
 zig*/
 .gradle/
+.mypy_cache/
+.pytest_cache/
+# Editors and IDEs
 .vscode/
 .idea/
+# System files
+.DS_Store
+Thumbs.db
+# Coverage
+coverage/
+htmlcov/
+.coverage
