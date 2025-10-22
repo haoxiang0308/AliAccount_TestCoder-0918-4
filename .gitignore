@@ -1,3 +1,29 @@
 ```
-*.class
+#Compiled and build artifacts
+multiplication_table
+*.nim.c
+*.nim.h
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.exe
+#Dependencies
+node_modules/
+venv/
+.venv/
+target/
+.build/
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+#Environment
+.env
+.env.local
+.env.
+#Editors
+.vscode/
+.idea/
 ```
