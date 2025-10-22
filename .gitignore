@@ -1,42 +1,123 @@
-```
-# Compiled and build artifacts
-*.dart.js
-*.js
-*.map
-*.part.js
-*.dill
-*.cache
-build/
-dist/
-out/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
 
 # Dependencies
-.pub/
-.dart_tool/
-.packages
+venv/
+.venv/
+env/
+lib/
+lib64/
+bin/
+pip-log.txt
+pip-delete-this-directory.txt
 
-# Logs and temp files
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/python*/
+lib64/python*/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+  #  <output>/main.exe
+  #  <output>/main.exe.manifest
+  #  <output>/main.exe.res
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
 *.log
-*.tmp
-*.swp
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# OS generated files
 .DS_Store
 Thumbs.db
-```
+.env
+.env.local
+*.env.*
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.temp
+*~
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Build artifacts
+dist/
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+target/
+.gradle/
+julia-*/
+zig*/
