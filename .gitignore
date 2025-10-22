@@ -1,12 +1,3 @@
 ```
-# R plots and generated files
-Rplots.pdf
-*.pdf
-*.png
 
-# Temporary R files
-*.RData
-*.rds
-*.Rhistory
-*.Rproj.user/
 ```
