@@ -1,1 +1,9 @@
-Nothing should be ignored based on the provided file changes. The added file `math_ops_pkg.ads` appears to be a source code file (likely Ada source file) that should be tracked in version control.
+# Java compiled classes
+*.class
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
