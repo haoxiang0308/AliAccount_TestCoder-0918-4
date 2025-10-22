@@ -1,1 +1,11 @@
-Nothing should be ignored since the added file 'lFO0j8yCV9.f90' is a source code file (.f90 is a Fortran source file extension) and no build artifacts, dependencies, or temporary files are present in the changes.
+# Assembly files
+*.asm
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
