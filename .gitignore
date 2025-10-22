@@ -1,33 +1,16 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
-
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Logs and temp files
+node_modules/
+.pycache/
+dist/
+build/
+.coverage
+coverage/
+htmlcov/
 *.log
 *.tmp
 *.swp
-
-# Environment
+*.swo
 .env
 .env.local
-*.env.*
-
-# Editors
+.env.*
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Build directories
-build/
-dist/
-target/
-```
