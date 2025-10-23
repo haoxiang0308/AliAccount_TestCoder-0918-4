@@ -1,6 +1,6 @@
-# Compiled and build artifacts
+#Compiled and build artifacts
 *.pyc
-__pycache__/
+*.class
 *.o
 *.obj
 *.exe
@@ -8,9 +8,6 @@ __pycache__/
 *.so
 *.a
 *.out
-*.class
-*.jar
-*.war
 *.zip
 *.gz
 *.tar
@@ -34,193 +31,36 @@ __pycache__/
 *.tar.xz
 *.tar.zst
 
-# Dependencies
+#Dependencies
 node_modules/
 venv/
 .venv/
-.julia/
-.julia-*/
-.julia_packages/
-.julia_dev/
-.julia_registry/
-.julia_local/
-.julia_cache/
-.julia_temp/
-.julia_bin/
-.julia_lib/
-.julia_include/
-.julia_test/
-.julia_build/
-.julia_install/
-.julia_source/
-.julia_version/
-.julia_project/
-.julia_manifest/
-.julia_lock/
-.julia_deps/
-.julia_env/
-.julia_settings/
-.julia_config/
-.julia_log/
-.julia_tmp/
-.julia_cache/
-.julia_data/
-.julia_state/
-.julia_run/
-.julia_work/
-.julia_task/
-.julia_worker/
-.julia_process/
-.julia_thread/
-.julia_future/
-.julia_channel/
-.julia_queue/
-.julia_event/
-.julia_signal/
-.julia_timer/
-.julia_scheduler/
-.julia_executor/
-.julia_pool/
-.julia_job/
-.julia_task/
-.julia_worker/
-.julia_process/
-.julia_thread/
-.julia_future/
-.julia_channel/
-.julia_queue/
-.julia_event/
-.julia_signal/
-.julia_timer/
-.julia_scheduler/
-.julia_executor/
-.julia_pool/
-.julia_job/
-.julia_task/
-.julia_worker/
-.julia_process/
-.julia_thread/
-.julia_future/
-.julia_channel/
-.julia_queue/
-.julia_event/
-.julia_signal/
-.julia_timer/
-.julia_scheduler/
-.julia_executor/
-.julia_pool/
-.julia_job/
-.julia_task/
-.julia_worker/
-.julia_process/
-.julia_thread/
-.julia_future/
-.julia_channel/
-.julia_queue/
-.julia_event/
-.julia_signal/
-.julia_timer/
-.julia_scheduler/
-.julia_executor/
-.julia_pool/
-.julia_job/
-.julia_task/
-.julia_worker/
-.julia_process/
-.julia_thread/
-.julia_future/
-.julia_channel/
-.julia_queue/
-.julia_event/
-.julia_signal/
-.julia_timer/
-.julia_scheduler/
-.julia_executor/
-.julia_pool/
-.julia_job/
-.julia_task/
-.julia_worker/
-.julia_process/
-.julia_thread/
-.julia_future/
-.julia_channel/
-.julia_queue/
-.julia_event/
-.julia_signal/
-.julia_timer/
-.julia_scheduler/
-.julia_executor/
-.julia_pool/
-.julia_job/
-.julia_task/
-.julia_worker/
-.julia_process/
-.julia_thread/
-.julia_future/
-.julia_channel/
-.julia_queue/
-.julia_event/
-.julia_signal/
-.julia_timer/
-.julia_scheduler/
-.julia_executor/
-.julia_pool/
-.julia_job/
-.julia_task/
-.julia_worker/
-.julia_process/
-.julia_thread/
-.julia_future/
-.julia_channel/
-.julia_queue/
-.julia_event/
-.julia_signal/
-.julia_timer/
-.julia_scheduler/
-.julia_executor/
-.julia_pool/
-.julia_job/
-.julia_task/
-.julia_worker/
-.julia_process/
-.julia_thread/
-.julia_future/
-.julia_channel/
-.julia_queue/
-.julia_event/
-.julia_signal/
-.julia_timer/
-.julia_scheduler/
-.julia_executor/
-.julia_pool/
-.julia_job/
-.julia_task/
-.julia_worker/
-.julia_process/
-.julia_thread/
-.j......
-    # Build directories
-    dist/
-    build/
-    target/
-    .mypy_cache/
-    .pytest_cache/
-    .coverage/
-    coverage/
-    htmlcov/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-    # Environment and config files
-    .env
-    .env.local
-    .env.*
-    *.env
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
 
-    # Editors and IDEs
-    .vscode/
-    .idea/
-    *.swp
-    *.swo
-    *.log
-    *.tmp
-    .DS_Store
-    Thumbs.db
+#Environment files
+.env
+.env.local
+.env.*
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Coverage and test reports
+coverage/
+htmlcov/
+.coverage
