@@ -1,0 +1,35 @@
+/* 旋转动画 */
+.rotate {
+  width: 100px;
+  height: 100px;
+  background: #3498db;
+  border-radius: 50%;
+  animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 可选：让动画更有趣，添加颜色变化 */
+.rotate-colorful {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(45deg, #3498db, #e74c3c);
+  border-radius: 50%;
+  animation: rotate 2s linear infinite, colorChange 4s linear infinite alternate;
+}
+
+@keyframes colorChange {
+  0% {
+    background: linear-gradient(45deg, #3498db, #e74c3c);
+  }
+  100% {
+    background: linear-gradient(45deg, #f39c12, #9b59b6);
+  }
+}
