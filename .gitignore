@@ -3,12 +3,11 @@
 *.class
 *.o
 *.obj
-*.out
 *.exe
 *.dll
 *.so
 *.a
-*.jar
+*.out
 *.zip
 *.gz
 *.tar
@@ -31,7 +30,6 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-*.cr
 
 #Dependencies
 node_modules/
@@ -40,30 +38,27 @@ venv/
 __pycache__/
 dist/
 build/
+.mypy_cache/
+.pytest_cache/
 target/
 .gradle/
-.julia/
-.julia-*/
-.jl/
-.zig/
-.zig-cache/
 
-#Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
+#Logs and temp files
 *.log
 *.tmp
+*.swp
+*.swo
 
 #Environment files
 .env
 .env.local
-*.env.*
-*.env
+.env.*
 
-#Coverage and test artifacts
+#Editors and IDEs
+.vscode/
+.idea/
+
+#Coverage and testing
 coverage/
 htmlcov/
 .coverage
-.pytest_cache/
