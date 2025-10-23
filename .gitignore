@@ -32,16 +32,15 @@
 *.tar.zst
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
+venv/
+node_modules/
 target/
 .gradle/
+.julia/
+.julia-*/
+.zig/
+.julia-*/
 
 # Editors and IDEs
 .vscode/
@@ -56,11 +55,11 @@ target/
 .env.local
 .env.*
 
-# Coverage and test output
+# Build and distribution directories
+dist/
+build/
+.coverage
 coverage/
 htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+.mypy_cache/
+.pytest_cache/
