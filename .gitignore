@@ -1,39 +1,17 @@
-```
-# Configuration and task files
-*.yaml
-*.yml
-
-# Ansible specific
-ansible_task_*.yaml
-
-# Logs and temp files
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.log
 *.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Node.js
-node_modules/
-
-# Build directories
-dist/
-build/
-target/
-
-# Compression files
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -56,4 +34,27 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+#Dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+julia-*/
+zig*/
+#Editors and IDEs
+.vscode/
+.idea/
+#Environment files
+.env
+.env.local
+.env.*
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
