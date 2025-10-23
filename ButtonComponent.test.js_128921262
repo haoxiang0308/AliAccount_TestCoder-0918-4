@@ -1,0 +1,35 @@
+import React from 'react';
+import { render, screen, fireEvent } from '@testing-library/react';
+import ButtonComponent from './ButtonComponent';
+
+describe('ButtonComponent', () => {
+  test('renders button with children text', () => {
+    render(<ButtonComponent>Click me</ButtonComponent>);
+    const buttonElement = screen.getByText('Click me');
+    expect(buttonElement).toBeInTheDocument();
+  });
+
+  test('calls onClick handler when clicked', () => {
+    const handleClick = jest.fn();
+    render(<ButtonComponent onClick={handleClick}>Click me</ButtonComponent>);
+    
+    const buttonElement = screen.getByTestId('button-component');
+    fireEvent.click(buttonElement);
+    
+    expect(handleClick).toHaveBeenCalledTimes(1);
+  });
+
+  test('is disabled when disabled prop is true', () => {
+    render(<ButtonComponent disabled={true}>Click me</ButtonComponent>);
+    
+    const buttonElement = screen.getByTestId('button-component');
+    expect(buttonElement).toBeDisabled();
+  });
+
+  test('is enabled when disabled prop is false', () => {
+    render(<ButtonComponent disabled={false}>Click me</ButtonComponent>);
+    
+    const buttonElement = screen.getByTestId('button-component');
+    expect(buttonElement).not.toBeDisabled();
+  });
+});
