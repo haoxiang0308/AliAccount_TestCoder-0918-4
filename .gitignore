@@ -1,13 +1,13 @@
 #Compiled and build artifacts
 *.pyc
-*.class
 *.o
 *.obj
-*.out
 *.exe
 *.dll
 *.so
 *.a
+*.out
+*.class
 *.jar
 *.zip
 *.gz
@@ -31,7 +31,6 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-*.cr
 
 #Dependencies
 node_modules/
@@ -46,7 +45,7 @@ target/
 .julia-*/
 .jl/
 .zig/
-.zig-cache/
+zig*/
 
 #Editors and IDEs
 .vscode/
@@ -59,11 +58,15 @@ target/
 #Environment files
 .env
 .env.local
-*.env.*
-*.env
+.env.*
 
 #Coverage and test artifacts
+.coverage
 coverage/
 htmlcov/
-.coverage
 .pytest_cache/
+.mypy_cache/
+
+#System files
+.DS_Store
+Thumbs.db
