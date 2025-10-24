@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `math_ops_pkg.ads` appears to be a source code file (likely Ada source file) that should be tracked in version control.
+```
+# SQL query files
+*.sql
+```
