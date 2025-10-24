@@ -1,26 +1,4 @@
 ```
-# Dart/Flutter
-.dart_tool/
-.dart_tool/
-.packages
-*.log
-*.tmp
-*.swp
-
-# Dependencies
-pubspec.lock
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.fs
 ```
