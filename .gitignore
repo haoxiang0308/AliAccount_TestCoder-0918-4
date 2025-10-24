@@ -1,15 +1,1 @@
-# Go build artifacts
-*.exe
-*.dll
-*.so
-*.a
-*.out
-# Go dependencies
-vendor/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
+Nothing to output - the change list contains only a source code file (.scala) and no build artifacts, dependencies, or temp files that need to be ignored.
