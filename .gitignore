@@ -1,7 +1,1 @@
-```
-# JSON files (if they are build artifacts)
-*.json
-
-# Preserve original rule
-*.log
-```
+Nothing needs to be added to .gitignore since the only change is adding a Python source file (.py) which should not be ignored.
