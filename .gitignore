@@ -1,17 +1,12 @@
 ```
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
 *.out
 
 # Dependencies
-lib/
-libs/
-jars/
-target/
-build/
-dist/
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
@@ -21,20 +16,9 @@ dist/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# OS
-.DS_Store
-Thumbs.db
 ```
