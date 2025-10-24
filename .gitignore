@@ -1,5 +1,1 @@
-(service-config.yaml is a source/config file, so no ignores needed)
-
-```yaml
-
-```
+Nothing to output - the change list contains only a Dart source file (.dart) which should not be ignored.
