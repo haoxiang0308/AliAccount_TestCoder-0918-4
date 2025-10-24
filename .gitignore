@@ -1,24 +1,23 @@
-```
-# Ansible specific
-*.retry
-*.log
+```fsharp
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.sln.docstates
 
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Dependencies
+.paket/
+packages/
+bin/
+obj/
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
+# Editor files
+.vs/
+*.userprefs
+*.user
+*.suo
+*.userosscache
+*.sln.DotSettings
+*.user.DotSettings
 ```
