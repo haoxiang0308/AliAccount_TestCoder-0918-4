@@ -1,24 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# SQL query files (if they are temporary/generated)
+*.sql
 
-# Dependencies
-.nimble/
-nimcache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# If this is a database project, you might want to be more specific
+# For now, assuming it's a temporary/query file that shouldn't be tracked
+users_query_*.sql
 ```
