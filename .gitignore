@@ -1,2 +1,10 @@
-# Lua script files
-*.lua
+```
+# HTML files that appear to be generated/temporary
+*.html
+
+# If these are build artifacts, also consider:
+# build/
+# dist/
+# _site/
+# public/
+```
