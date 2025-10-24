@@ -1,27 +1,4 @@
 ```
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tf.json
-*.tfplan
-*.lock.hcl
-
-# Dependencies
-.terraform.lock.hcl
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
+# CI/CD
+.github/workflows/
 ```
