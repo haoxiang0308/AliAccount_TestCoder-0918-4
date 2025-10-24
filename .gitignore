@@ -1,2 +1,40 @@
 ```
+# Dependencies
+libs/
+.gradle/
+target/
+
+# Compiled and build artifacts
+*.jar
+*.class
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
