@@ -1,4 +1,5 @@
 ```
-# Configuration and source files only - no build artifacts, dependencies, or temp files detected
-# No .gitignore rules needed for this project
+# Temporary/Generated HTML files
+*.html
+!form.html
 ```
