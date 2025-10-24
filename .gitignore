@@ -1,5 +1,40 @@
-(book.xml is a source/config file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-```text
+# Dependencies
+lib/
+libs/
+jars/
+target/
+build/
+dist/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
 ```
