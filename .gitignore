@@ -1,1 +1,7 @@
-(test-workflow.yml is a source/config file, not a build artifact, dependency, or temp file - no ignores needed)
+```
+# SQL query files (if they contain sensitive data or are auto-generated)
+*.sql
+
+# If the SQL file is auto-generated or contains sensitive data
+insert_users_query_*.sql
+```
