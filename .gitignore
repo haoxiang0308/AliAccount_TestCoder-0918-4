@@ -1,42 +1,7 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# JSON files that appear to be build artifacts or temporary files
+*.json
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Thrift files
-*.thrift~
-*.thrift.bak
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-*.whl
+# If these are API response files, they should typically be ignored
+api_response.json
 ```
