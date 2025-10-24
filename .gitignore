@@ -1,13 +1,4 @@
-# Configuration files
-*.yml
-*.yaml
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
+```
+# Compiled and build artifacts
+*.cr
+```
