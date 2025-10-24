@@ -1,5 +1,1 @@
-```
-# API response files
-api_response.json
-random_api_response_*.json
-```
+Nothing to output - the change list contains only a source code file (.adb) and no build artifacts, dependencies, or temp files that need to be ignored.
