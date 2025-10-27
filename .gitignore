@@ -1,27 +1,27 @@
 ```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
 # Dependencies
-node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
-.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Package manager
-package-lock.json
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
+*.env.*
 ```
