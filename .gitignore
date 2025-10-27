@@ -1,1 +1,28 @@
-Nothing needs to be added to .gitignore for this change list. The added file `greeting_widget_12345.dart` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.beam
+*.app
+ebin/
+_build/
+*.o
+*.obj
+
+# Dependencies
+deps/
+_rebar/
+rebar3
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
