@@ -1,12 +1,5 @@
 ```
-#Temp files
-*.tmp
-*.swp
-*.swo
-
-#PowerShell temp files
-tmp.*.ps1
-
-#Logs
-*.log
+# Generated from file changes
+# Thrift generated files
+*.thrift~
 ```
