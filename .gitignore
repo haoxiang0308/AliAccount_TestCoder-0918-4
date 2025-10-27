@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.ex
-```
+Nothing should be ignored in this case. The added files are all source code files (.asm files) which are the primary content of the project and should be tracked in version control. There are no build artifacts, dependency directories, temporary files, or other items that need to be ignored.
