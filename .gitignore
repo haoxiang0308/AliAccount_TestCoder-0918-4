@@ -1,15 +1,5 @@
 ```
-# Configuration files
-*.yml
-*.yaml
-
-# Serverless framework
-.serverless/
-.sls/
-.sls-next/
-
-# Environment files
-.env
-.env.local
-.env.*
+*.sh.swp
+*.sh.swo
+*.tmp
 ```
