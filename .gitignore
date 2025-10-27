@@ -1,27 +1,23 @@
-```
+```gitignore
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
 # Dependencies
-node_modules/
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Package manager
-package-lock.json
-
-# IDE
+# Editors
 .vscode/
 .idea/
-
-# OS
-.DS_Store
-Thumbs.db
 ```
