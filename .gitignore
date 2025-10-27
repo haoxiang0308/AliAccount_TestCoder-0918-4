@@ -1,22 +1,29 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.ez
-ebin/
-_build/
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
 # Dependencies
-deps/
-_rebar/
+*.mat
+*.fig
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
 # Editors
 .vscode/
 .idea/
-# Environment
-.env
-.env.local
-*.env.*
+
+# MATLAB specific
+*.prj
+*.scc
+*.matlab
 ```
