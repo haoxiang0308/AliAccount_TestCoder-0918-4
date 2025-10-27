@@ -1,27 +1,22 @@
 ```
+# Dart tooling
+.dart_tool/
 # Dependencies
-node_modules/
-
+.pub/
+# Build outputs
+build/
+# Logs
+*.log
 # Environment
 .env
 .env.local
 .env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Package manager
-package-lock.json
-
-# IDE
+# Editor
 .vscode/
 .idea/
-
-# OS
+*.swp
+*.swo
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
