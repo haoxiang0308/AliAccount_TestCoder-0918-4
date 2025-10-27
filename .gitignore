@@ -1,20 +1,10 @@
 ```
-# Compiled and build artifacts
-*.solc
-*.abi
-*.bin
-*.json
-# Dependencies
-node_modules/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
-# Editors
-.vscode/
-.idea/
+*.env.*
+
+# Configuration files that might contain sensitive data
+*config*.ini
+db_config_*.ini
 ```
