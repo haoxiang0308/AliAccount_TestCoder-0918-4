@@ -1,0 +1,11 @@
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files that might contain sensitive data
+*.toml
+4k1O95Zm5uWqRGMI.toml
+config_example.toml
+```
