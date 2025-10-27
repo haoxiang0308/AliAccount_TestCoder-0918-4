@@ -1,24 +1,10 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Dependencies
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+tmp.*
 
-# Editors
-.vscode/
-.idea/
-
-# Testing
-*.pytest_cache/
-.mypy_cache/
+# Backup files
+*~
+*.bak
+*.backup
 ```
