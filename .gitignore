@@ -1,23 +1,12 @@
-```kotlin
+```
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.kotlin_metadata
-*.kotlin_built
-*.meta.js
-*.js.map
-
-# Dependencies
-.gradle/
-build/
-out/
-
-# Environment
-.env
-.env.local
-.env.*
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Logs and temp files
 *.log
@@ -27,17 +16,9 @@ out/
 # Editors
 .vscode/
 .idea/
-*.iml
-*.iws
-*.swo
-*.swn
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Environment
+.env
+.env.local
+*.env.*
 ```
