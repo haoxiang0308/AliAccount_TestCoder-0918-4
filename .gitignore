@@ -1,15 +1,43 @@
-```
-# Configuration files
-*.yml
-*.yaml
+```kotlin
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.kotlin_metadata
+*.kotlin_built
+*.meta.js
+*.js.map
 
-# Serverless framework
-.serverless/
-.sls/
-.sls-next/
+# Dependencies
+.gradle/
+build/
+out/
 
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.iws
+*.swo
+*.swn
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 ```
