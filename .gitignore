@@ -1,55 +1,51 @@
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rapp.history
-.Rbuildignore
-.Rinstignore
-.Rprofile
-.Renviron
+```
+# Script files
+*.sh
 
-# General ignores
-*.log
-*.tmp
-*.swp
-.DS_Store
-Thumbs.db
-
-# Environment and dependency directories
-venv/
-.venv/
+# Environment
 .env
 .env.local
 .env.*
 
-# Editor/IDE
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build and distribution
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 dist/
 build/
 target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.pyc
+*.class
 *.o
-*.obj
 *.exe
 *.dll
 *.so
 *.a
+*.obj
 *.out
 
-# Cache directories
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
-node_modules/
+# Coverage
 coverage/
 htmlcov/
-*.coverage
+.coverage
 
 # Compressed files
 *.zip
@@ -74,3 +70,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+```
