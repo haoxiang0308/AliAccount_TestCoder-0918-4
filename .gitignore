@@ -1,12 +1,19 @@
 ```
-# Compiled Scala files
-*.class
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
+*.log
 
 # Temporary files
 *.tmp
-
-# Log files
-*.log
+*.swp
 
 # Environment files
 .env
@@ -19,46 +26,23 @@
 *.swp
 *.swo
 
-# Build artifacts
-dist/
-build/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
-
-# System files
-.DS_Store
-Thumbs.db
-
 # Coverage reports
 coverage/
 htmlcov/
-*.coverage
+.coverage
 
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
+# Python cache
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
 ```
