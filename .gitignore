@@ -1,12 +1,36 @@
 ```
-#Temp files
-*.tmp
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+lib/
+out/
+node_modules/
+
+# Dependencies
+package-lock.json
+yarn.lock
+
+# Editor files
+.vscode/
+.idea/
 *.swp
 *.swo
 
-#PowerShell temp files
-tmp.*.ps1
+# System files
+.DS_Store
+Thumbs.db
 
-#Logs
+# Logs
 *.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+.nyc_output/
 ```
