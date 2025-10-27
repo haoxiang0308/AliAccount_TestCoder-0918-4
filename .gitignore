@@ -1,1 +1,20 @@
-Nothing to output - the change list contains only a source code file (.cs) which should not be ignored.
+```
+# Compiled and build artifacts
+*.solc
+*.abi
+*.bin
+*.json
+# Dependencies
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+```
