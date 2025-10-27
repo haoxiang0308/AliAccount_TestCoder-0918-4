@@ -1,12 +1,16 @@
 ```
-#Temp files
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
 *.tmp
-*.swp
-*.swo
-
-#PowerShell temp files
-tmp.*.ps1
-
-#Logs
 *.log
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
