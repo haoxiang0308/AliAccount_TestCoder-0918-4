@@ -1,6 +1,4 @@
 ```
-# Generated rules based on file changes
-*.json
-
-# Preserve any existing rules if they exist
+# Configuration files
+*.xml
 ```
