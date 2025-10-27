@@ -1,36 +1,41 @@
-```kotlin
+```
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.kotlin_metadata
-*.kotlin_built
-*.meta.js
-*.js.map
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+*.out
 
 # Dependencies
+.venv/
+venv/
+node_modules/
+.julia/
+.zig/
+target/
 .gradle/
-build/
-out/
-
-# Environment
-.env
-.env.local
-.env.*
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+*.out
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.iml
-*.iws
+*.swp
 *.swo
-*.swn
 
 # System files
 .DS_Store
@@ -40,4 +45,28 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+
+# Common compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
