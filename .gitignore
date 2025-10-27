@@ -1,15 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-
-# Serverless framework
-.serverless/
-.sls/
-.sls-next/
-
-# Environment files
-.env
-.env.local
-.env.*
-```
+Nothing to output - the change list contains only a source code file (.ml) which should not be ignored.
