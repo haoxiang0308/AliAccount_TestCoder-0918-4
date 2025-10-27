@@ -1,1 +1,46 @@
-Nothing to output - the change list contains only a source code file (.f90) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Generated from file changes
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.go
+*.thrift.swift
+*.thrift.d
+*.thrift.st
+*.thrift.erl
+*.thrift.csharp
+*.thrift.ipp
+*.thrift.mxml
+*.thrift.as
+*.thrift.p
+*.thrift.clj
+*.thrift.scala
+*.thrift.j
+*.thrift.rs
+*.thrift.lua
+*.thrift.coffee
+*.thrift.ts
+*.thrift.dart
+*.thrift.pl
+*.thrift.lisp
+*.thrift.ml
+*.thrift.x
+*.thrift.go
+*.thrift.rs
+*.thrift.lua
+*.thrift.coffee
+*.thrift.ts
+*.thrift.dart
+*.thrift.pl
+*.thrift.lisp
+*.thrift.ml
+*.thrift.x
+```
