@@ -1,4 +1,8 @@
 ```
-# Generated from file changes
-*.json
+# R-specific ignores
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
 ```
