@@ -1,50 +1,8 @@
 ```
-# Web artifacts
-*.html
-
-# Temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env/
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Build directories
-build/
-dist/
-*.egg
-*.egg-info/
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-
-# Compressed files
+*.class
+*.jar
+*.war
+*.ear
 *.zip
 *.tar
 *.gz
@@ -67,4 +25,37 @@ coverage.xml
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.env
+.env.local
+*.env.*
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+build/
+dist/
+out/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+coverage/
+htmlcov/
+.coverage
+.vscode/
+.idea/
+*.pyc
+*.o
 ```
