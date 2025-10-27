@@ -1,7 +1,38 @@
-```php
-# Compiled and build artifacts
-*.pyc
-*.class
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rbuildignore
+.Rinstignore
+.Rprofile
+.Renviron
+
+# General ignores
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Environment and dependency directories
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build and distribution
+dist/
+build/
+target/
 *.o
 *.obj
 *.exe
@@ -10,41 +41,15 @@
 *.a
 *.out
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Cache directories
 __pycache__/
-dist/
-build/
-target/
-.gradle/
 .mypy_cache/
 .pytest_cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
+.gradle/
+node_modules/
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
 # Compressed files
 *.zip
@@ -69,4 +74,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
