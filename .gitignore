@@ -1,3 +1,24 @@
-(random_c2b4c386.pl is a Perl script file, which is source code and should not be ignored)
+```
+# Temp files
+*.tmp
+*.temp
+temp_*
 
-(empty — output nothing)
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
