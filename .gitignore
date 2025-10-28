@@ -1,9 +1,44 @@
 ```
-# GraphQL files
-.graphql
-*.graphql
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sil
+*.bc
+*.o
+*.a
+*.dylib
+*.so
+*.dll
+*.exe
 
-# Backup GraphQL files
-*9df8fcfe96f384a2.graphql
-*f284e1d32848c4fe.graphql
+# Dependencies
+Packages/
+.build/
+.swift-version
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
