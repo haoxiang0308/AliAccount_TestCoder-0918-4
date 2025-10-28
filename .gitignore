@@ -1,24 +1,28 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+target/
+Cargo.lock
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# Testing
-*.pytest_cache/
-.mypy_cache/
+# Environment
+.env
+.env.local
+*.env.*
 ```
