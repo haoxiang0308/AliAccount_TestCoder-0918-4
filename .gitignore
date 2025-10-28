@@ -1,26 +1,9 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-*.p6c
-*.nqp
+# Configuration files
+*.ini
 
-# Dependencies
-cpanfile.snapshot
-local/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage and testing
-.coverage
-coverage/
-cover_db/
+# Environment files
+.env
+.env.local
+*.env.*
 ```
