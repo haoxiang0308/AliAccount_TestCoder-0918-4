@@ -1,4 +1,7 @@
 ```
-# CI/CD
-.github/workflows/
+# Puppet-related files
+*.pp.bak
+*.pp~
+
+
 ```
