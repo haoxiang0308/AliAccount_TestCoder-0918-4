@@ -1,20 +1,4 @@
 ```
-# Compiled and build artifacts
-*.solc
-*.abi
-*.bin
-*.json
-# Dependencies
-node_modules/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment
-.env
-.env.local
-.env.*
-# Editors
-.vscode/
-.idea/
+# CI/CD
+.github/workflows/
 ```
