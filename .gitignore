@@ -1,4 +1,27 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# The added .graphql files should be versioned
+# Temporary and backup files
+*.bak
+*.tmp
+*.swp
+
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Backup and temporary scripts
+backup_script.sh
+test_file.txt
+tmp.*.bak
 ```
