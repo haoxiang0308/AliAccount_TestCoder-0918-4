@@ -1,6 +1,1 @@
-```
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a Ruby source file (.rb) which should not be ignored.
