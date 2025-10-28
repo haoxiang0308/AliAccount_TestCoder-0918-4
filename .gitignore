@@ -1,1 +1,37 @@
-Nothing should be ignored based on the provided file changes. The added files (KOyuBe3pWz.html, index.html) are HTML source files that should be tracked in version control.
+```
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+out/
+lib/
+
+# Dependencies
+node_modules/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and test reports
+coverage/
+htmlcov/
+*.coverage
+.nyc_output/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
