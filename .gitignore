@@ -1,36 +1,4 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js
-*.tsbuildinfo
-dist/
-build/
-lib/
-out/
-node_modules/
-
-# Dependencies
-package-lock.json
-yarn.lock
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-.nyc_output/
+# Compiled files
+*.cs
 ```
