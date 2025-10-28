@@ -1,7 +1,4 @@
 ```
-# Puppet-related files
-*.pp.bak
-*.pp~
-
-
+# JSON data files
+*.json
 ```
