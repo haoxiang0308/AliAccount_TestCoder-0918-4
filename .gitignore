@@ -1,23 +1,5 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.out
-
-# Dependencies
-cpan/
-local/
-
-# Logs and temp files
-*.log
+node_modules/
+package-lock.json
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
