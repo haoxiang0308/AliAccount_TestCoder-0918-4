@@ -1,4 +1,1 @@
-```
-# GraphQL schema files are source code - don't ignore them
-# The added .graphql files should be versioned
-```
+Nothing should be ignored in this case. The added file `math_module_12345.ml` is a source code file (OCaml/Standard ML), which should not be ignored. Since there are no build artifacts, dependencies, or temporary files in the changes, no .gitignore rules are needed.
