@@ -1,40 +1,38 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.js
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Python
 __pycache__/
-.mypy_cache/
-.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+
+# Build directories
 dist/
 build/
 target/
-.gradle/
+coverage/
+htmlcov/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Compressed files
+# Compression files
 *.zip
 *.gz
 *.tar
@@ -57,12 +55,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# JSON files that might be temporary
-*.json
 ```
