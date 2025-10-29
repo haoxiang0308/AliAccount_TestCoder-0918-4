@@ -1,15 +1,25 @@
 ```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
 # Dependencies
 node_modules/
-venv/
 .venv/
+venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
-target/
-.gradle/
 dist/
 build/
+target/
+.gradle/
 
 # Compiled files
 *.pyc
@@ -27,19 +37,10 @@ build/
 .idea/
 *.swp
 *.swo
-*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Coverage
 coverage/
 htmlcov/
 .coverage
