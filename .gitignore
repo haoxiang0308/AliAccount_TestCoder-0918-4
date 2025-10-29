@@ -1,21 +1,40 @@
 ```
-# Thrift generated files
-*.thrift.g
-*.thrift.c
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.java
-*.thrift.rb
-*.thrift.php
-*.thrift.go
-*.thrift.perl
-*.thrift.cpp
-*.thrift.st
-*.thrift.csharp
-*.thrift.swift
-*.thrift.d
-*.thrift.js
-*.thrift.rs
-*.thrift
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+dist/
+build/
+coverage/
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Test and coverage
+coverage/
+.nyc_output/
+istanbul/
 ```
