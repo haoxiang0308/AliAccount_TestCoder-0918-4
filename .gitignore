@@ -1,1 +1,4 @@
-Nothing should be ignored since the added file '2Hgu3YcOnp.kt' is a source code file (.kt extension indicates Kotlin source code).
+```
+# Compiled and build artifacts
+*.r
+```
