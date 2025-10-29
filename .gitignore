@@ -1,27 +1,6 @@
 ```
-# Dependencies
-node_modules/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Temporary files
 *.tmp
 *.swp
-
-# Package manager
-package-lock.json
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
+*.log
+tmp.*
 ```
