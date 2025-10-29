@@ -1,1 +1,5 @@
-(api_script_template.py and wxz53ish7r.py are Python source files, so no .gitignore rules needed)
+```
+*.sh
+"list_files_*
+list_files_*.sh
+```
