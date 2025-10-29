@@ -1,6 +1,4 @@
 ```
-*.tmp
-*.swp
-*.log
-tmp.*
+# GraphQL files
+*.graphql
 ```
