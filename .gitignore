@@ -1,10 +1,15 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Dependencies
+target/
+# Logs and temp files
+*.log
 *.tmp
-tmp.*
-
-# Backup files
-*~
-*.bak
-*.backup
+*.swp
+# Editors
+.vscode/
+.idea/
 ```
