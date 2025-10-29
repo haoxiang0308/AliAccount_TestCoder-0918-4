@@ -1,13 +1,23 @@
 ```
-# VBA files
-*.vba
+# Compiled and build artifacts
+*.plc
+*.plx
+*.out
 
-# Backup and temporary VBA files
-*.bak
+# Dependencies
+cpan/
+local/
+
+# Logs and temp files
+*.log
 *.tmp
-*~
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
-
-Wait, I need to reconsider. The file `eqmjfxzjmk.vba` appears to be a source code file (VBA file), not a build artifact or temporary file. Based on rule #7, I should not ignore source code files unless they are clearly generated or sensitive. Since there are no other build artifacts or temporary files in the changes, and VBA files are source code, I should not add them to .gitignore.
-
-(empty — output nothing)
