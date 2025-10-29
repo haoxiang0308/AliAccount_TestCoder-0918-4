@@ -1,11 +1,29 @@
-```bash
-# Temporary and backup files
-*.tmp
-*.bak
-*.backup
-*~
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+*.js
 
-# Shell script backups
-*.sh.bak
-*.sh~
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
