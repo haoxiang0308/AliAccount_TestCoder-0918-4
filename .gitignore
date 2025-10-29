@@ -1,4 +1,48 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.o
+*.obj
+*.out
+*.mod
+*.smod
+*.exe
+*.dll
+*.so
+*.a
+
+# Dependencies
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories
+build/
+dist/
+target/
+out/
+bin/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
