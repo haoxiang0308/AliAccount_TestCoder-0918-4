@@ -1,33 +1,26 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
+*.nimble
+*.nims
 *.out
-*.a
-*.so
-*.dll
 *.exe
+*.dll
+*.so
+*.a
+*.obj
 
 # Dependencies
-Packages/
-*.pkg
-*.framework/
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
-.xcodeproj/
-*.xcodeproj/
-*.xcworkspace/
-*.swiftpm/
-
-# System files
-.DS_Store
-Thumbs.db
+.vscode/
+.idea/
 
 # Environment
 .env
