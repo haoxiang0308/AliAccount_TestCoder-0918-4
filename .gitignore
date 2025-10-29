@@ -1,1 +1,1 @@
-Nothing to ignore - the added file `hello_rust.rs` is a source code file and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+Nothing needs to be added to .gitignore for this change list. The file 'ancestor_relations.pl' is a source code file (Prolog file) that should not be ignored.
