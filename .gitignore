@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `pg_connect_7b3a9d2f.py` is a Python source file that should be tracked in version control.
+Nothing should be ignored based on the provided file changes. The only added file is `StringExtension.swift`, which is a Swift source code file and should not be ignored.
