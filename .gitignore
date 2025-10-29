@@ -1,6 +1,1 @@
-```
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-```
+Nothing should be ignored based on the provided changes. The added file `user-profile.component.ts` is a source code file that should be tracked in version control.
