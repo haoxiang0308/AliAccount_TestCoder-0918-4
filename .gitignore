@@ -1,1 +1,3 @@
-Nothing needs to be added to .gitignore for this change list. The added file `greeting_widget_12345.dart` is a source code file that should be tracked in version control.
+(ansible_copy_task.yml and source_file.txt are source/config files, no build artifacts, dependencies, or temp files in the change list)
+
+(empty — output nothing)
