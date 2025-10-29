@@ -1,29 +1,5 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-.crystal/
-lib/
-deps/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Crystal specific
-.cr/
-.sass-cache/
+# SQL query files - assuming these are source files
+# No build artifacts or dependencies detected in changes
+# Current .gitignore is empty and no artifacts present
 ```
