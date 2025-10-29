@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The only added file is `StringExtension.swift`, which is a Swift source code file and should not be ignored.
+```
+zig-cache/
+zig-out/
+*.zig-cache
+```
