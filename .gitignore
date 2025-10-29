@@ -1,32 +1,25 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Build artifacts
+zig-cache/
+zig-out/
 *.o
 *.obj
-dist/
-build/
+*.exe
 *.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-.julia/
+julia-*/
 zig*/
-target/
-.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -34,16 +27,12 @@ target/
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Compressed files
+# Compression files
 *.zip
 *.gz
 *.tar
