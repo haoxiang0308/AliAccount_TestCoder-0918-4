@@ -1,3 +1,30 @@
 ```
-*.xml
+# TypeScript/JavaScript build artifacts
+*.js.map
+*.ts.map
+*.jsx.map
+*.tsx.map
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Build outputs
+dist/
+build/
+out/
 ```
