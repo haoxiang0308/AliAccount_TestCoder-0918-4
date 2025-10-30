@@ -1,18 +1,18 @@
 ```
 # Compiled and build artifacts
-*.beam
+*.mex*
 *.o
 *.obj
+*.a
+*.so
+*.dll
+*.exe
 *.out
 
-# Erlang/OTP specific
-.eunit/
-.coverage/
-.erlang.cookie
-
 # Dependencies
-rebar3/
-_build/
+*.m~
+*.fig
+*.mat
 
 # Logs and temp files
 *.log
