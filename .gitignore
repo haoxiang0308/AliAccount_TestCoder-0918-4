@@ -1,9 +1,9 @@
 ```
-# Image files (build artifacts)
-*.png
-*.jpg
-*.jpeg
-*.bmp
-*.gif
-*.webm
+# Log files
+*.log
+
+# Perl temporary files
+*.pl~
+*.plx~
+*.pm~
 ```
