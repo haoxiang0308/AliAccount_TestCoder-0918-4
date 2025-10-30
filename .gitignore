@@ -1,33 +1,4 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.o
-*.obj
-*.bin
-*.out
-*.elf
-
-# Dependencies
-*.lib
-*.a
-*.so
-*.dll
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Simulation and synthesis tools
-*.fst
-*.ghw
-*.vvp
-iverilog/
-modelsim/
-quartus/
-vivado/
+# VBA files
+*.vba
 ```
