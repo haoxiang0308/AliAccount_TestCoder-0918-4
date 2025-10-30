@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file '8djhailkwf.md' is a markdown file, which is a source/config file and should not be ignored.
+```
+# SQL query files - typically these are source files, not build artifacts
+# No ignores needed for .sql files as they appear to be source code
+```
