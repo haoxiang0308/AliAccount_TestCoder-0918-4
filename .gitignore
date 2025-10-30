@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a source code file (CounterButton.vue) without any build artifacts, dependencies, or temporary files.
+Nothing to ignore - the change list contains only a source code file (.adb) without any build artifacts, dependencies, or temporary files.
