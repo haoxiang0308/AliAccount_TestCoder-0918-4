@@ -1,4 +1,1 @@
-```
-*.tmp
-*.hcl
-```
+Nothing should be ignored based on the provided file changes. The added file 'y5bexfj33j.py' is a source code file and should not be ignored.
