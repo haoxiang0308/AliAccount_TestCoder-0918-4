@@ -1,8 +1,39 @@
 ```
-# GraphQL files
-*.graphql
+# Database files
+*.db
 
-# If this is a generated file, you might want to ignore it
-# Otherwise, remove this line if it's a source file
-d280c2a53940b721.graphql
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Build directories
+dist/
+build/
+target/
 ```
