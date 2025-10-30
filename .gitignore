@@ -1,8 +1,21 @@
 ```
-# Database configuration files
-*.ini
-!*.ini
-db_*.ini
-config_*.ini
-database_*.ini
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
