@@ -1,18 +1,3 @@
-```gitignore
-# Temporary PowerShell script files
-*.ps1~
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+```
+hello_golang_abcd123.go
 ```
