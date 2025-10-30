@@ -1,1 +1,23 @@
-Nothing should be ignored based on the provided file changes. The added file '8yi1htglf0.py' is a Python source file and should not be added to .gitignore.
+```
+# Compiled files
+*.class
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
