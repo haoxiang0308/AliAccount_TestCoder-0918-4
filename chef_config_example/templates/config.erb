@@ -1,0 +1,15 @@
+# Arquivo de configuração gerado por template Chef
+# Criado em <%= Time.now.strftime('%Y-%m-%d %H:%M:%S') %>
+
+[database]
+host = <%= @database_host %>
+port = <%= @database_port %>
+name = <%= @database_name %>
+
+[server]
+port = <%= @server_port %>
+debug = <%= @debug_mode %>
+
+[app]
+name = <%= @app_name %>
+version = <%= @version %>
