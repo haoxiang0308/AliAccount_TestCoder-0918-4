@@ -1,16 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-target/
-Cargo.lock
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
@@ -21,8 +13,20 @@ Cargo.lock
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+pip-log.txt
+pipenv.lock
+
+# Build directories
+build/
+dist/
 ```
