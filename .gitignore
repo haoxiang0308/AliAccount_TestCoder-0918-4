@@ -1,26 +1,4 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-*.p6c
-*.nqp
-
-# Dependencies
-cpanfile.snapshot
-local/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage and testing
-.coverage
-coverage/
-cover_db/
+__pycache__/
+*.pyc
 ```
