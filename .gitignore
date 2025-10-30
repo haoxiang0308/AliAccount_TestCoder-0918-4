@@ -1,5 +1,1 @@
-```
-node_modules/
-package-lock.json
-*.tmp
-```
+(random_groovy_script.groovy is a source code file, so it should not be ignored)
