@@ -1,19 +1,32 @@
 ```
-# Temp files
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+# Logs and temp files
+*.log
 *.tmp
-
-# Backup files
-*~
-.#*
-*.bak
-*.backup
-
-# OS generated files
+*.swp
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# System files
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Icon?
-apidoc/
-doc/
-docs/
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+# Python specific
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
 ```
