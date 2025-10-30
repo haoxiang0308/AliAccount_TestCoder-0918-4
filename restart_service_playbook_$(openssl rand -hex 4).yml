@@ -1,0 +1,28 @@
+#!/bin/bash
+# Since we need to create a random filename, I'll create a script that generates the playbook with a random name
+RAND_NAME=$(openssl rand -hex 4)
+cat > "/workspace/restart_service_$RAND_NAME.yml" << 'EOF'
+---
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart service
+      systemd:
+        name: "{{ service_name | default('nginx') }}"
+        state: restarted
+      notify: 
+        - wait for service
+
+    - name: Reload systemd daemon
+      systemd:
+        daemon_reload: yes
+
+  handlers:
+    - name: wait for service
+      wait_for:
+        port: "{{ service_port | default(80) }}"
+        delay: 2
+        timeout: 30
+EOF
+echo "Created Ansible playbook: /workspace/restart_service_$RAND_NAME.yml"
