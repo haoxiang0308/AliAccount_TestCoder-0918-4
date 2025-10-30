@@ -1,37 +1,9 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js
-*.tsbuildinfo
-dist/
-build/
-out/
-lib/
-
-# Dependencies
-node_modules/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Coverage and test reports
-coverage/
-htmlcov/
-*.coverage
-.nyc_output/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Configuration files (if they contain sensitive data)
+*.ini
 ```
