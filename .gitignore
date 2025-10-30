@@ -1,12 +1,47 @@
 ```
-#Temp files
+# Temporary files
 *.tmp
+tmp.*
+
+# Shell script temporary files
+*.sh.swp
+*.sh~
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.julia/
+.zig/
+
+# Build artifacts
+dist/
+build/
+target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
-#PowerShell temp files
-tmp.*.ps1
-
-#Logs
-*.log
+# System files
+.DS_Store
+Thumbs.db
 ```
