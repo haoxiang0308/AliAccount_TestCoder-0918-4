@@ -1,5 +1,1 @@
-```
-# SQL query files - assuming these are source files
-# No build artifacts or dependencies detected in changes
-# Current .gitignore is empty and no artifacts present
-```
+Nothing should be ignored based on the provided file changes, as only a Python source file (`tf_linear_regression_model_98765.py`) was added without any build artifacts, dependencies, or temporary files.
