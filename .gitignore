@@ -2,16 +2,12 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
 
 # Dependencies
-target/
-.cargo/
-Cargo.lock
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
@@ -32,6 +28,29 @@ coverage/
 htmlcov/
 .coverage
 
-# User data files
-user_data_*.txt
+# Distribution
+dist/
+build/
+target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Node
+node_modules/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
