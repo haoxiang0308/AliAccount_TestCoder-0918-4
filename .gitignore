@@ -1,1 +1,1 @@
-Nothing to output - the added file 'get-user-info.ps1' is a PowerShell script file which is source code and should not be ignored. Since there are no build artifacts, dependencies, or temporary files in the changes, no .gitignore rules are needed.
+Nothing needs to be added to .gitignore for this change list. The file 'series_sum.m' is a source code file (MATLAB/Octave) and should not be ignored.
