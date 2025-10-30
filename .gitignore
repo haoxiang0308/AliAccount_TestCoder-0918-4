@@ -1,5 +1,4 @@
 ```
-# JSON files that appear to be API responses or temporary data
-api_response.json
-fGwX0EmYD0Q9.json
+# Configuration files
+*.ini
 ```
