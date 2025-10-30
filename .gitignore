@@ -3,25 +3,67 @@
 *.o
 *.obj
 *.out
-# Dependencies
-node_modules/
-# Logs and temp files
+*.bin
+*.hex
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.vvp
+*.elab
+*.sim
+*.bit
+*.bin
+*.sof
+*.pof
+*.jed
+*.svf
+*.pcf
+*.sdf
+*.sdc
+*.xdc
+*.tcl
 *.log
 *.tmp
-*.swp
-# Environment
-.env
-.env.local
-*.env.*
-# Editors
+*.bak
+*.~
+*~
+# Simulation and synthesis outputs
+sim/
+sim_/
+simulation/
+synth/
+synthesis/
+work/
+work-obj93.cf
+# Testbench outputs
+tb_*.v
+test_*.v
+*_tb.v
+*_test.v
+# Logs
+*.log
+# Backup files
+*.bak
+*~
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+ENV/
+.venv/
+venv.bak/
+# Editor files
 .vscode/
 .idea/
-# Swift build artifacts
-*.swiftmodule
-*.swiftdoc
-*.dSYM/
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-*.xcuserdatad/
+*.swp
+*.swo
+# System files
+.DS_Store
+Thumbs.db
 ```
