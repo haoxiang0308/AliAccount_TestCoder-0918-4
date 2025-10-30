@@ -1,0 +1,12 @@
+Status   Name               DisplayName
+------   ----               -----------
+Running  Spooler            Print Spooler
+Running  Themes             Themes
+Running  AudioSrv           Windows Audio
+Running  Dhcp               DHCP Client
+Running  Dnscache           DNS Client
+Running  WinHttpAutoProxySvc  Web Proxy Auto-Discovery Service
+Running  WlanSvc            WLAN AutoConfig
+Running  TimeBrokerSvc      Time Broker
+Running  ShellHWDetection   Shell Hardware Detection
+Running  Schedule           Task Scheduler
