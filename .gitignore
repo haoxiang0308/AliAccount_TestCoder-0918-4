@@ -1,23 +1,25 @@
 ```
 # Compiled and build artifacts
-*.nimble
-*.nims
-*.so
+*.beam
 *.o
 *.obj
 *.out
+
 # Dependencies
-.nimble/
-nimcache/
+ebin/
+deps/
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
-# Editors
-.vscode/
-.idea/
 ```
