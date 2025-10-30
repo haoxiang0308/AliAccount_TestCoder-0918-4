@@ -1,35 +1,42 @@
 ```
 # Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sil
+*.bc
 *.o
-*.obj
-*.out
+*.a
+*.dylib
+*.so
+*.framework
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+Pods/
+Carthage/
+.swift-version
+
+# Build directories
+build/
+DerivedData/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
+*.swp
+*~
 
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
-*.dylib
-*.test
-*.prof
-cover.out
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
