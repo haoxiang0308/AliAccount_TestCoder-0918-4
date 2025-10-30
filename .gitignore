@@ -1,32 +1,28 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
+# Terraform and infrastructure
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
 
-# Dependencies
-cpan/
-lib/
-blib/
-
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
-*.bak
-*.old
 
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Backup and swap files
+*~
+*.bak
+*.backup
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```
