@@ -1,27 +1,3 @@
 ```
-# VBA specific ignores
-*.vba.bak
-*.vba~
-
-# Backup files
-*.bak
-*~
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+math_module_46596056.ml
 ```
