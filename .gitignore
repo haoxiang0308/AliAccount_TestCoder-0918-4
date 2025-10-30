@@ -1,23 +1,19 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.out
-
-# Dependencies
-cpan/
-local/
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
 
-# Editors
-.vscode/
-.idea/
+# Backup files
+*~
+.#*
+*.bak
+*.backup
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
+ehthumbs.db
+Icon?
+apidoc/
+doc/
+docs/
 ```
