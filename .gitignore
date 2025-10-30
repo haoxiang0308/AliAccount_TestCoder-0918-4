@@ -1,13 +1,14 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -17,19 +18,30 @@ vendor/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Go-specific
-*.exe
-*.dll
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
 *.so
-*.a
-*.dylib
-*.test
-*.prof
-cover.out
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
 ```
