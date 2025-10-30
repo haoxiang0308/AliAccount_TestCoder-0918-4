@@ -1,14 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.swp
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+Nothing to output - the added file 'MyRandomViewController.swift' is a source code file and should not be ignored.
