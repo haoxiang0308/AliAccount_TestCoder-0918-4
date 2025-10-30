@@ -1,1 +1,9 @@
-Nothing should be ignored based on the provided file changes. The added file '8yi1htglf0.py' is a Python source file and should not be added to .gitignore.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files
+db_settings_*.ini
+```
