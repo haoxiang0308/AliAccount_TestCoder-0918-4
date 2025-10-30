@@ -1,7 +1,10 @@
 ```
-# Compiled files
-*.class
+# Generated from file changes
+# Thrift generated files
+*.thrift~
 
-# Output files
-*.txt
+# Backup and temp files
+*.tmp
+*.bak
+*~
 ```
