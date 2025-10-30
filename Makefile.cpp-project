@@ -1,0 +1,59 @@
+# Makefile for C++ project
+
+# Compiler
+CXX = g++
+
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+
+# Source directory
+SRC_DIR = src
+
+# Build directory
+BUILD_DIR = build
+
+# Test directory
+TEST_DIR = test
+
+# Source files
+SOURCES = $(wildcard $(SRC_DIR)/*.cpp)
+
+# Object files
+OBJECTS = $(SOURCES:$(SRC_DIR)/%.cpp=$(BUILD_DIR)/%.o)
+
+# Executable name
+TARGET = main
+
+# Test executable name
+TEST_TARGET = test_runner
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+
+# Link the executable
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $(TARGET)
+
+# Compile source files to object files
+$(BUILD_DIR)/%.o: $(SRC_DIR)/%.cpp
+	@mkdir -p $(BUILD_DIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target
+test: $(TEST_TARGET)
+	./$(TEST_TARGET)
+
+# Build test executable (example - assumes test files exist)
+$(TEST_TARGET): build
+	# Add your test compilation command here
+	# For example: $(CXX) $(CXXFLAGS) $(TEST_DIR)/*.cpp -o $(TEST_TARGET) -lgtest -lgtest_main
+
+# Clean target
+clean:
+	rm -rf $(BUILD_DIR) $(TARGET) $(TEST_TARGET)
+
+# Phony targets
+.PHONY: all build test clean
