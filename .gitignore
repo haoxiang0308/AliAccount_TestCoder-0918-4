@@ -1,11 +1,16 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Configuration files (if they follow common patterns)
-*.ini
+# Dependencies
+vendor/bundle/
+.bundle/
 
 # Logs and temp files
 *.log
@@ -16,14 +21,12 @@
 .vscode/
 .idea/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
 .env
 .env.local
+*.env.*
 ```
