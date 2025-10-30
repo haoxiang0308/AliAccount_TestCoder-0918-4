@@ -1,18 +1,3 @@
-```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
+(tv26mqu5f8.py is a source file, so no .gitignore rules needed)
 
-# Dependencies
-ebin/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-```
+(empty)
