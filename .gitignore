@@ -1,5 +1,7 @@
 ```
-# Temp files
-*.tmp
-tmp.*.toml
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
 ```
