@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Kotlin source file (.kt) which should not be ignored.
+Nothing needs to be ignored since only a Python source file was added.
