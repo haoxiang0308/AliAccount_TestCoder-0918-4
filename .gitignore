@@ -1,9 +1,3 @@
 ```
-# Configuration files
-*.ini
-
-# Environment files
-.env
-.env.local
-*.env.*
+test_string_reversal_4567.py
 ```
