@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided changes. The added file `GreetingComponent.jsx` is a source code file that should be tracked in version control.
+```
+# System files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# PowerShell
+*.ps1
+```
