@@ -1,15 +1,14 @@
-```
+```php
 # Compiled and build artifacts
-*.ex
 *.pyc
 *.class
 *.o
 *.obj
-*.out
 *.exe
 *.dll
 *.so
 *.a
+*.out
 
 # Dependencies
 node_modules/
