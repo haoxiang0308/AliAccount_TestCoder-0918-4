@@ -1,4 +1,1 @@
-```
-# GraphQL files
-*.graphql
-```
+Nothing to output - the added files are Scala source files (.scala) which should not be ignored.
