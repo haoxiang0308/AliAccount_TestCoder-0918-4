@@ -1,1 +1,26 @@
-Nothing to output - the added file 'is_even.pl' is a source code file (.pl extension indicates Perl) and should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.out
+
+# Dependencies
+.mltmp/
+julia-*/
+zig*/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
