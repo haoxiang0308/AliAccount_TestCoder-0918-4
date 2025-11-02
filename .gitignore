@@ -1,4 +1,4 @@
 ```
-# Configuration files
-*.hcl
+# Compiled and build artifacts
+*.cr
 ```
