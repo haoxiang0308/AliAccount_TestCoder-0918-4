@@ -1,5 +1,4 @@
 ```
-# Generated from file changes
-# Thrift generated files
-*.thrift~
+# Compiled and build artifacts
+*.cr
 ```
