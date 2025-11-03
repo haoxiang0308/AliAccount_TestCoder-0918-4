@@ -1,14 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.swp
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a single Ruby source file being added without any build artifacts, dependencies, or temporary files.
