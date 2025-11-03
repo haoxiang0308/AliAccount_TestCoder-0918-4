@@ -1,26 +1,21 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-*.p6c
-*.nqp
-
+*.beam
+*.app
+*.ez
+ebin/
+_build/
 # Dependencies
-cpanfile.snapshot
-local/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
+rebar3/
+erl_crash.dump
 # Editors
 .vscode/
 .idea/
-
-# Coverage and testing
-.coverage
-coverage/
-cover_db/
+*.swp
+*.swo
+# Logs and temp files
+*.log
+*.tmp
+# OTP specific
+*.dump
 ```
