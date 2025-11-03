@@ -1,1 +1,28 @@
-(empty)
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.rs.bk
+*.o
+*.obj
+
+# Dependencies
+target/
+**/Cargo.lock
+
+# Temp files
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Generated files
+user_data_*.json
+```
