@@ -1,49 +1,28 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.hi
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
+.zigmod/
+deps/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 *.swp
-*~
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
-
-# Build directories
-dist/
-build/
-*.egg-info/
-
-# Coverage reports
-.coverage
-htmlcov/
-coverage/
-
-# Environment
-.env
-.env.local
-.env.*
 ```
