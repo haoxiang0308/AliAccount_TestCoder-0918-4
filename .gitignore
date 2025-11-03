@@ -1,4 +1,30 @@
 ```
+# Compiled and build artifacts
+*.exs~
+
+# Dependencies
+.deps/
+_build/
+
+# Logs and temp files
+*.log
 *.tmp
-*.hcl
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Mix build artifacts
+ebin/
+include/
+lib/
+priv/
 ```
