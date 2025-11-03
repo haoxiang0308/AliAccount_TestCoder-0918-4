@@ -1,1 +1,40 @@
-Nothing should be ignored based on the provided file changes. The added file `pg_connect_7b3a9d2f.py` is a Python source file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.mex*
+*.obj
+*.o
+*.out
+*.bin
+*.exe
+*.dll
+*.so
+*.a
+
+# Dependencies
+*.m~
+*.mat
+*.fig
+*.p
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MATLAB specific
+*.fig
+*.mat
+*.m~
+```
