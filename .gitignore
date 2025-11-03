@@ -1,1 +1,39 @@
-Nothing should be ignored in this case. The added file `math_module_12345.ml` is a source code file (OCaml/Standard ML), which should not be ignored. Since there are no build artifacts, dependencies, or temporary files in the changes, no .gitignore rules are needed.
+```
+# Compiled and build artifacts
+*.class
+*.jar
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+
+# Build directories
+build/
+target/
+
+# Dependencies
+libs/
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Maven specific
+mvn_compile.log
+target/
+
+# Generated files
+libs/GeneratedFile_*.kt
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
