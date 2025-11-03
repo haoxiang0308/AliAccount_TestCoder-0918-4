@@ -1,4 +1,1 @@
-```
-# Build system
-Makefile_963efc47abfb
-```
+Nothing should be ignored based on the provided file changes. The only added file is `codigo_824ed37e.md`, which is a markdown source file and should not be ignored.
