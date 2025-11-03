@@ -1,20 +1,36 @@
-```
-# VBA specific ignores
-*.frx
-*.bas
-*.cls
-*.vba
-*.frm
+```rust
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+target/
 
-# Editor/IDE files
-*.tmp
+# Dependencies
+Cargo.lock
+vendor/
+.cargo/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Backup files
-*~
-\#*\#
-*.bak
-*.~*
+# Rust-specific
+**/target/
+Cargo.lock
 ```
