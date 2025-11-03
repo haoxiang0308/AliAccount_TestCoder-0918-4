@@ -1,3 +1,36 @@
 ```
-test_string_reversal_4567.py
+# Kubernetes/YAML config
+*.yaml
+*.yml
+
+# Environment and temporary files
+.env
+.env.local
+*.tmp
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts and dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+target/
+.venv/
+venv/
+.env
+.env.local
+.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
