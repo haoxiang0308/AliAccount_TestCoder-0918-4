@@ -3,13 +3,10 @@
 *.o
 *.obj
 *.out
-*.ali
 
 # Dependencies
-*.lib
-*.a
-*.so
-*.dll
+.julia/
+.zig/
 
 # Logs and temp files
 *.log
@@ -20,6 +17,8 @@
 .vscode/
 .idea/
 
-# Build directories
-obj/
+# Environment
+.env
+.env.local
+*.env.*
 ```
