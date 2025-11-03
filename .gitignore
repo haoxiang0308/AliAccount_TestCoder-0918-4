@@ -1,1 +1,25 @@
-Nothing should be ignored based on the provided file changes. The added files (KOyuBe3pWz.html, index.html) are HTML source files that should be tracked in version control.
+```
+# SQL-related build artifacts or temp files
+*.sql.log
+*.tmp
+
+# If there are any compiled/derived SQL files
+*.sqlc
+*.out
+
+# Environment files (if any SQL project specific)
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+*.out
+```
