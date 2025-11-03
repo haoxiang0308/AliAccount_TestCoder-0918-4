@@ -1,4 +1,8 @@
 ```
-# Configuration files
-*.xml
+# Compiled files
+*.hi
+*.o
+
+# Temp files
+*.txt
 ```
