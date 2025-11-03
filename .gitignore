@@ -1,13 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+Nothing needs to be added to .gitignore since the only change is adding a single HTML file (`hello_world_random.html`), which is a source file and should be tracked in version control.
