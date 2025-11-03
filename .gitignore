@@ -1,49 +1,35 @@
 ```
-# Compiled and binary files
-*.o
-*.obj
+*.tmp
+*.log
+*.swp
 *.out
 *.exe
 *.dll
 *.so
 *.a
+*.obj
 *.pyc
 __pycache__/
-
-# Dependencies
+*.class
 node_modules/
 venv/
 .venv/
 .env
 .env.local
 *.env.*
-
-# Build artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
 dist/
 build/
 target/
-*.class
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Coverage
+.gradle/
+.mypy_cache/
+.pytest_cache/
 coverage/
 htmlcov/
 .coverage
-
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -62,4 +48,8 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
