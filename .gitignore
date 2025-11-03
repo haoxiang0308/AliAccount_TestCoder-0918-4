@@ -1,8 +1,8 @@
 ```
-# GraphQL files
-*.graphql
-
-# If this is a generated file, you might want to ignore it
-# Otherwise, remove this line if it's a source file
-d280c2a53940b721.graphql
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
 ```
