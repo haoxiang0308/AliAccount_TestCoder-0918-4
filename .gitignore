@@ -1,5 +1,1 @@
-```
-# PowerShell script backup/swap files
-*.ps1~
-*~
-```
+Nothing should be ignored based on the provided file changes. The added file `lf6pangoz3.html` is a source code file that should be tracked in version control.
