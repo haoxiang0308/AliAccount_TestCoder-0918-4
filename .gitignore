@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The only added file is a Scala source file (`sum_function_12345.scala`), which is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+Nothing should be ignored since only a Lua source file was added.
