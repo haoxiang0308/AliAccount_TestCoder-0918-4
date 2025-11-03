@@ -1,0 +1,43 @@
+/* Flexbox Grid Layout */
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.grid-item {
+  flex: 1 1 calc(33.333% - 20px); /* 3 columns by default */
+  min-width: 250px; /* Minimum width before wrapping */
+  background-color: #f0f0f0;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .grid-item {
+    flex: 1 1 calc(50% - 20px); /* 2 columns on smaller screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-item {
+    flex: 1 1 100%; /* 1 column on mobile */
+  }
+}
+
+/* Styling for visual appeal */
+.grid-item h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.grid-item p {
+  color: #666;
+  line-height: 1.6;
+}
