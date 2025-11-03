@@ -1,0 +1,33 @@
+# Exemplo de Makefile com dependências entre alvos
+
+# Variáveis
+CC = gcc
+CFLAGS = -Wall -g
+TARGET = program
+SOURCES = main.c utils.c
+OBJECTS = $(SOURCES:.c=.o)
+
+# Alvo principal
+$(TARGET): $(OBJECTS)
+	$(CC) $(OBJECTS) -o $(TARGET)
+
+# Dependências entre os arquivos objeto e seus códigos-fonte
+main.o: main.c
+	$(CC) $(CFLAGS) -c main.c
+
+utils.o: utils.c utils.h
+	$(CC) $(CFLAGS) -c utils.c
+
+# Alvo para limpar os arquivos gerados
+clean:
+	rm -f $(OBJECTS) $(TARGET)
+
+# Alvo para executar o programa
+run: $(TARGET)
+	./$(TARGET)
+
+# Alvo para verificar a existência de dependências
+check: $(SOURCES)
+	@echo "Arquivos fonte estão presentes"
+
+.PHONY: clean run check
