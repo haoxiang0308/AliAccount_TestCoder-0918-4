@@ -1,19 +1,28 @@
-```bash
-# Environment and temp files
-.env
-.env.local
-*.env.*
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.exe
+
+# Dependencies
+__pycache__/
+*.pyc
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Output files from the program
+salida_*.txt
 ```
