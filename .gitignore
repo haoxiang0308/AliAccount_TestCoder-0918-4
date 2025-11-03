@@ -1,33 +1,28 @@
 ```
 # Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.bas
+*.vba
 
 # Dependencies
-Pods/
-Carthage/
-DerivedData/
-build/
-.xcodeproj/project.xcworkspace/xcuserdata/
-.xcodeproj/xcuserdata/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# macOS
-.DS_Store
 ```
