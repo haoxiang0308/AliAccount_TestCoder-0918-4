@@ -4,14 +4,21 @@
 __pycache__/
 *.o
 *.obj
+dist/
+build/
+*.class
+*.exe
+*.dll
+*.so
+*.a
 *.out
 
 # Dependencies
 .venv/
 venv/
 node_modules/
-dist/
-build/
+.julia/
+.zig/
 target/
 .gradle/
 .mypy_cache/
@@ -22,6 +29,8 @@ target/
 *.tmp
 *.swp
 *.swo
+*.bak
+*.cache
 
 # Environment
 .env
@@ -31,12 +40,23 @@ target/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+iTunes_Control/
+*.DS_Store
+*.tmp
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
