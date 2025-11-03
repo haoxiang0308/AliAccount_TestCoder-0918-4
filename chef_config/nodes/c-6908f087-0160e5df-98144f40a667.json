@@ -1,0 +1,3995 @@
+{
+  "name": "c-6908f087-0160e5df-98144f40a667",
+  "normal": {
+    "tags": [
+
+    ]
+  },
+  "default": {
+    "audit": {
+      "inspec_backend_cache": true,
+      "reporter": null,
+      "fetcher": null,
+      "insecure": null,
+      "quiet": true,
+      "profiles": {
+
+      },
+      "inputs": {
+
+      },
+      "attributes": {
+
+      },
+      "waiver_file": null,
+      "json_file": {
+        "location": "/var/chef/compliance_reports/compliance-20251103182003.json"
+      },
+      "run_time_limit": 1.0,
+      "result_message_limit": 10000,
+      "result_include_backtrace": false,
+      "control_results_limit": 50,
+      "chef_node_attribute_enabled": true,
+      "compliance_phase": false,
+      "interval": {
+        "enabled": false,
+        "time": 1440
+      }
+    }
+  },
+  "automatic": {
+    "kernel": {
+      "name": "Linux",
+      "release": "4.19.91-c8dfc93.al7.x86_64",
+      "version": "#1 SMP Tue Sep 26 10:25:51 UTC 2023",
+      "machine": "x86_64",
+      "processor": "unknown",
+      "os": "GNU/Linux",
+      "modules": {
+
+      }
+    },
+    "memory": {
+      "swap": {
+        "cached": "0kB",
+        "total": "0kB",
+        "free": "0kB"
+      },
+      "hugepages": {
+        "total": "0",
+        "free": "0",
+        "reserved": "0",
+        "surplus": "0"
+      },
+      "directmap": {
+        "4k": "8192kB",
+        "2M": "950272kB",
+        "1G": "0kB"
+      },
+      "total": "546884kB",
+      "free": "6424kB",
+      "available": "196772kB",
+      "buffers": "19644kB",
+      "cached": "95324kB",
+      "active": "351700kB",
+      "inactive": "69540kB",
+      "dirty": "300kB",
+      "writeback": "0kB",
+      "anon_pages": "306264kB",
+      "mapped": "25292kB",
+      "slab": "99636kB",
+      "slab_reclaimable": "86640kB",
+      "slab_unreclaim": "12996kB",
+      "page_tables": "1880kB",
+      "nfs_unstable": "0kB",
+      "bounce": "0kB",
+      "commit_limit": "273440kB",
+      "committed_as": "576584kB",
+      "vmalloc_total": "34359738367kB",
+      "vmalloc_used": "0kB",
+      "vmalloc_chunk": "0kB",
+      "hugepage_size": "2048kB",
+      "hugetlb": "0kB"
+    },
+    "network": {
+      "interfaces": {
+
+      }
+    },
+    "counters": {
+      "network": {
+
+      }
+    },
+    "lsb": {
+
+    },
+    "os": "linux",
+    "os_version": "4.19.91-c8dfc93.al7.x86_64",
+    "platform": "debian",
+    "platform_version": "12",
+    "platform_family": "debian",
+    "uptime_seconds": 222,
+    "uptime": "3 minutes 42 seconds",
+    "idletime_seconds": 365,
+    "idletime": "6 minutes 05 seconds",
+    "dmi": {
+
+    },
+    "cpu": {
+      "numa_node_cpus": {
+        "0": [
+          0,
+          1
+        ]
+      },
+      "vulnerability": {
+        "itlb_multihit": "Not affected",
+        "l1tf": "Not affected",
+        "mds": "Not affected",
+        "meltdown": "Not affected",
+        "spec_store_bypass": "Mitigation; Speculative Store Bypass disabled via prctl and seccomp",
+        "spectre_v1": "Mitigation; usercopy/swapgs barriers and __user pointer sanitization",
+        "spectre_v2": "Mitigation; Enhanced IBRS, IBPB conditional, RSB filling",
+        "tsx_async_abort": "Not affected"
+      },
+      "architecture": "x86_64",
+      "cpu_opmodes": [
+        "32-bit",
+        "64-bit"
+      ],
+      "address_sizes": [
+        "46 bits physical",
+        "48 bits virtual"
+      ],
+      "byte_order": "little endian",
+      "cpus": 2,
+      "cpus_online": 2,
+      "vendor_id": "GenuineIntel",
+      "model_name": "Intel(R) Xeon(R) Processor @ 2.50GHz",
+      "family": "6",
+      "model": "85",
+      "threads_per_core": 1,
+      "cores_per_socket": 2,
+      "sockets": 1,
+      "stepping": "7",
+      "bogomips": "5000.00",
+      "flags": [
+        "3dnowprefetch",
+        "abm",
+        "adx",
+        "aes",
+        "apic",
+        "arch_capabilities",
+        "avx",
+        "avx2",
+        "avx512_vnni",
+        "avx512bw",
+        "avx512cd",
+        "avx512dq",
+        "avx512f",
+        "avx512vl",
+        "bmi1",
+        "bmi2",
+        "clflush",
+        "clflushopt",
+        "clwb",
+        "cmov",
+        "constant_tsc",
+        "cpuid",
+        "cpuid_fault",
+        "cx16",
+        "cx8",
+        "de",
+        "erms",
+        "f16c",
+        "fma",
+        "fpu",
+        "fsgsbase",
+        "fxsr",
+        "ht",
+        "hypervisor",
+        "ibpb",
+        "ibrs",
+        "ibrs_enhanced",
+        "invpcid",
+        "invpcid_single",
+        "lahf_lm",
+        "lm",
+        "mca",
+        "mce",
+        "md_clear",
+        "mmx",
+        "movbe",
+        "mpx",
+        "msr",
+        "mtrr",
+        "nonstop_tsc",
+        "nopl",
+        "nx",
+        "pae",
+        "pat",
+        "pcid",
+        "pclmulqdq",
+        "pdpe1gb",
+        "pge",
+        "pni",
+        "popcnt",
+        "pse",
+        "pse36",
+        "rdrand",
+        "rdseed",
+        "rdtscp",
+        "rep_good",
+        "sep",
+        "smap",
+        "smep",
+        "ss",
+        "ssbd",
+        "sse",
+        "sse2",
+        "sse4_1",
+        "sse4_2",
+        "ssse3",
+        "stibp",
+        "syscall",
+        "tsc",
+        "tsc_adjust",
+        "tsc_deadline_timer",
+        "tsc_known_freq",
+        "umip",
+        "vme",
+        "x2apic",
+        "xgetbv1",
+        "xsave",
+        "xsavec",
+        "xsaveopt",
+        "xsaves",
+        "xtopology"
+      ],
+      "hypervisor_vendor": "KVM",
+      "virtualization_type": "full",
+      "l1d_cache": "64 KiB (2 instances)",
+      "l1i_cache": "64 KiB (2 instances)",
+      "l2_cache": "2 MiB (2 instances)",
+      "l3_cache": "35.8 MiB (1 instance)",
+      "numa_nodes": 1,
+      "0": {
+        "vendor_id": "GenuineIntel",
+        "family": "6",
+        "model": "85",
+        "model_name": "Intel(R) Xeon(R) Processor @ 2.50GHz",
+        "stepping": "7",
+        "bogomips": "5000.00",
+        "cache_size": "36608 KB",
+        "physical_id": "0",
+        "core_id": "0",
+        "cores": "2",
+        "flags": [
+          "3dnowprefetch",
+          "abm",
+          "adx",
+          "aes",
+          "apic",
+          "arch_capabilities",
+          "avx",
+          "avx2",
+          "avx512_vnni",
+          "avx512bw",
+          "avx512cd",
+          "avx512dq",
+          "avx512f",
+          "avx512vl",
+          "bmi1",
+          "bmi2",
+          "clflush",
+          "clflushopt",
+          "clwb",
+          "cmov",
+          "constant_tsc",
+          "cpuid",
+          "cpuid_fault",
+          "cx16",
+          "cx8",
+          "de",
+          "erms",
+          "f16c",
+          "fma",
+          "fpu",
+          "fsgsbase",
+          "fxsr",
+          "ht",
+          "hypervisor",
+          "ibpb",
+          "ibrs",
+          "ibrs_enhanced",
+          "invpcid",
+          "invpcid_single",
+          "lahf_lm",
+          "lm",
+          "mca",
+          "mce",
+          "md_clear",
+          "mmx",
+          "movbe",
+          "mpx",
+          "msr",
+          "mtrr",
+          "nonstop_tsc",
+          "nopl",
+          "nx",
+          "pae",
+          "pat",
+          "pcid",
+          "pclmulqdq",
+          "pdpe1gb",
+          "pge",
+          "pni",
+          "popcnt",
+          "pse",
+          "pse36",
+          "rdrand",
+          "rdseed",
+          "rdtscp",
+          "rep_good",
+          "sep",
+          "smap",
+          "smep",
+          "ss",
+          "ssbd",
+          "sse",
+          "sse2",
+          "sse4_1",
+          "sse4_2",
+          "ssse3",
+          "stibp",
+          "syscall",
+          "tsc",
+          "tsc_adjust",
+          "tsc_deadline_timer",
+          "tsc_known_freq",
+          "umip",
+          "vme",
+          "x2apic",
+          "xgetbv1",
+          "xsave",
+          "xsavec",
+          "xsaveopt",
+          "xsaves",
+          "xtopology"
+        ]
+      },
+      "1": {
+        "vendor_id": "GenuineIntel",
+        "family": "6",
+        "model": "85",
+        "model_name": "Intel(R) Xeon(R) Processor @ 2.50GHz",
+        "stepping": "7",
+        "bogomips": "5000.00",
+        "cache_size": "36608 KB",
+        "physical_id": "0",
+        "core_id": "1",
+        "cores": "2",
+        "flags": [
+          "3dnowprefetch",
+          "abm",
+          "adx",
+          "aes",
+          "apic",
+          "arch_capabilities",
+          "avx",
+          "avx2",
+          "avx512_vnni",
+          "avx512bw",
+          "avx512cd",
+          "avx512dq",
+          "avx512f",
+          "avx512vl",
+          "bmi1",
+          "bmi2",
+          "clflush",
+          "clflushopt",
+          "clwb",
+          "cmov",
+          "constant_tsc",
+          "cpuid",
+          "cpuid_fault",
+          "cx16",
+          "cx8",
+          "de",
+          "erms",
+          "f16c",
+          "fma",
+          "fpu",
+          "fsgsbase",
+          "fxsr",
+          "ht",
+          "hypervisor",
+          "ibpb",
+          "ibrs",
+          "ibrs_enhanced",
+          "invpcid",
+          "invpcid_single",
+          "lahf_lm",
+          "lm",
+          "mca",
+          "mce",
+          "md_clear",
+          "mmx",
+          "movbe",
+          "mpx",
+          "msr",
+          "mtrr",
+          "nonstop_tsc",
+          "nopl",
+          "nx",
+          "pae",
+          "pat",
+          "pcid",
+          "pclmulqdq",
+          "pdpe1gb",
+          "pge",
+          "pni",
+          "popcnt",
+          "pse",
+          "pse36",
+          "rdrand",
+          "rdseed",
+          "rdtscp",
+          "rep_good",
+          "sep",
+          "smap",
+          "smep",
+          "ss",
+          "ssbd",
+          "sse",
+          "sse2",
+          "sse4_1",
+          "sse4_2",
+          "ssse3",
+          "stibp",
+          "syscall",
+          "tsc",
+          "tsc_adjust",
+          "tsc_deadline_timer",
+          "tsc_known_freq",
+          "umip",
+          "vme",
+          "x2apic",
+          "xgetbv1",
+          "xsave",
+          "xsavec",
+          "xsaveopt",
+          "xsaves",
+          "xtopology"
+        ]
+      },
+      "total": 2,
+      "real": 1,
+      "cores": 2
+    },
+    "virtualization": {
+      "systems": {
+        "kvm": "guest",
+        "docker": "guest"
+      },
+      "system": "docker",
+      "role": "guest"
+    },
+    "languages": {
+      "c": {
+        "gcc": {
+          "target": "x86_64-linux-gnu",
+          "configured_with": "../src/configure -v --with-pkgversion='Debian 12.2.0-14+deb12u1' --with-bugurl=file:///usr/share/doc/gcc-12/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-12 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/lib --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-12-12.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu",
+          "thread_model": "posix",
+          "description": "gcc version 12.2.0 (Debian 12.2.0-14+deb12u1) ",
+          "version": "12.2.0"
+        },
+        "glibc": {
+          "version": "2.36",
+          "description": "ldd (Debian GLIBC 2.36-9+deb12u13) 2.36"
+        }
+      },
+      "go": {
+        "version": "1.19.8"
+      },
+      "java": {
+        "version": "17.0.16",
+        "runtime": {
+          "name": "OpenJDK Runtime Environment",
+          "build": "17.0.16+8-Debian-1deb12u1"
+        },
+        "hotspot": {
+          "name": "OpenJDK 64-Bit Server VM",
+          "build": "17.0.16+8-Debian-1deb12u1, mixed mode, sharing"
+        }
+      },
+      "nodejs": {
+        "version": "20.19.5"
+      },
+      "perl": {
+        "version": "5.36.0",
+        "archname": "x86_64-linux-gnu-thread-multi"
+      },
+      "python": {
+        "version": "3.12.10",
+        "builddate": "Apr 9 2025, 00:30:28"
+      },
+      "ruby": {
+        "platform": "x86_64-linux",
+        "version": "3.1.2",
+        "release_date": "2022-04-12",
+        "target": "x86_64-pc-linux-gnu",
+        "target_cpu": "x86_64",
+        "target_vendor": "pc",
+        "target_os": "linux",
+        "host": "x86_64-pc-linux-gnu",
+        "host_cpu": "x86_64",
+        "host_os": "linux",
+        "host_vendor": "pc",
+        "bin_dir": "/opt/chef/embedded/bin",
+        "ruby_bin": "/opt/chef/embedded/bin/ruby",
+        "gem_bin": "/opt/chef/embedded/bin/gem",
+        "gems_dir": "/opt/chef/embedded/lib/ruby/gems/3.1.0"
+      }
+    },
+    "chef_packages": {
+      "chef": {
+        "version": "18.2.7",
+        "chef_root": "/opt/chef/embedded/lib/ruby/gems/3.1.0/gems/chef-18.2.7/lib",
+        "chef_effortless": null
+      },
+      "ohai": {
+        "version": "18.1.4",
+        "ohai_root": "/opt/chef/embedded/lib/ruby/gems/3.1.0/gems/ohai-18.1.4/lib/ohai"
+      }
+    },
+    "hostname": "c-6908f087-0160e5df-98144f40a667",
+    "machinename": "c-6908f087-0160e5df-98144f40a667",
+    "fqdn": "c-6908f087-0160e5df-98144f40a667",
+    "domain": null,
+    "cloud": null,
+    "command": {
+      "ps": "ps -ef"
+    },
+    "docker": {
+
+    },
+    "filesystem": {
+      "by_device": {
+        "c-6908f087-0160e5df-98144f40a667-rootfs": {
+          "kb_size": "10321172",
+          "kb_used": "257540",
+          "kb_available": "9522960",
+          "percent_used": "3%",
+          "total_inodes": "655360",
+          "inodes_used": "22502",
+          "inodes_available": "632858",
+          "inodes_percent_used": "4%",
+          "fs_type": "overlay",
+          "mount_options": [
+            "rw",
+            "relatime",
+            "lowerdir=/run/kata-containers/shared/containers/passthrough/c-6908f087-0160e5df-98144f40a667/rootfs_lower",
+            "upperdir=/run/builtin_wlayer/c-6908f087-0160e5df-98144f40a667/upper",
+            "workdir=/run/builtin_wlayer/c-6908f087-0160e5df-98144f40a667/work",
+            "index=off",
+            "volatile"
+          ],
+          "mounts": [
+            "/"
+          ]
+        },
+        "tmpfs": {
+          "kb_size": "72736",
+          "kb_used": "32",
+          "kb_available": "72704",
+          "percent_used": "1%",
+          "total_inodes": "18184",
+          "inodes_used": "48",
+          "inodes_available": "18136",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "size=65536k",
+            "mode=755"
+          ],
+          "mounts": [
+            "/dev",
+            "/sys/fs/cgroup",
+            "/etc/hosts",
+            "/etc/hostname",
+            "/etc/resolv.conf",
+            "/workspace",
+            "/proc/kcore",
+            "/proc/keys",
+            "/proc/timer_list",
+            "/proc/sched_debug"
+          ]
+        },
+        "shm": {
+          "kb_size": "65536",
+          "kb_used": "0",
+          "kb_available": "65536",
+          "percent_used": "0%",
+          "total_inodes": "68360",
+          "inodes_used": "1",
+          "inodes_available": "68359",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "size=65536k"
+          ],
+          "mounts": [
+            "/dev/shm"
+          ]
+        },
+        "kataShared": {
+          "kb_size": "197220372",
+          "kb_used": "714388",
+          "kb_available": "196505984",
+          "percent_used": "1%",
+          "total_inodes": "49305093",
+          "inodes_used": "28665",
+          "inodes_available": "49276428",
+          "inodes_percent_used": "1%",
+          "fs_type": "virtio_fs",
+          "mount_options": [
+            "ro",
+            "relatime",
+            "user_id=0",
+            "group_id=0",
+            "default_permissions",
+            "allow_other",
+            "dax=inode"
+          ],
+          "mounts": [
+            "/.dockerenv"
+          ]
+        },
+        "ossfs": {
+          "kb_size": "18014398509465600",
+          "kb_used": "0",
+          "kb_available": "18014398509465600",
+          "percent_used": "0%",
+          "fs_type": "fuse.ossfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "relatime",
+            "user_id=0",
+            "group_id=0",
+            "allow_other"
+          ],
+          "mounts": [
+            "/workspace"
+          ]
+        },
+        "proc": {
+          "fs_type": "proc",
+          "mount_options": [
+            "ro",
+            "relatime"
+          ],
+          "mounts": [
+            "/proc",
+            "/proc/bus",
+            "/proc/fs",
+            "/proc/irq",
+            "/proc/sys",
+            "/proc/sysrq-trigger"
+          ]
+        },
+        "devpts": {
+          "fs_type": "devpts",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "noexec",
+            "relatime",
+            "gid=5",
+            "mode=620",
+            "ptmxmode=666"
+          ],
+          "mounts": [
+            "/dev/pts"
+          ]
+        },
+        "mqueue": {
+          "fs_type": "mqueue",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ],
+          "mounts": [
+            "/dev/mqueue"
+          ]
+        },
+        "sysfs": {
+          "fs_type": "sysfs",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ],
+          "mounts": [
+            "/sys"
+          ]
+        },
+        "cgroup": {
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "freezer"
+          ],
+          "mounts": [
+            "/sys/fs/cgroup/pids",
+            "/sys/fs/cgroup/systemd",
+            "/sys/fs/cgroup/net_cls,net_prio",
+            "/sys/fs/cgroup/blkio",
+            "/sys/fs/cgroup/hugetlb",
+            "/sys/fs/cgroup/devices",
+            "/sys/fs/cgroup/cpu,cpuacct",
+            "/sys/fs/cgroup/cpuset",
+            "/sys/fs/cgroup/memory",
+            "/sys/fs/cgroup/perf_event",
+            "/sys/fs/cgroup/freezer"
+          ]
+        },
+        "zram0": {
+          "mounts": [
+
+          ]
+        },
+        "vda": {
+          "mounts": [
+
+          ]
+        },
+        "pmem0": {
+          "mounts": [
+
+          ]
+        },
+        "pmem0p1": {
+          "mounts": [
+
+          ]
+        }
+      },
+      "by_mountpoint": {
+        "/": {
+          "kb_size": "10321172",
+          "kb_used": "257540",
+          "kb_available": "9522960",
+          "percent_used": "3%",
+          "total_inodes": "655360",
+          "inodes_used": "22502",
+          "inodes_available": "632858",
+          "inodes_percent_used": "4%",
+          "fs_type": "overlay",
+          "mount_options": [
+            "rw",
+            "relatime",
+            "lowerdir=/run/kata-containers/shared/containers/passthrough/c-6908f087-0160e5df-98144f40a667/rootfs_lower",
+            "upperdir=/run/builtin_wlayer/c-6908f087-0160e5df-98144f40a667/upper",
+            "workdir=/run/builtin_wlayer/c-6908f087-0160e5df-98144f40a667/work",
+            "index=off",
+            "volatile"
+          ],
+          "devices": [
+            "c-6908f087-0160e5df-98144f40a667-rootfs"
+          ]
+        },
+        "/dev": {
+          "kb_size": "65536",
+          "kb_used": "0",
+          "kb_available": "65536",
+          "percent_used": "0%",
+          "total_inodes": "68360",
+          "inodes_used": "16",
+          "inodes_available": "68344",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "size=65536k",
+            "mode=755"
+          ],
+          "devices": [
+            "tmpfs"
+          ]
+        },
+        "/sys/fs/cgroup": {
+          "kb_size": "273440",
+          "kb_used": "0",
+          "kb_available": "273440",
+          "percent_used": "0%",
+          "total_inodes": "68360",
+          "inodes_used": "17",
+          "inodes_available": "68343",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ],
+          "devices": [
+            "tmpfs"
+          ]
+        },
+        "/dev/shm": {
+          "kb_size": "65536",
+          "kb_used": "0",
+          "kb_available": "65536",
+          "percent_used": "0%",
+          "total_inodes": "68360",
+          "inodes_used": "1",
+          "inodes_available": "68359",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "size=65536k"
+          ],
+          "devices": [
+            "shm"
+          ]
+        },
+        "/.dockerenv": {
+          "kb_size": "197220372",
+          "kb_used": "714388",
+          "kb_available": "196505984",
+          "percent_used": "1%",
+          "total_inodes": "49305093",
+          "inodes_used": "28665",
+          "inodes_available": "49276428",
+          "inodes_percent_used": "1%",
+          "fs_type": "virtio_fs",
+          "mount_options": [
+            "ro",
+            "relatime",
+            "user_id=0",
+            "group_id=0",
+            "default_permissions",
+            "allow_other",
+            "dax=inode"
+          ],
+          "devices": [
+            "kataShared"
+          ]
+        },
+        "/etc/hosts": {
+          "kb_size": "72736",
+          "kb_used": "32",
+          "kb_available": "72704",
+          "percent_used": "1%",
+          "total_inodes": "18184",
+          "inodes_used": "48",
+          "inodes_available": "18136",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "size=72736k",
+            "nr_inodes=18184",
+            "mode=755"
+          ],
+          "devices": [
+            "tmpfs"
+          ]
+        },
+        "/workspace": {
+          "kb_size": "18014398509465600",
+          "kb_used": "0",
+          "kb_available": "18014398509465600",
+          "percent_used": "0%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "size=72736k",
+            "nr_inodes=18184"
+          ],
+          "devices": [
+            "ossfs",
+            "tmpfs"
+          ]
+        },
+        "/proc": {
+          "fs_type": "proc",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ],
+          "devices": [
+            "proc"
+          ]
+        },
+        "/dev/pts": {
+          "fs_type": "devpts",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "noexec",
+            "relatime",
+            "gid=5",
+            "mode=620",
+            "ptmxmode=666"
+          ],
+          "devices": [
+            "devpts"
+          ]
+        },
+        "/dev/mqueue": {
+          "fs_type": "mqueue",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ],
+          "devices": [
+            "mqueue"
+          ]
+        },
+        "/sys": {
+          "fs_type": "sysfs",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ],
+          "devices": [
+            "sysfs"
+          ]
+        },
+        "/sys/fs/cgroup/pids": {
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "pids"
+          ],
+          "devices": [
+            "cgroup"
+          ]
+        },
+        "/sys/fs/cgroup/systemd": {
+          "fs_type": "cgroup",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "xattr",
+            "release_agent=/usr/lib/systemd/systemd-cgroups-agent",
+            "name=systemd"
+          ],
+          "devices": [
+            "cgroup"
+          ]
+        },
+        "/sys/fs/cgroup/net_cls,net_prio": {
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "net_cls",
+            "net_prio"
+          ],
+          "devices": [
+            "cgroup"
+          ]
+        },
+        "/sys/fs/cgroup/blkio": {
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "blkio"
+          ],
+          "devices": [
+            "cgroup"
+          ]
+        },
+        "/sys/fs/cgroup/hugetlb": {
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "hugetlb"
+          ],
+          "devices": [
+            "cgroup"
+          ]
+        },
+        "/sys/fs/cgroup/devices": {
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "devices"
+          ],
+          "devices": [
+            "cgroup"
+          ]
+        },
+        "/sys/fs/cgroup/cpu,cpuacct": {
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "cpu",
+            "cpuacct"
+          ],
+          "devices": [
+            "cgroup"
+          ]
+        },
+        "/sys/fs/cgroup/cpuset": {
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "cpuset"
+          ],
+          "devices": [
+            "cgroup"
+          ]
+        },
+        "/sys/fs/cgroup/memory": {
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "memory"
+          ],
+          "devices": [
+            "cgroup"
+          ]
+        },
+        "/sys/fs/cgroup/perf_event": {
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "perf_event"
+          ],
+          "devices": [
+            "cgroup"
+          ]
+        },
+        "/sys/fs/cgroup/freezer": {
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "freezer"
+          ],
+          "devices": [
+            "cgroup"
+          ]
+        },
+        "/etc/hostname": {
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "size=72736k",
+            "nr_inodes=18184",
+            "mode=755"
+          ],
+          "devices": [
+            "tmpfs"
+          ]
+        },
+        "/etc/resolv.conf": {
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "size=72736k",
+            "nr_inodes=18184",
+            "mode=755"
+          ],
+          "devices": [
+            "tmpfs"
+          ]
+        },
+        "/proc/kcore": {
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "size=65536k",
+            "mode=755"
+          ],
+          "devices": [
+            "tmpfs"
+          ]
+        },
+        "/proc/keys": {
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "size=65536k",
+            "mode=755"
+          ],
+          "devices": [
+            "tmpfs"
+          ]
+        },
+        "/proc/timer_list": {
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "size=65536k",
+            "mode=755"
+          ],
+          "devices": [
+            "tmpfs"
+          ]
+        },
+        "/proc/sched_debug": {
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "size=65536k",
+            "mode=755"
+          ],
+          "devices": [
+            "tmpfs"
+          ]
+        },
+        "/proc/bus": {
+          "fs_type": "proc",
+          "mount_options": [
+            "ro",
+            "relatime"
+          ],
+          "devices": [
+            "proc"
+          ]
+        },
+        "/proc/fs": {
+          "fs_type": "proc",
+          "mount_options": [
+            "ro",
+            "relatime"
+          ],
+          "devices": [
+            "proc"
+          ]
+        },
+        "/proc/irq": {
+          "fs_type": "proc",
+          "mount_options": [
+            "ro",
+            "relatime"
+          ],
+          "devices": [
+            "proc"
+          ]
+        },
+        "/proc/sys": {
+          "fs_type": "proc",
+          "mount_options": [
+            "ro",
+            "relatime"
+          ],
+          "devices": [
+            "proc"
+          ]
+        },
+        "/proc/sysrq-trigger": {
+          "fs_type": "proc",
+          "mount_options": [
+            "ro",
+            "relatime"
+          ],
+          "devices": [
+            "proc"
+          ]
+        }
+      },
+      "by_pair": {
+        "c-6908f087-0160e5df-98144f40a667-rootfs,/": {
+          "device": "c-6908f087-0160e5df-98144f40a667-rootfs",
+          "kb_size": "10321172",
+          "kb_used": "257540",
+          "kb_available": "9522960",
+          "percent_used": "3%",
+          "mount": "/",
+          "total_inodes": "655360",
+          "inodes_used": "22502",
+          "inodes_available": "632858",
+          "inodes_percent_used": "4%",
+          "fs_type": "overlay",
+          "mount_options": [
+            "rw",
+            "relatime",
+            "lowerdir=/run/kata-containers/shared/containers/passthrough/c-6908f087-0160e5df-98144f40a667/rootfs_lower",
+            "upperdir=/run/builtin_wlayer/c-6908f087-0160e5df-98144f40a667/upper",
+            "workdir=/run/builtin_wlayer/c-6908f087-0160e5df-98144f40a667/work",
+            "index=off",
+            "volatile"
+          ]
+        },
+        "tmpfs,/dev": {
+          "device": "tmpfs",
+          "kb_size": "65536",
+          "kb_used": "0",
+          "kb_available": "65536",
+          "percent_used": "0%",
+          "mount": "/dev",
+          "total_inodes": "68360",
+          "inodes_used": "16",
+          "inodes_available": "68344",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "size=65536k",
+            "mode=755"
+          ]
+        },
+        "tmpfs,/sys/fs/cgroup": {
+          "device": "tmpfs",
+          "kb_size": "273440",
+          "kb_used": "0",
+          "kb_available": "273440",
+          "percent_used": "0%",
+          "mount": "/sys/fs/cgroup",
+          "total_inodes": "68360",
+          "inodes_used": "17",
+          "inodes_available": "68343",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ]
+        },
+        "shm,/dev/shm": {
+          "device": "shm",
+          "kb_size": "65536",
+          "kb_used": "0",
+          "kb_available": "65536",
+          "percent_used": "0%",
+          "mount": "/dev/shm",
+          "total_inodes": "68360",
+          "inodes_used": "1",
+          "inodes_available": "68359",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "size=65536k"
+          ]
+        },
+        "kataShared,/.dockerenv": {
+          "device": "kataShared",
+          "kb_size": "197220372",
+          "kb_used": "714388",
+          "kb_available": "196505984",
+          "percent_used": "1%",
+          "mount": "/.dockerenv",
+          "total_inodes": "49305093",
+          "inodes_used": "28665",
+          "inodes_available": "49276428",
+          "inodes_percent_used": "1%",
+          "fs_type": "virtio_fs",
+          "mount_options": [
+            "ro",
+            "relatime",
+            "user_id=0",
+            "group_id=0",
+            "default_permissions",
+            "allow_other",
+            "dax=inode"
+          ]
+        },
+        "tmpfs,/etc/hosts": {
+          "device": "tmpfs",
+          "kb_size": "72736",
+          "kb_used": "32",
+          "kb_available": "72704",
+          "percent_used": "1%",
+          "mount": "/etc/hosts",
+          "total_inodes": "18184",
+          "inodes_used": "48",
+          "inodes_available": "18136",
+          "inodes_percent_used": "1%",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "size=72736k",
+            "nr_inodes=18184",
+            "mode=755"
+          ]
+        },
+        "ossfs,/workspace": {
+          "device": "ossfs",
+          "kb_size": "18014398509465600",
+          "kb_used": "0",
+          "kb_available": "18014398509465600",
+          "percent_used": "0%",
+          "mount": "/workspace",
+          "fs_type": "fuse.ossfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "relatime",
+            "user_id=0",
+            "group_id=0",
+            "allow_other"
+          ]
+        },
+        "proc,/proc": {
+          "device": "proc",
+          "mount": "/proc",
+          "fs_type": "proc",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ]
+        },
+        "devpts,/dev/pts": {
+          "device": "devpts",
+          "mount": "/dev/pts",
+          "fs_type": "devpts",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "noexec",
+            "relatime",
+            "gid=5",
+            "mode=620",
+            "ptmxmode=666"
+          ]
+        },
+        "mqueue,/dev/mqueue": {
+          "device": "mqueue",
+          "mount": "/dev/mqueue",
+          "fs_type": "mqueue",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ]
+        },
+        "sysfs,/sys": {
+          "device": "sysfs",
+          "mount": "/sys",
+          "fs_type": "sysfs",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime"
+          ]
+        },
+        "cgroup,/sys/fs/cgroup/pids": {
+          "device": "cgroup",
+          "mount": "/sys/fs/cgroup/pids",
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "pids"
+          ]
+        },
+        "cgroup,/sys/fs/cgroup/systemd": {
+          "device": "cgroup",
+          "mount": "/sys/fs/cgroup/systemd",
+          "fs_type": "cgroup",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "xattr",
+            "release_agent=/usr/lib/systemd/systemd-cgroups-agent",
+            "name=systemd"
+          ]
+        },
+        "cgroup,/sys/fs/cgroup/net_cls,net_prio": {
+          "device": "cgroup",
+          "mount": "/sys/fs/cgroup/net_cls,net_prio",
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "net_cls",
+            "net_prio"
+          ]
+        },
+        "cgroup,/sys/fs/cgroup/blkio": {
+          "device": "cgroup",
+          "mount": "/sys/fs/cgroup/blkio",
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "blkio"
+          ]
+        },
+        "cgroup,/sys/fs/cgroup/hugetlb": {
+          "device": "cgroup",
+          "mount": "/sys/fs/cgroup/hugetlb",
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "hugetlb"
+          ]
+        },
+        "cgroup,/sys/fs/cgroup/devices": {
+          "device": "cgroup",
+          "mount": "/sys/fs/cgroup/devices",
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "devices"
+          ]
+        },
+        "cgroup,/sys/fs/cgroup/cpu,cpuacct": {
+          "device": "cgroup",
+          "mount": "/sys/fs/cgroup/cpu,cpuacct",
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "cpu",
+            "cpuacct"
+          ]
+        },
+        "cgroup,/sys/fs/cgroup/cpuset": {
+          "device": "cgroup",
+          "mount": "/sys/fs/cgroup/cpuset",
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "cpuset"
+          ]
+        },
+        "cgroup,/sys/fs/cgroup/memory": {
+          "device": "cgroup",
+          "mount": "/sys/fs/cgroup/memory",
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "memory"
+          ]
+        },
+        "cgroup,/sys/fs/cgroup/perf_event": {
+          "device": "cgroup",
+          "mount": "/sys/fs/cgroup/perf_event",
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "perf_event"
+          ]
+        },
+        "cgroup,/sys/fs/cgroup/freezer": {
+          "device": "cgroup",
+          "mount": "/sys/fs/cgroup/freezer",
+          "fs_type": "cgroup",
+          "mount_options": [
+            "ro",
+            "nosuid",
+            "nodev",
+            "noexec",
+            "relatime",
+            "freezer"
+          ]
+        },
+        "tmpfs,/etc/hostname": {
+          "device": "tmpfs",
+          "mount": "/etc/hostname",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "size=72736k",
+            "nr_inodes=18184",
+            "mode=755"
+          ]
+        },
+        "tmpfs,/etc/resolv.conf": {
+          "device": "tmpfs",
+          "mount": "/etc/resolv.conf",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "size=72736k",
+            "nr_inodes=18184",
+            "mode=755"
+          ]
+        },
+        "tmpfs,/workspace": {
+          "device": "tmpfs",
+          "mount": "/workspace",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "nodev",
+            "size=72736k",
+            "nr_inodes=18184"
+          ]
+        },
+        "tmpfs,/proc/kcore": {
+          "device": "tmpfs",
+          "mount": "/proc/kcore",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "size=65536k",
+            "mode=755"
+          ]
+        },
+        "tmpfs,/proc/keys": {
+          "device": "tmpfs",
+          "mount": "/proc/keys",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "size=65536k",
+            "mode=755"
+          ]
+        },
+        "tmpfs,/proc/timer_list": {
+          "device": "tmpfs",
+          "mount": "/proc/timer_list",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "size=65536k",
+            "mode=755"
+          ]
+        },
+        "tmpfs,/proc/sched_debug": {
+          "device": "tmpfs",
+          "mount": "/proc/sched_debug",
+          "fs_type": "tmpfs",
+          "mount_options": [
+            "rw",
+            "nosuid",
+            "size=65536k",
+            "mode=755"
+          ]
+        },
+        "proc,/proc/bus": {
+          "device": "proc",
+          "mount": "/proc/bus",
+          "fs_type": "proc",
+          "mount_options": [
+            "ro",
+            "relatime"
+          ]
+        },
+        "proc,/proc/fs": {
+          "device": "proc",
+          "mount": "/proc/fs",
+          "fs_type": "proc",
+          "mount_options": [
+            "ro",
+            "relatime"
+          ]
+        },
+        "proc,/proc/irq": {
+          "device": "proc",
+          "mount": "/proc/irq",
+          "fs_type": "proc",
+          "mount_options": [
+            "ro",
+            "relatime"
+          ]
+        },
+        "proc,/proc/sys": {
+          "device": "proc",
+          "mount": "/proc/sys",
+          "fs_type": "proc",
+          "mount_options": [
+            "ro",
+            "relatime"
+          ]
+        },
+        "proc,/proc/sysrq-trigger": {
+          "device": "proc",
+          "mount": "/proc/sysrq-trigger",
+          "fs_type": "proc",
+          "mount_options": [
+            "ro",
+            "relatime"
+          ]
+        },
+        "zram0,": {
+          "device": "zram0"
+        },
+        "vda,": {
+          "device": "vda"
+        },
+        "pmem0,": {
+          "device": "pmem0"
+        },
+        "pmem0p1,": {
+          "device": "pmem0p1"
+        }
+      }
+    },
+    "fips": {
+      "kernel": {
+        "enabled": false
+      }
+    },
+    "init_package": "sudo",
+    "keys": {
+      "ssh": {
+
+      }
+    },
+    "block_device": {
+      "pmem0": {
+        "size": "344064",
+        "removable": "0",
+        "rotational": "0",
+        "physical_block_size": "4096",
+        "logical_block_size": "512"
+      },
+      "vda": {
+        "size": "20971520",
+        "removable": "0",
+        "vendor": "0xdbfcdb05",
+        "rotational": "1",
+        "physical_block_size": "512",
+        "logical_block_size": "512"
+      },
+      "zram0": {
+        "size": "0",
+        "removable": "0",
+        "rotational": "0",
+        "physical_block_size": "4096",
+        "logical_block_size": "4096"
+      }
+    },
+    "hostnamectl": {
+
+    },
+    "os_release": {
+      "pretty_name": "Debian GNU/Linux 12 (bookworm)",
+      "name": "Debian GNU/Linux",
+      "version_id": "12",
+      "version": "12 (bookworm)",
+      "version_codename": "bookworm",
+      "id": "debian",
+      "home_url": "https://www.debian.org/",
+      "support_url": "https://www.debian.org/support",
+      "bug_report_url": "https://bugs.debian.org/"
+    },
+    "ohai_time": 1762194008.624204,
+    "packages": {
+      "adduser": {
+        "version": "3.134",
+        "arch": "all"
+      },
+      "adwaita-icon-theme": {
+        "version": "43-1",
+        "arch": "all"
+      },
+      "apt": {
+        "version": "2.6.1",
+        "arch": "amd64"
+      },
+      "apt-transport-https": {
+        "version": "2.6.1",
+        "arch": "all"
+      },
+      "apt-utils": {
+        "version": "2.6.1",
+        "arch": "amd64"
+      },
+      "at-spi2-common": {
+        "version": "2.46.0-5",
+        "arch": "all"
+      },
+      "base-files": {
+        "version": "12.4+deb12u10",
+        "arch": "amd64"
+      },
+      "base-passwd": {
+        "version": "3.6.1",
+        "arch": "amd64"
+      },
+      "bash": {
+        "version": "5.2.15-2+b7",
+        "arch": "amd64"
+      },
+      "binutils": {
+        "version": "2.40-2",
+        "arch": "amd64"
+      },
+      "binutils-common": {
+        "version": "2.40-2",
+        "arch": "amd64"
+      },
+      "binutils-x86-64-linux-gnu": {
+        "version": "2.40-2",
+        "arch": "amd64"
+      },
+      "bsdutils": {
+        "version": "1:2.38.1-5+deb12u3",
+        "arch": "amd64"
+      },
+      "build-essential": {
+        "version": "12.9",
+        "arch": "amd64"
+      },
+      "bzip2": {
+        "version": "1.0.8-5+b1",
+        "arch": "amd64"
+      },
+      "ca-certificates": {
+        "version": "20230311+deb12u1",
+        "arch": "all"
+      },
+      "ca-certificates-java": {
+        "version": "20230710~deb12u1",
+        "arch": "all"
+      },
+      "chef": {
+        "version": "18.2.7-1",
+        "arch": "amd64"
+      },
+      "cmake": {
+        "version": "3.25.1-1",
+        "arch": "amd64"
+      },
+      "cmake-data": {
+        "version": "3.25.1-1",
+        "arch": "all"
+      },
+      "coreutils": {
+        "version": "9.1-1",
+        "arch": "amd64"
+      },
+      "cpp": {
+        "version": "4:12.2.0-3",
+        "arch": "amd64"
+      },
+      "cpp-12": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "curl": {
+        "version": "7.88.1-10+deb12u14",
+        "arch": "amd64"
+      },
+      "dash": {
+        "version": "0.5.12-2",
+        "arch": "amd64"
+      },
+      "debconf": {
+        "version": "1.5.82",
+        "arch": "all"
+      },
+      "debian-archive-keyring": {
+        "version": "2023.3+deb12u1",
+        "arch": "all"
+      },
+      "debianutils": {
+        "version": "5.7-0.5~deb12u1",
+        "arch": "amd64"
+      },
+      "diffutils": {
+        "version": "1:3.8-4",
+        "arch": "amd64"
+      },
+      "dirmngr": {
+        "version": "2.2.40-1.1+deb12u1",
+        "arch": "amd64"
+      },
+      "dpkg": {
+        "version": "1.21.22",
+        "arch": "amd64"
+      },
+      "dpkg-dev": {
+        "version": "1.21.22",
+        "arch": "all"
+      },
+      "e2fsprogs": {
+        "version": "1.47.0-2",
+        "arch": "amd64"
+      },
+      "ffmpeg": {
+        "version": "7:5.1.7-0+deb12u1",
+        "arch": "amd64"
+      },
+      "findutils": {
+        "version": "4.9.0-4",
+        "arch": "amd64"
+      },
+      "fontconfig": {
+        "version": "2.14.1-4",
+        "arch": "amd64"
+      },
+      "fontconfig-config": {
+        "version": "2.14.1-4",
+        "arch": "amd64"
+      },
+      "fonts-dejavu-core": {
+        "version": "2.37-6",
+        "arch": "all"
+      },
+      "fonts-freefont-ttf": {
+        "version": "20120503-10",
+        "arch": "all"
+      },
+      "fonts-ipafont-gothic": {
+        "version": "00303-23",
+        "arch": "all"
+      },
+      "fonts-liberation": {
+        "version": "1:1.07.4-11",
+        "arch": "all"
+      },
+      "fonts-noto-color-emoji": {
+        "version": "2.042-0+deb12u1",
+        "arch": "all"
+      },
+      "fonts-tlwg-loma-otf": {
+        "version": "1:0.7.3-1",
+        "arch": "all"
+      },
+      "fonts-unifont": {
+        "version": "1:15.0.01-2",
+        "arch": "all"
+      },
+      "fonts-wqy-zenhei": {
+        "version": "0.9.45-8",
+        "arch": "all"
+      },
+      "g++": {
+        "version": "4:12.2.0-3",
+        "arch": "amd64"
+      },
+      "g++-12": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "gcc": {
+        "version": "4:12.2.0-3",
+        "arch": "amd64"
+      },
+      "gcc-12": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "gcc-12-base": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "git": {
+        "version": "1:2.39.5-0+deb12u2",
+        "arch": "amd64"
+      },
+      "git-man": {
+        "version": "1:2.39.5-0+deb12u2",
+        "arch": "all"
+      },
+      "gnupg": {
+        "version": "2.2.40-1.1+deb12u1",
+        "arch": "all"
+      },
+      "gnupg-l10n": {
+        "version": "2.2.40-1.1+deb12u1",
+        "arch": "all"
+      },
+      "gnupg-utils": {
+        "version": "2.2.40-1.1+deb12u1",
+        "arch": "amd64"
+      },
+      "golang": {
+        "version": "2:1.19~1",
+        "arch": "amd64"
+      },
+      "golang-1.19": {
+        "version": "1.19.8-2",
+        "arch": "all"
+      },
+      "golang-1.19-doc": {
+        "version": "1.19.8-2",
+        "arch": "all"
+      },
+      "golang-1.19-go": {
+        "version": "1.19.8-2",
+        "arch": "amd64"
+      },
+      "golang-1.19-src": {
+        "version": "1.19.8-2",
+        "arch": "all"
+      },
+      "golang-doc": {
+        "version": "2:1.19~1",
+        "arch": "all"
+      },
+      "golang-go": {
+        "version": "2:1.19~1",
+        "arch": "amd64"
+      },
+      "golang-src": {
+        "version": "2:1.19~1",
+        "arch": "all"
+      },
+      "gpg": {
+        "version": "2.2.40-1.1+deb12u1",
+        "arch": "amd64"
+      },
+      "gpg-agent": {
+        "version": "2.2.40-1.1+deb12u1",
+        "arch": "amd64"
+      },
+      "gpg-wks-client": {
+        "version": "2.2.40-1.1+deb12u1",
+        "arch": "amd64"
+      },
+      "gpg-wks-server": {
+        "version": "2.2.40-1.1+deb12u1",
+        "arch": "amd64"
+      },
+      "gpgconf": {
+        "version": "2.2.40-1.1+deb12u1",
+        "arch": "amd64"
+      },
+      "gpgsm": {
+        "version": "2.2.40-1.1+deb12u1",
+        "arch": "amd64"
+      },
+      "gpgv": {
+        "version": "2.2.40-1.1+deb12u1",
+        "arch": "amd64"
+      },
+      "grep": {
+        "version": "3.8-5",
+        "arch": "amd64"
+      },
+      "gtk-update-icon-cache": {
+        "version": "3.24.38-2~deb12u3",
+        "arch": "amd64"
+      },
+      "gzip": {
+        "version": "1.12-1",
+        "arch": "amd64"
+      },
+      "hicolor-icon-theme": {
+        "version": "0.17-2",
+        "arch": "all"
+      },
+      "hostname": {
+        "version": "3.23+nmu1",
+        "arch": "amd64"
+      },
+      "init-system-helpers": {
+        "version": "1.65.2",
+        "arch": "all"
+      },
+      "java-common": {
+        "version": "0.74",
+        "arch": "all"
+      },
+      "jq": {
+        "version": "1.6-2.1+deb12u1",
+        "arch": "amd64"
+      },
+      "libacl1": {
+        "version": "2.3.1-3",
+        "arch": "amd64"
+      },
+      "libaom3": {
+        "version": "3.6.0-1+deb12u2",
+        "arch": "amd64"
+      },
+      "libapt-pkg6.0": {
+        "version": "2.6.1",
+        "arch": "amd64"
+      },
+      "libarchive13": {
+        "version": "3.6.2-1+deb12u3",
+        "arch": "amd64"
+      },
+      "libasan8": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "libasound2": {
+        "version": "1.2.8-1+b1",
+        "arch": "amd64"
+      },
+      "libasound2-data": {
+        "version": "1.2.8-1",
+        "arch": "all"
+      },
+      "libasound2-plugins": {
+        "version": "1.2.7.1-1",
+        "arch": "amd64"
+      },
+      "libass9": {
+        "version": "1:0.17.1-1",
+        "arch": "amd64"
+      },
+      "libassuan0": {
+        "version": "2.5.5-5",
+        "arch": "amd64"
+      },
+      "libasyncns0": {
+        "version": "0.8-6+b3",
+        "arch": "amd64"
+      },
+      "libatk-bridge2.0-0": {
+        "version": "2.46.0-5",
+        "arch": "amd64"
+      },
+      "libatk1.0-0": {
+        "version": "2.46.0-5",
+        "arch": "amd64"
+      },
+      "libatomic1": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "libatspi2.0-0": {
+        "version": "2.46.0-5",
+        "arch": "amd64"
+      },
+      "libattr1": {
+        "version": "1:2.5.1-4",
+        "arch": "amd64"
+      },
+      "libaudit-common": {
+        "version": "1:3.0.9-1",
+        "arch": "all"
+      },
+      "libaudit1": {
+        "version": "1:3.0.9-1",
+        "arch": "amd64"
+      },
+      "libavahi-client3": {
+        "version": "0.8-10+deb12u1",
+        "arch": "amd64"
+      },
+      "libavahi-common-data": {
+        "version": "0.8-10+deb12u1",
+        "arch": "amd64"
+      },
+      "libavahi-common3": {
+        "version": "0.8-10+deb12u1",
+        "arch": "amd64"
+      },
+      "libavc1394-0": {
+        "version": "0.5.4-5",
+        "arch": "amd64"
+      },
+      "libavcodec59": {
+        "version": "7:5.1.7-0+deb12u1",
+        "arch": "amd64"
+      },
+      "libavdevice59": {
+        "version": "7:5.1.7-0+deb12u1",
+        "arch": "amd64"
+      },
+      "libavfilter8": {
+        "version": "7:5.1.7-0+deb12u1",
+        "arch": "amd64"
+      },
+      "libavformat59": {
+        "version": "7:5.1.7-0+deb12u1",
+        "arch": "amd64"
+      },
+      "libavutil57": {
+        "version": "7:5.1.7-0+deb12u1",
+        "arch": "amd64"
+      },
+      "libbinutils": {
+        "version": "2.40-2",
+        "arch": "amd64"
+      },
+      "libblas3": {
+        "version": "3.11.0-2",
+        "arch": "amd64"
+      },
+      "libblkid1": {
+        "version": "2.38.1-5+deb12u3",
+        "arch": "amd64"
+      },
+      "libbluray2": {
+        "version": "1:1.3.4-1",
+        "arch": "amd64"
+      },
+      "libbrotli1": {
+        "version": "1.0.9-2+b6",
+        "arch": "amd64"
+      },
+      "libbs2b0": {
+        "version": "3.1.0+dfsg-7",
+        "arch": "amd64"
+      },
+      "libbsd0": {
+        "version": "0.11.7-2",
+        "arch": "amd64"
+      },
+      "libbz2-1.0": {
+        "version": "1.0.8-5+b1",
+        "arch": "amd64"
+      },
+      "libc-bin": {
+        "version": "2.36-9+deb12u13",
+        "arch": "amd64"
+      },
+      "libc-dev-bin": {
+        "version": "2.36-9+deb12u13",
+        "arch": "amd64"
+      },
+      "libc6": {
+        "version": "2.36-9+deb12u13",
+        "arch": "amd64"
+      },
+      "libc6-dev": {
+        "version": "2.36-9+deb12u13",
+        "arch": "amd64"
+      },
+      "libcaca0": {
+        "version": "0.99.beta20-3",
+        "arch": "amd64"
+      },
+      "libcairo-gobject2": {
+        "version": "1.16.0-7",
+        "arch": "amd64"
+      },
+      "libcairo2": {
+        "version": "1.16.0-7",
+        "arch": "amd64"
+      },
+      "libcap-ng0": {
+        "version": "0.8.3-1+b3",
+        "arch": "amd64"
+      },
+      "libcap2": {
+        "version": "1:2.66-4",
+        "arch": "amd64"
+      },
+      "libcc1-0": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "libcdio-cdda2": {
+        "version": "10.2+2.0.1-1",
+        "arch": "amd64"
+      },
+      "libcdio-paranoia2": {
+        "version": "10.2+2.0.1-1",
+        "arch": "amd64"
+      },
+      "libcdio19": {
+        "version": "2.1.0-4",
+        "arch": "amd64"
+      },
+      "libchromaprint1": {
+        "version": "1.5.1-2+b1",
+        "arch": "amd64"
+      },
+      "libcjson1": {
+        "version": "1.7.15-1+deb12u4",
+        "arch": "amd64"
+      },
+      "libcodec2-1.0": {
+        "version": "1.0.5-1",
+        "arch": "amd64"
+      },
+      "libcom-err2": {
+        "version": "1.47.0-2",
+        "arch": "amd64"
+      },
+      "libcrypt-dev": {
+        "version": "1:4.4.33-2",
+        "arch": "amd64"
+      },
+      "libcrypt1": {
+        "version": "1:4.4.33-2",
+        "arch": "amd64"
+      },
+      "libctf-nobfd0": {
+        "version": "2.40-2",
+        "arch": "amd64"
+      },
+      "libctf0": {
+        "version": "2.40-2",
+        "arch": "amd64"
+      },
+      "libcups2": {
+        "version": "2.4.2-3+deb12u9",
+        "arch": "amd64"
+      },
+      "libcurl3-gnutls": {
+        "version": "7.88.1-10+deb12u14",
+        "arch": "amd64"
+      },
+      "libcurl4": {
+        "version": "7.88.1-10+deb12u14",
+        "arch": "amd64"
+      },
+      "libdatrie1": {
+        "version": "0.2.13-2+b1",
+        "arch": "amd64"
+      },
+      "libdav1d6": {
+        "version": "1.0.0-2+deb12u1",
+        "arch": "amd64"
+      },
+      "libdb5.3": {
+        "version": "5.3.28+dfsg2-1",
+        "arch": "amd64"
+      },
+      "libdbus-1-3": {
+        "version": "1.14.10-1~deb12u1",
+        "arch": "amd64"
+      },
+      "libdc1394-25": {
+        "version": "2.2.6-4",
+        "arch": "amd64"
+      },
+      "libdebconfclient0": {
+        "version": "0.270",
+        "arch": "amd64"
+      },
+      "libdecor-0-0": {
+        "version": "0.1.1-2",
+        "arch": "amd64"
+      },
+      "libdeflate0": {
+        "version": "1.14-1",
+        "arch": "amd64"
+      },
+      "libdpkg-perl": {
+        "version": "1.21.22",
+        "arch": "all"
+      },
+      "libdrm-amdgpu1": {
+        "version": "2.4.114-1+b1",
+        "arch": "amd64"
+      },
+      "libdrm-common": {
+        "version": "2.4.114-1",
+        "arch": "all"
+      },
+      "libdrm-intel1": {
+        "version": "2.4.114-1+b1",
+        "arch": "amd64"
+      },
+      "libdrm-nouveau2": {
+        "version": "2.4.114-1+b1",
+        "arch": "amd64"
+      },
+      "libdrm-radeon1": {
+        "version": "2.4.114-1+b1",
+        "arch": "amd64"
+      },
+      "libdrm2": {
+        "version": "2.4.114-1+b1",
+        "arch": "amd64"
+      },
+      "libedit2": {
+        "version": "3.1-20221030-2",
+        "arch": "amd64"
+      },
+      "libelf1": {
+        "version": "0.188-2.1",
+        "arch": "amd64"
+      },
+      "libepoxy0": {
+        "version": "1.5.10-1",
+        "arch": "amd64"
+      },
+      "liberror-perl": {
+        "version": "0.17029-2",
+        "arch": "all"
+      },
+      "libevent-core-2.1-7": {
+        "version": "2.1.12-stable-8",
+        "arch": "amd64"
+      },
+      "libexpat1": {
+        "version": "2.5.0-1+deb12u2",
+        "arch": "amd64"
+      },
+      "libext2fs2": {
+        "version": "1.47.0-2",
+        "arch": "amd64"
+      },
+      "libffi8": {
+        "version": "3.4.4-1",
+        "arch": "amd64"
+      },
+      "libflac12": {
+        "version": "1.4.2+ds-2",
+        "arch": "amd64"
+      },
+      "libflite1": {
+        "version": "2.2-5",
+        "arch": "amd64"
+      },
+      "libfontconfig1": {
+        "version": "2.14.1-4",
+        "arch": "amd64"
+      },
+      "libfontenc1": {
+        "version": "1:1.1.4-1",
+        "arch": "amd64"
+      },
+      "libfreetype6": {
+        "version": "2.12.1+dfsg-5+deb12u4",
+        "arch": "amd64"
+      },
+      "libfribidi0": {
+        "version": "1.0.8-2.1",
+        "arch": "amd64"
+      },
+      "libgbm1": {
+        "version": "22.3.6-1+deb12u1",
+        "arch": "amd64"
+      },
+      "libgcc-12-dev": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "libgcc-s1": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "libgcrypt20": {
+        "version": "1.10.1-3",
+        "arch": "amd64"
+      },
+      "libgdbm-compat4": {
+        "version": "1.23-3",
+        "arch": "amd64"
+      },
+      "libgdbm6": {
+        "version": "1.23-3",
+        "arch": "amd64"
+      },
+      "libgdk-pixbuf-2.0-0": {
+        "version": "2.42.10+dfsg-1+deb12u2",
+        "arch": "amd64"
+      },
+      "libgdk-pixbuf2.0-common": {
+        "version": "2.42.10+dfsg-1+deb12u2",
+        "arch": "all"
+      },
+      "libgfortran5": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "libgif7": {
+        "version": "5.2.1-2.5",
+        "arch": "amd64"
+      },
+      "libgl1": {
+        "version": "1.6.0-1",
+        "arch": "amd64"
+      },
+      "libgl1-mesa-dri": {
+        "version": "22.3.6-1+deb12u1",
+        "arch": "amd64"
+      },
+      "libgl1-mesa-glx": {
+        "version": "22.3.6-1+deb12u1",
+        "arch": "amd64"
+      },
+      "libglapi-mesa": {
+        "version": "22.3.6-1+deb12u1",
+        "arch": "amd64"
+      },
+      "libglib2.0-0": {
+        "version": "2.74.6-2+deb12u7",
+        "arch": "amd64"
+      },
+      "libglvnd0": {
+        "version": "1.6.0-1",
+        "arch": "amd64"
+      },
+      "libglx-mesa0": {
+        "version": "22.3.6-1+deb12u1",
+        "arch": "amd64"
+      },
+      "libglx0": {
+        "version": "1.6.0-1",
+        "arch": "amd64"
+      },
+      "libgme0": {
+        "version": "0.6.3-6",
+        "arch": "amd64"
+      },
+      "libgmp10": {
+        "version": "2:6.2.1+dfsg1-1.1",
+        "arch": "amd64"
+      },
+      "libgnutls30": {
+        "version": "3.7.9-2+deb12u4",
+        "arch": "amd64"
+      },
+      "libgomp1": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "libgpg-error0": {
+        "version": "1.46-1",
+        "arch": "amd64"
+      },
+      "libgprofng0": {
+        "version": "2.40-2",
+        "arch": "amd64"
+      },
+      "libgraphite2-3": {
+        "version": "1.3.14-1",
+        "arch": "amd64"
+      },
+      "libgsm1": {
+        "version": "1.0.22-1",
+        "arch": "amd64"
+      },
+      "libgssapi-krb5-2": {
+        "version": "1.20.1-2+deb12u2",
+        "arch": "amd64"
+      },
+      "libgtk2.0-0": {
+        "version": "2.24.33-2+deb12u1",
+        "arch": "amd64"
+      },
+      "libgtk2.0-common": {
+        "version": "2.24.33-2+deb12u1",
+        "arch": "all"
+      },
+      "libharfbuzz0b": {
+        "version": "6.0.0+dfsg-3",
+        "arch": "amd64"
+      },
+      "libhogweed6": {
+        "version": "3.8.1-2",
+        "arch": "amd64"
+      },
+      "libhwy1": {
+        "version": "1.0.3-3+deb12u1",
+        "arch": "amd64"
+      },
+      "libice6": {
+        "version": "2:1.0.10-1",
+        "arch": "amd64"
+      },
+      "libicu72": {
+        "version": "72.1-3+deb12u1",
+        "arch": "amd64"
+      },
+      "libidn2-0": {
+        "version": "2.3.3-1+b1",
+        "arch": "amd64"
+      },
+      "libiec61883-0": {
+        "version": "1.2.0-6+b1",
+        "arch": "amd64"
+      },
+      "libisl23": {
+        "version": "0.25-1.1",
+        "arch": "amd64"
+      },
+      "libitm1": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "libjack-jackd2-0": {
+        "version": "1.9.21~dfsg-3",
+        "arch": "amd64"
+      },
+      "libjansson4": {
+        "version": "2.14-2",
+        "arch": "amd64"
+      },
+      "libjbig0": {
+        "version": "2.1-6.1",
+        "arch": "amd64"
+      },
+      "libjpeg62-turbo": {
+        "version": "1:2.1.5-2",
+        "arch": "amd64"
+      },
+      "libjq1": {
+        "version": "1.6-2.1+deb12u1",
+        "arch": "amd64"
+      },
+      "libjsoncpp25": {
+        "version": "1.9.5-4",
+        "arch": "amd64"
+      },
+      "libjxl0.7": {
+        "version": "0.7.0-10+deb12u1",
+        "arch": "amd64"
+      },
+      "libk5crypto3": {
+        "version": "1.20.1-2+deb12u2",
+        "arch": "amd64"
+      },
+      "libkeyutils1": {
+        "version": "1.6.3-2",
+        "arch": "amd64"
+      },
+      "libkrb5-3": {
+        "version": "1.20.1-2+deb12u2",
+        "arch": "amd64"
+      },
+      "libkrb5support0": {
+        "version": "1.20.1-2+deb12u2",
+        "arch": "amd64"
+      },
+      "libksba8": {
+        "version": "1.6.3-2",
+        "arch": "amd64"
+      },
+      "liblapack3": {
+        "version": "3.11.0-2",
+        "arch": "amd64"
+      },
+      "liblcms2-2": {
+        "version": "2.14-2",
+        "arch": "amd64"
+      },
+      "libldap-2.5-0": {
+        "version": "2.5.13+dfsg-5",
+        "arch": "amd64"
+      },
+      "liblerc4": {
+        "version": "4.0.0+ds-2",
+        "arch": "amd64"
+      },
+      "liblilv-0-0": {
+        "version": "0.24.14-1",
+        "arch": "amd64"
+      },
+      "libllvm15": {
+        "version": "1:15.0.6-4+b1",
+        "arch": "amd64"
+      },
+      "liblsan0": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "liblz4-1": {
+        "version": "1.9.4-1",
+        "arch": "amd64"
+      },
+      "liblzma5": {
+        "version": "5.4.1-1",
+        "arch": "amd64"
+      },
+      "libmbedcrypto7": {
+        "version": "2.28.3-1",
+        "arch": "amd64"
+      },
+      "libmd0": {
+        "version": "1.0.4-2",
+        "arch": "amd64"
+      },
+      "libmfx1": {
+        "version": "22.5.4-1",
+        "arch": "amd64"
+      },
+      "libmount1": {
+        "version": "2.38.1-5+deb12u3",
+        "arch": "amd64"
+      },
+      "libmp3lame0": {
+        "version": "3.100-6",
+        "arch": "amd64"
+      },
+      "libmpc3": {
+        "version": "1.3.1-1",
+        "arch": "amd64"
+      },
+      "libmpfr6": {
+        "version": "4.2.0-1",
+        "arch": "amd64"
+      },
+      "libmpg123-0": {
+        "version": "1.31.2-1+deb12u1",
+        "arch": "amd64"
+      },
+      "libmysofa1": {
+        "version": "1.3.1~dfsg0-1",
+        "arch": "amd64"
+      },
+      "libncursesw6": {
+        "version": "6.4-4",
+        "arch": "amd64"
+      },
+      "libnettle8": {
+        "version": "3.8.1-2",
+        "arch": "amd64"
+      },
+      "libnghttp2-14": {
+        "version": "1.52.0-1+deb12u2",
+        "arch": "amd64"
+      },
+      "libnorm1": {
+        "version": "1.5.9+dfsg-2",
+        "arch": "amd64"
+      },
+      "libnpth0": {
+        "version": "1.6-3",
+        "arch": "amd64"
+      },
+      "libnsl-dev": {
+        "version": "1.3.0-2",
+        "arch": "amd64"
+      },
+      "libnsl2": {
+        "version": "1.3.0-2",
+        "arch": "amd64"
+      },
+      "libnspr4": {
+        "version": "2:4.35-1",
+        "arch": "amd64"
+      },
+      "libnss3": {
+        "version": "2:3.87.1-1+deb12u1",
+        "arch": "amd64"
+      },
+      "libnuma1": {
+        "version": "2.0.16-1",
+        "arch": "amd64"
+      },
+      "libogg0": {
+        "version": "1.3.5-3",
+        "arch": "amd64"
+      },
+      "libonig5": {
+        "version": "6.9.8-1",
+        "arch": "amd64"
+      },
+      "libopenal-data": {
+        "version": "1:1.19.1-2",
+        "arch": "all"
+      },
+      "libopenal1": {
+        "version": "1:1.19.1-2",
+        "arch": "amd64"
+      },
+      "libopenjp2-7": {
+        "version": "2.5.0-2+deb12u2",
+        "arch": "amd64"
+      },
+      "libopenmpt0": {
+        "version": "0.6.9-1",
+        "arch": "amd64"
+      },
+      "libopus0": {
+        "version": "1.3.1-3",
+        "arch": "amd64"
+      },
+      "libp11-kit0": {
+        "version": "0.24.1-2",
+        "arch": "amd64"
+      },
+      "libpam-modules": {
+        "version": "1.5.2-6+deb12u1",
+        "arch": "amd64"
+      },
+      "libpam-modules-bin": {
+        "version": "1.5.2-6+deb12u1",
+        "arch": "amd64"
+      },
+      "libpam-runtime": {
+        "version": "1.5.2-6+deb12u1",
+        "arch": "all"
+      },
+      "libpam0g": {
+        "version": "1.5.2-6+deb12u1",
+        "arch": "amd64"
+      },
+      "libpango-1.0-0": {
+        "version": "1.50.12+ds-1",
+        "arch": "amd64"
+      },
+      "libpangocairo-1.0-0": {
+        "version": "1.50.12+ds-1",
+        "arch": "amd64"
+      },
+      "libpangoft2-1.0-0": {
+        "version": "1.50.12+ds-1",
+        "arch": "amd64"
+      },
+      "libpciaccess0": {
+        "version": "0.17-2",
+        "arch": "amd64"
+      },
+      "libpcre2-8-0": {
+        "version": "10.42-1",
+        "arch": "amd64"
+      },
+      "libpcsclite1": {
+        "version": "1.9.9-2",
+        "arch": "amd64"
+      },
+      "libperl5.36": {
+        "version": "5.36.0-7+deb12u3",
+        "arch": "amd64"
+      },
+      "libpgm-5.3-0": {
+        "version": "5.3.128~dfsg-2",
+        "arch": "amd64"
+      },
+      "libpixman-1-0": {
+        "version": "0.42.2-1",
+        "arch": "amd64"
+      },
+      "libplacebo208": {
+        "version": "4.208.0-3",
+        "arch": "amd64"
+      },
+      "libpng16-16": {
+        "version": "1.6.39-2",
+        "arch": "amd64"
+      },
+      "libpocketsphinx3": {
+        "version": "0.8+5prealpha+1-15",
+        "arch": "amd64"
+      },
+      "libpostproc56": {
+        "version": "7:5.1.7-0+deb12u1",
+        "arch": "amd64"
+      },
+      "libproc2-0": {
+        "version": "2:4.0.2-3",
+        "arch": "amd64"
+      },
+      "libpsl5": {
+        "version": "0.21.2-1",
+        "arch": "amd64"
+      },
+      "libpulse0": {
+        "version": "16.1+dfsg1-2+b1",
+        "arch": "amd64"
+      },
+      "libpython3-stdlib": {
+        "version": "3.11.2-1+b1",
+        "arch": "amd64"
+      },
+      "libpython3.11-minimal": {
+        "version": "3.11.2-6+deb12u6",
+        "arch": "amd64"
+      },
+      "libpython3.11-stdlib": {
+        "version": "3.11.2-6+deb12u6",
+        "arch": "amd64"
+      },
+      "libquadmath0": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "librabbitmq4": {
+        "version": "0.11.0-1+deb12u1",
+        "arch": "amd64"
+      },
+      "librav1e0": {
+        "version": "0.5.1-6",
+        "arch": "amd64"
+      },
+      "libraw1394-11": {
+        "version": "2.1.2-2",
+        "arch": "amd64"
+      },
+      "libreadline8": {
+        "version": "8.2-1.3",
+        "arch": "amd64"
+      },
+      "librhash0": {
+        "version": "1.4.3-3",
+        "arch": "amd64"
+      },
+      "librist4": {
+        "version": "0.2.7+dfsg-1",
+        "arch": "amd64"
+      },
+      "librsvg2-2": {
+        "version": "2.54.7+dfsg-1~deb12u1",
+        "arch": "amd64"
+      },
+      "librtmp1": {
+        "version": "2.4+20151223.gitfa8646d.1-2+b2",
+        "arch": "amd64"
+      },
+      "librubberband2": {
+        "version": "3.1.2+dfsg0-1",
+        "arch": "amd64"
+      },
+      "libsamplerate0": {
+        "version": "0.2.2-3",
+        "arch": "amd64"
+      },
+      "libsasl2-2": {
+        "version": "2.1.28+dfsg-10",
+        "arch": "amd64"
+      },
+      "libsasl2-modules-db": {
+        "version": "2.1.28+dfsg-10",
+        "arch": "amd64"
+      },
+      "libsdl2-2.0-0": {
+        "version": "2.26.5+dfsg-1",
+        "arch": "amd64"
+      },
+      "libseccomp2": {
+        "version": "2.5.4-1+deb12u1",
+        "arch": "amd64"
+      },
+      "libselinux1": {
+        "version": "3.4-1+b6",
+        "arch": "amd64"
+      },
+      "libsemanage-common": {
+        "version": "3.4-1",
+        "arch": "all"
+      },
+      "libsemanage2": {
+        "version": "3.4-1+b5",
+        "arch": "amd64"
+      },
+      "libsensors-config": {
+        "version": "1:3.6.0-7.1",
+        "arch": "all"
+      },
+      "libsensors5": {
+        "version": "1:3.6.0-7.1",
+        "arch": "amd64"
+      },
+      "libsepol2": {
+        "version": "3.4-2.1",
+        "arch": "amd64"
+      },
+      "libserd-0-0": {
+        "version": "0.30.16-1",
+        "arch": "amd64"
+      },
+      "libshine3": {
+        "version": "3.1.1-2",
+        "arch": "amd64"
+      },
+      "libslang2": {
+        "version": "2.3.3-3",
+        "arch": "amd64"
+      },
+      "libsm6": {
+        "version": "2:1.2.3-1",
+        "arch": "amd64"
+      },
+      "libsmartcols1": {
+        "version": "2.38.1-5+deb12u3",
+        "arch": "amd64"
+      },
+      "libsnappy1v5": {
+        "version": "1.1.9-3",
+        "arch": "amd64"
+      },
+      "libsndfile1": {
+        "version": "1.2.0-1+deb12u1",
+        "arch": "amd64"
+      },
+      "libsndio7.0": {
+        "version": "1.9.0-0.3+b2",
+        "arch": "amd64"
+      },
+      "libsodium23": {
+        "version": "1.0.18-1",
+        "arch": "amd64"
+      },
+      "libsord-0-0": {
+        "version": "0.16.14+git221008-1",
+        "arch": "amd64"
+      },
+      "libsoxr0": {
+        "version": "0.1.3-4",
+        "arch": "amd64"
+      },
+      "libspeex1": {
+        "version": "1.2.1-2",
+        "arch": "amd64"
+      },
+      "libspeexdsp1": {
+        "version": "1.2.1-1",
+        "arch": "amd64"
+      },
+      "libsphinxbase3": {
+        "version": "0.8+5prealpha+1-16",
+        "arch": "amd64"
+      },
+      "libsqlite3-0": {
+        "version": "3.40.1-2+deb12u1",
+        "arch": "amd64"
+      },
+      "libsratom-0-0": {
+        "version": "0.6.14-1",
+        "arch": "amd64"
+      },
+      "libsrt1.5-gnutls": {
+        "version": "1.5.1-1+deb12u1",
+        "arch": "amd64"
+      },
+      "libss2": {
+        "version": "1.47.0-2",
+        "arch": "amd64"
+      },
+      "libssh-gcrypt-4": {
+        "version": "0.10.6-0+deb12u1",
+        "arch": "amd64"
+      },
+      "libssh2-1": {
+        "version": "1.10.0-3+b1",
+        "arch": "amd64"
+      },
+      "libssl3": {
+        "version": "3.0.15-1~deb12u1",
+        "arch": "amd64"
+      },
+      "libstdc++-12-dev": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "libstdc++6": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "libsvtav1enc1": {
+        "version": "1.4.1+dfsg-1",
+        "arch": "amd64"
+      },
+      "libswresample4": {
+        "version": "7:5.1.7-0+deb12u1",
+        "arch": "amd64"
+      },
+      "libswscale6": {
+        "version": "7:5.1.7-0+deb12u1",
+        "arch": "amd64"
+      },
+      "libsystemd0": {
+        "version": "252.36-1~deb12u1",
+        "arch": "amd64"
+      },
+      "libtasn1-6": {
+        "version": "4.19.0-2+deb12u1",
+        "arch": "amd64"
+      },
+      "libthai-data": {
+        "version": "0.1.29-1",
+        "arch": "all"
+      },
+      "libthai0": {
+        "version": "0.1.29-1",
+        "arch": "amd64"
+      },
+      "libtheora0": {
+        "version": "1.1.1+dfsg.1-16.1+deb12u1",
+        "arch": "amd64"
+      },
+      "libtiff6": {
+        "version": "4.5.0-6+deb12u2",
+        "arch": "amd64"
+      },
+      "libtinfo6": {
+        "version": "6.4-4",
+        "arch": "amd64"
+      },
+      "libtirpc-common": {
+        "version": "1.3.3+ds-1",
+        "arch": "all"
+      },
+      "libtirpc-dev": {
+        "version": "1.3.3+ds-1",
+        "arch": "amd64"
+      },
+      "libtirpc3": {
+        "version": "1.3.3+ds-1",
+        "arch": "amd64"
+      },
+      "libtsan2": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "libtwolame0": {
+        "version": "0.4.0-2",
+        "arch": "amd64"
+      },
+      "libubsan1": {
+        "version": "12.2.0-14+deb12u1",
+        "arch": "amd64"
+      },
+      "libudev1": {
+        "version": "252.36-1~deb12u1",
+        "arch": "amd64"
+      },
+      "libudfread0": {
+        "version": "1.1.2-1",
+        "arch": "amd64"
+      },
+      "libunistring2": {
+        "version": "1.0-2",
+        "arch": "amd64"
+      },
+      "libunwind8": {
+        "version": "1.6.2-3",
+        "arch": "amd64"
+      },
+      "libusb-1.0-0": {
+        "version": "2:1.0.26-1",
+        "arch": "amd64"
+      },
+      "libutempter0": {
+        "version": "1.2.1-3",
+        "arch": "amd64"
+      },
+      "libuuid1": {
+        "version": "2.38.1-5+deb12u3",
+        "arch": "amd64"
+      },
+      "libuv1": {
+        "version": "1.44.2-1+deb12u1",
+        "arch": "amd64"
+      },
+      "libva-drm2": {
+        "version": "2.17.0-1",
+        "arch": "amd64"
+      },
+      "libva-x11-2": {
+        "version": "2.17.0-1",
+        "arch": "amd64"
+      },
+      "libva2": {
+        "version": "2.17.0-1",
+        "arch": "amd64"
+      },
+      "libvdpau1": {
+        "version": "1.5-2",
+        "arch": "amd64"
+      },
+      "libvidstab1.1": {
+        "version": "1.1.0-2+b1",
+        "arch": "amd64"
+      },
+      "libvorbis0a": {
+        "version": "1.3.7-1",
+        "arch": "amd64"
+      },
+      "libvorbisenc2": {
+        "version": "1.3.7-1",
+        "arch": "amd64"
+      },
+      "libvorbisfile3": {
+        "version": "1.3.7-1",
+        "arch": "amd64"
+      },
+      "libvpx7": {
+        "version": "1.12.0-1+deb12u4",
+        "arch": "amd64"
+      },
+      "libvulkan1": {
+        "version": "1.3.239.0-1",
+        "arch": "amd64"
+      },
+      "libwayland-client0": {
+        "version": "1.21.0-1",
+        "arch": "amd64"
+      },
+      "libwayland-cursor0": {
+        "version": "1.21.0-1",
+        "arch": "amd64"
+      },
+      "libwayland-egl1": {
+        "version": "1.21.0-1",
+        "arch": "amd64"
+      },
+      "libwayland-server0": {
+        "version": "1.21.0-1",
+        "arch": "amd64"
+      },
+      "libwebp7": {
+        "version": "1.2.4-0.2+deb12u1",
+        "arch": "amd64"
+      },
+      "libwebpmux3": {
+        "version": "1.2.4-0.2+deb12u1",
+        "arch": "amd64"
+      },
+      "libx11-6": {
+        "version": "2:1.8.4-2+deb12u2",
+        "arch": "amd64"
+      },
+      "libx11-data": {
+        "version": "2:1.8.4-2+deb12u2",
+        "arch": "all"
+      },
+      "libx11-xcb1": {
+        "version": "2:1.8.4-2+deb12u2",
+        "arch": "amd64"
+      },
+      "libx264-164": {
+        "version": "2:0.164.3095+gitbaee400-3",
+        "arch": "amd64"
+      },
+      "libx265-199": {
+        "version": "3.5-2+b1",
+        "arch": "amd64"
+      },
+      "libxau6": {
+        "version": "1:1.0.9-1",
+        "arch": "amd64"
+      },
+      "libxaw7": {
+        "version": "2:1.0.14-1",
+        "arch": "amd64"
+      },
+      "libxcb-dri2-0": {
+        "version": "1.15-1",
+        "arch": "amd64"
+      },
+      "libxcb-dri3-0": {
+        "version": "1.15-1",
+        "arch": "amd64"
+      },
+      "libxcb-glx0": {
+        "version": "1.15-1",
+        "arch": "amd64"
+      },
+      "libxcb-present0": {
+        "version": "1.15-1",
+        "arch": "amd64"
+      },
+      "libxcb-randr0": {
+        "version": "1.15-1",
+        "arch": "amd64"
+      },
+      "libxcb-render0": {
+        "version": "1.15-1",
+        "arch": "amd64"
+      },
+      "libxcb-shape0": {
+        "version": "1.15-1",
+        "arch": "amd64"
+      },
+      "libxcb-shm0": {
+        "version": "1.15-1",
+        "arch": "amd64"
+      },
+      "libxcb-sync1": {
+        "version": "1.15-1",
+        "arch": "amd64"
+      },
+      "libxcb-xfixes0": {
+        "version": "1.15-1",
+        "arch": "amd64"
+      },
+      "libxcb1": {
+        "version": "1.15-1",
+        "arch": "amd64"
+      },
+      "libxcomposite1": {
+        "version": "1:0.4.5-1",
+        "arch": "amd64"
+      },
+      "libxcursor1": {
+        "version": "1:1.2.1-1",
+        "arch": "amd64"
+      },
+      "libxdamage1": {
+        "version": "1:1.1.6-1",
+        "arch": "amd64"
+      },
+      "libxdmcp6": {
+        "version": "1:1.1.2-3",
+        "arch": "amd64"
+      },
+      "libxext6": {
+        "version": "2:1.3.4-1+b1",
+        "arch": "amd64"
+      },
+      "libxfixes3": {
+        "version": "1:6.0.0-2",
+        "arch": "amd64"
+      },
+      "libxfont2": {
+        "version": "1:2.0.6-1",
+        "arch": "amd64"
+      },
+      "libxi6": {
+        "version": "2:1.8-1+b1",
+        "arch": "amd64"
+      },
+      "libxinerama1": {
+        "version": "2:1.1.4-3",
+        "arch": "amd64"
+      },
+      "libxkbcommon0": {
+        "version": "1.5.0-1",
+        "arch": "amd64"
+      },
+      "libxkbfile1": {
+        "version": "1:1.1.0-1",
+        "arch": "amd64"
+      },
+      "libxml2": {
+        "version": "2.9.14+dfsg-1.3~deb12u4",
+        "arch": "amd64"
+      },
+      "libxmu6": {
+        "version": "2:1.1.3-3",
+        "arch": "amd64"
+      },
+      "libxpm4": {
+        "version": "1:3.5.12-1.1+deb12u1",
+        "arch": "amd64"
+      },
+      "libxrandr2": {
+        "version": "2:1.5.2-2+b1",
+        "arch": "amd64"
+      },
+      "libxrender1": {
+        "version": "1:0.9.10-1.1",
+        "arch": "amd64"
+      },
+      "libxshmfence1": {
+        "version": "1.3-1",
+        "arch": "amd64"
+      },
+      "libxss1": {
+        "version": "1:1.2.3-1",
+        "arch": "amd64"
+      },
+      "libxt6": {
+        "version": "1:1.2.1-1.1",
+        "arch": "amd64"
+      },
+      "libxtst6": {
+        "version": "2:1.2.3-1.1",
+        "arch": "amd64"
+      },
+      "libxv1": {
+        "version": "2:1.0.11-1.1",
+        "arch": "amd64"
+      },
+      "libxvidcore4": {
+        "version": "2:1.3.7-1",
+        "arch": "amd64"
+      },
+      "libxxf86vm1": {
+        "version": "1:1.1.4-1+b2",
+        "arch": "amd64"
+      },
+      "libxxhash0": {
+        "version": "0.8.1-1",
+        "arch": "amd64"
+      },
+      "libz3-4": {
+        "version": "4.8.12-3.1",
+        "arch": "amd64"
+      },
+      "libzimg2": {
+        "version": "3.0.4+ds1-1",
+        "arch": "amd64"
+      },
+      "libzmq5": {
+        "version": "4.3.4-6",
+        "arch": "amd64"
+      },
+      "libzstd1": {
+        "version": "1.5.4+dfsg2-5",
+        "arch": "amd64"
+      },
+      "libzvbi-common": {
+        "version": "0.2.41-1",
+        "arch": "all"
+      },
+      "libzvbi0": {
+        "version": "0.2.41-1",
+        "arch": "amd64"
+      },
+      "linux-libc-dev": {
+        "version": "6.1.153-1",
+        "arch": "amd64"
+      },
+      "login": {
+        "version": "1:4.13+dfsg1-1+b1",
+        "arch": "amd64"
+      },
+      "logsave": {
+        "version": "1.47.0-2",
+        "arch": "amd64"
+      },
+      "make": {
+        "version": "4.3-4.1",
+        "arch": "amd64"
+      },
+      "mawk": {
+        "version": "1.3.4.20200120-3.1",
+        "arch": "amd64"
+      },
+      "media-types": {
+        "version": "10.0.0",
+        "arch": "all"
+      },
+      "mount": {
+        "version": "2.38.1-5+deb12u3",
+        "arch": "amd64"
+      },
+      "ncurses-base": {
+        "version": "6.4-4",
+        "arch": "all"
+      },
+      "ncurses-bin": {
+        "version": "6.4-4",
+        "arch": "amd64"
+      },
+      "netbase": {
+        "version": "6.4",
+        "arch": "all"
+      },
+      "nodejs": {
+        "version": "20.19.5-1nodesource1",
+        "arch": "amd64"
+      },
+      "ocl-icd-libopencl1": {
+        "version": "2.3.1-1",
+        "arch": "amd64"
+      },
+      "openjdk-17-jdk": {
+        "version": "17.0.16+8-1~deb12u1",
+        "arch": "amd64"
+      },
+      "openjdk-17-jdk-headless": {
+        "version": "17.0.16+8-1~deb12u1",
+        "arch": "amd64"
+      },
+      "openjdk-17-jre": {
+        "version": "17.0.16+8-1~deb12u1",
+        "arch": "amd64"
+      },
+      "openjdk-17-jre-headless": {
+        "version": "17.0.16+8-1~deb12u1",
+        "arch": "amd64"
+      },
+      "openssl": {
+        "version": "3.0.15-1~deb12u1",
+        "arch": "amd64"
+      },
+      "passwd": {
+        "version": "1:4.13+dfsg1-1+b1",
+        "arch": "amd64"
+      },
+      "patch": {
+        "version": "2.7.6-7",
+        "arch": "amd64"
+      },
+      "perl": {
+        "version": "5.36.0-7+deb12u3",
+        "arch": "amd64"
+      },
+      "perl-base": {
+        "version": "5.36.0-7+deb12u3",
+        "arch": "amd64"
+      },
+      "perl-modules-5.36": {
+        "version": "5.36.0-7+deb12u3",
+        "arch": "all"
+      },
+      "pinentry-curses": {
+        "version": "1.2.1-1",
+        "arch": "amd64"
+      },
+      "procps": {
+        "version": "2:4.0.2-3",
+        "arch": "amd64"
+      },
+      "python3": {
+        "version": "3.11.2-1+b1",
+        "arch": "amd64"
+      },
+      "python3-minimal": {
+        "version": "3.11.2-1+b1",
+        "arch": "amd64"
+      },
+      "python3.11": {
+        "version": "3.11.2-6+deb12u6",
+        "arch": "amd64"
+      },
+      "python3.11-minimal": {
+        "version": "3.11.2-6+deb12u6",
+        "arch": "amd64"
+      },
+      "readline-common": {
+        "version": "8.2-1.3",
+        "arch": "all"
+      },
+      "ripgrep": {
+        "version": "13.0.0-4+b2",
+        "arch": "amd64"
+      },
+      "rpcsvc-proto": {
+        "version": "1.4.3-1",
+        "arch": "amd64"
+      },
+      "sed": {
+        "version": "4.9-1",
+        "arch": "amd64"
+      },
+      "shared-mime-info": {
+        "version": "2.2-1",
+        "arch": "amd64"
+      },
+      "sudo": {
+        "version": "1.9.13p3-1+deb12u2",
+        "arch": "amd64"
+      },
+      "sysvinit-utils": {
+        "version": "3.06-4",
+        "arch": "amd64"
+      },
+      "tar": {
+        "version": "1.34+dfsg-1.2+deb12u1",
+        "arch": "amd64"
+      },
+      "tmux": {
+        "version": "3.3a-3",
+        "arch": "amd64"
+      },
+      "tzdata": {
+        "version": "2025b-0+deb12u1",
+        "arch": "all"
+      },
+      "usr-is-merged": {
+        "version": "37~deb12u1",
+        "arch": "all"
+      },
+      "util-linux": {
+        "version": "2.38.1-5+deb12u3",
+        "arch": "amd64"
+      },
+      "util-linux-extra": {
+        "version": "2.38.1-5+deb12u3",
+        "arch": "amd64"
+      },
+      "wget": {
+        "version": "1.21.3-1+deb12u1",
+        "arch": "amd64"
+      },
+      "x11-common": {
+        "version": "1:7.7+23",
+        "arch": "all"
+      },
+      "x11-xkb-utils": {
+        "version": "7.7+7",
+        "arch": "amd64"
+      },
+      "xfonts-encodings": {
+        "version": "1:1.0.4-2.2",
+        "arch": "all"
+      },
+      "xfonts-scalable": {
+        "version": "1:1.0.3-1.3",
+        "arch": "all"
+      },
+      "xfonts-utils": {
+        "version": "1:7.7+6",
+        "arch": "amd64"
+      },
+      "xkb-data": {
+        "version": "2.35.1-1",
+        "arch": "all"
+      },
+      "xserver-common": {
+        "version": "2:21.1.7-3+deb12u10",
+        "arch": "all"
+      },
+      "xvfb": {
+        "version": "2:21.1.7-3+deb12u10",
+        "arch": "amd64"
+      },
+      "xz-utils": {
+        "version": "5.4.1-1",
+        "arch": "amd64"
+      },
+      "zlib1g": {
+        "version": "1:1.2.13.dfsg-1",
+        "arch": "amd64"
+      }
+    },
+    "root_group": "root",
+    "shells": [
+      "/bin/sh",
+      "/usr/bin/sh",
+      "/bin/bash",
+      "/usr/bin/bash",
+      "/bin/rbash",
+      "/usr/bin/rbash",
+      "/bin/dash",
+      "/usr/bin/dash",
+      "/usr/bin/tmux"
+    ],
+    "sysconf": {
+      "LINK_MAX": 127,
+      "_POSIX_LINK_MAX": 127,
+      "MAX_CANON": 255,
+      "_POSIX_MAX_CANON": 255,
+      "MAX_INPUT": 255,
+      "_POSIX_MAX_INPUT": 255,
+      "NAME_MAX": 255,
+      "_POSIX_NAME_MAX": 255,
+      "PATH_MAX": 4096,
+      "_POSIX_PATH_MAX": 4096,
+      "PIPE_BUF": 4096,
+      "_POSIX_PIPE_BUF": 4096,
+      "SOCK_MAXBUF": null,
+      "_POSIX_ASYNC_IO": null,
+      "_POSIX_CHOWN_RESTRICTED": 1,
+      "_POSIX_NO_TRUNC": 1,
+      "_POSIX_PRIO_IO": null,
+      "_POSIX_SYNC_IO": null,
+      "_POSIX_VDISABLE": 0,
+      "ARG_MAX": 2097152,
+      "ATEXIT_MAX": 2147483647,
+      "CHAR_BIT": 8,
+      "CHAR_MAX": 127,
+      "CHAR_MIN": -128,
+      "CHILD_MAX": 1024,
+      "CLK_TCK": 100,
+      "INT_MAX": 2147483647,
+      "INT_MIN": -2147483648,
+      "IOV_MAX": 1024,
+      "LOGNAME_MAX": 256,
+      "LONG_BIT": 64,
+      "MB_LEN_MAX": 16,
+      "NGROUPS_MAX": 65536,
+      "NL_ARGMAX": 4096,
+      "NL_LANGMAX": 2048,
+      "NL_MSGMAX": 2147483647,
+      "NL_NMAX": 2147483647,
+      "NL_SETMAX": 2147483647,
+      "NL_TEXTMAX": 2147483647,
+      "NSS_BUFLEN_GROUP": 1024,
+      "NSS_BUFLEN_PASSWD": 1024,
+      "NZERO": 20,
+      "OPEN_MAX": 1024,
+      "PAGESIZE": 4096,
+      "PAGE_SIZE": 4096,
+      "PASS_MAX": 8192,
+      "PTHREAD_DESTRUCTOR_ITERATIONS": 4,
+      "PTHREAD_KEYS_MAX": 1024,
+      "PTHREAD_STACK_MIN": 16384,
+      "PTHREAD_THREADS_MAX": null,
+      "SCHAR_MAX": 127,
+      "SCHAR_MIN": -128,
+      "SHRT_MAX": 32767,
+      "SHRT_MIN": -32768,
+      "SSIZE_MAX": 32767,
+      "TTY_NAME_MAX": 32,
+      "TZNAME_MAX": null,
+      "UCHAR_MAX": 255,
+      "UINT_MAX": 4294967295,
+      "UIO_MAXIOV": 1024,
+      "ULONG_MAX": 18446744073709551615,
+      "USHRT_MAX": 65535,
+      "WORD_BIT": 32,
+      "_AVPHYS_PAGES": 3154,
+      "_NPROCESSORS_CONF": 2,
+      "_NPROCESSORS_ONLN": 2,
+      "_PHYS_PAGES": 136721,
+      "_POSIX_ARG_MAX": 2097152,
+      "_POSIX_ASYNCHRONOUS_IO": 200809,
+      "_POSIX_CHILD_MAX": 1024,
+      "_POSIX_FSYNC": 200809,
+      "_POSIX_JOB_CONTROL": 1,
+      "_POSIX_MAPPED_FILES": 200809,
+      "_POSIX_MEMLOCK": 200809,
+      "_POSIX_MEMLOCK_RANGE": 200809,
+      "_POSIX_MEMORY_PROTECTION": 200809,
+      "_POSIX_MESSAGE_PASSING": 200809,
+      "_POSIX_NGROUPS_MAX": 65536,
+      "_POSIX_OPEN_MAX": 1024,
+      "_POSIX_PII": null,
+      "_POSIX_PII_INTERNET": null,
+      "_POSIX_PII_INTERNET_DGRAM": null,
+      "_POSIX_PII_INTERNET_STREAM": null,
+      "_POSIX_PII_OSI": null,
+      "_POSIX_PII_OSI_CLTS": null,
+      "_POSIX_PII_OSI_COTS": null,
+      "_POSIX_PII_OSI_M": null,
+      "_POSIX_PII_SOCKET": null,
+      "_POSIX_PII_XTI": null,
+      "_POSIX_POLL": null,
+      "_POSIX_PRIORITIZED_IO": 200809,
+      "_POSIX_PRIORITY_SCHEDULING": 200809,
+      "_POSIX_REALTIME_SIGNALS": 200809,
+      "_POSIX_SAVED_IDS": 1,
+      "_POSIX_SELECT": null,
+      "_POSIX_SEMAPHORES": 200809,
+      "_POSIX_SHARED_MEMORY_OBJECTS": 200809,
+      "_POSIX_SSIZE_MAX": 32767,
+      "_POSIX_STREAM_MAX": 16,
+      "_POSIX_SYNCHRONIZED_IO": 200809,
+      "_POSIX_THREADS": 200809,
+      "_POSIX_THREAD_ATTR_STACKADDR": 200809,
+      "_POSIX_THREAD_ATTR_STACKSIZE": 200809,
+      "_POSIX_THREAD_PRIORITY_SCHEDULING": 200809,
+      "_POSIX_THREAD_PRIO_INHERIT": 200809,
+      "_POSIX_THREAD_PRIO_PROTECT": 200809,
+      "_POSIX_THREAD_ROBUST_PRIO_INHERIT": null,
+      "_POSIX_THREAD_ROBUST_PRIO_PROTECT": null,
+      "_POSIX_THREAD_PROCESS_SHARED": 200809,
+      "_POSIX_THREAD_SAFE_FUNCTIONS": 200809,
+      "_POSIX_TIMERS": 200809,
+      "TIMER_MAX": null,
+      "_POSIX_TZNAME_MAX": null,
+      "_POSIX_VERSION": 200809,
+      "_T_IOV_MAX": null,
+      "_XOPEN_CRYPT": null,
+      "_XOPEN_ENH_I18N": 1,
+      "_XOPEN_LEGACY": 1,
+      "_XOPEN_REALTIME": 1,
+      "_XOPEN_REALTIME_THREADS": 1,
+      "_XOPEN_SHM": 1,
+      "_XOPEN_UNIX": 1,
+      "_XOPEN_VERSION": 700,
+      "_XOPEN_XCU_VERSION": 4,
+      "_XOPEN_XPG2": 1,
+      "_XOPEN_XPG3": 1,
+      "_XOPEN_XPG4": 1,
+      "BC_BASE_MAX": 99,
+      "BC_DIM_MAX": 2048,
+      "BC_SCALE_MAX": 99,
+      "BC_STRING_MAX": 1000,
+      "CHARCLASS_NAME_MAX": 2048,
+      "COLL_WEIGHTS_MAX": 255,
+      "EQUIV_CLASS_MAX": null,
+      "EXPR_NEST_MAX": 32,
+      "LINE_MAX": 2048,
+      "POSIX2_BC_BASE_MAX": 99,
+      "POSIX2_BC_DIM_MAX": 2048,
+      "POSIX2_BC_SCALE_MAX": 99,
+      "POSIX2_BC_STRING_MAX": 1000,
+      "POSIX2_CHAR_TERM": 200809,
+      "POSIX2_COLL_WEIGHTS_MAX": 255,
+      "POSIX2_C_BIND": 200809,
+      "POSIX2_C_DEV": 200809,
+      "POSIX2_C_VERSION": 200809,
+      "POSIX2_EXPR_NEST_MAX": 32,
+      "POSIX2_FORT_DEV": null,
+      "POSIX2_FORT_RUN": null,
+      "_POSIX2_LINE_MAX": 2048,
+      "POSIX2_LINE_MAX": 2048,
+      "POSIX2_LOCALEDEF": 200809,
+      "POSIX2_RE_DUP_MAX": 32767,
+      "POSIX2_SW_DEV": 200809,
+      "POSIX2_UPE": null,
+      "POSIX2_VERSION": 200809,
+      "RE_DUP_MAX": 32767,
+      "PATH": "/bin:/usr/bin",
+      "CS_PATH": "/bin:/usr/bin",
+      "LFS_CFLAGS": null,
+      "LFS_LDFLAGS": null,
+      "LFS_LIBS": null,
+      "LFS_LINTFLAGS": null,
+      "LFS64_CFLAGS": "-D_LARGEFILE64_SOURCE",
+      "LFS64_LDFLAGS": null,
+      "LFS64_LIBS": null,
+      "LFS64_LINTFLAGS": "-D_LARGEFILE64_SOURCE",
+      "_XBS5_WIDTH_RESTRICTED_ENVS": "XBS5_LP64_OFF64",
+      "XBS5_WIDTH_RESTRICTED_ENVS": "XBS5_LP64_OFF64",
+      "_XBS5_ILP32_OFF32": null,
+      "XBS5_ILP32_OFF32_CFLAGS": null,
+      "XBS5_ILP32_OFF32_LDFLAGS": null,
+      "XBS5_ILP32_OFF32_LIBS": null,
+      "XBS5_ILP32_OFF32_LINTFLAGS": null,
+      "_XBS5_ILP32_OFFBIG": null,
+      "XBS5_ILP32_OFFBIG_CFLAGS": null,
+      "XBS5_ILP32_OFFBIG_LDFLAGS": null,
+      "XBS5_ILP32_OFFBIG_LIBS": null,
+      "XBS5_ILP32_OFFBIG_LINTFLAGS": null,
+      "_XBS5_LP64_OFF64": 1,
+      "XBS5_LP64_OFF64_CFLAGS": "-m64",
+      "XBS5_LP64_OFF64_LDFLAGS": "-m64",
+      "XBS5_LP64_OFF64_LIBS": null,
+      "XBS5_LP64_OFF64_LINTFLAGS": null,
+      "_XBS5_LPBIG_OFFBIG": null,
+      "XBS5_LPBIG_OFFBIG_CFLAGS": null,
+      "XBS5_LPBIG_OFFBIG_LDFLAGS": null,
+      "XBS5_LPBIG_OFFBIG_LIBS": null,
+      "XBS5_LPBIG_OFFBIG_LINTFLAGS": null,
+      "_POSIX_V6_ILP32_OFF32": null,
+      "POSIX_V6_ILP32_OFF32_CFLAGS": null,
+      "POSIX_V6_ILP32_OFF32_LDFLAGS": null,
+      "POSIX_V6_ILP32_OFF32_LIBS": null,
+      "POSIX_V6_ILP32_OFF32_LINTFLAGS": null,
+      "_POSIX_V6_WIDTH_RESTRICTED_ENVS": "POSIX_V6_LP64_OFF64",
+      "POSIX_V6_WIDTH_RESTRICTED_ENVS": "POSIX_V6_LP64_OFF64",
+      "_POSIX_V6_ILP32_OFFBIG": null,
+      "POSIX_V6_ILP32_OFFBIG_CFLAGS": null,
+      "POSIX_V6_ILP32_OFFBIG_LDFLAGS": null,
+      "POSIX_V6_ILP32_OFFBIG_LIBS": null,
+      "POSIX_V6_ILP32_OFFBIG_LINTFLAGS": null,
+      "_POSIX_V6_LP64_OFF64": 1,
+      "POSIX_V6_LP64_OFF64_CFLAGS": "-m64",
+      "POSIX_V6_LP64_OFF64_LDFLAGS": "-m64",
+      "POSIX_V6_LP64_OFF64_LIBS": null,
+      "POSIX_V6_LP64_OFF64_LINTFLAGS": null,
+      "_POSIX_V6_LPBIG_OFFBIG": null,
+      "POSIX_V6_LPBIG_OFFBIG_CFLAGS": null,
+      "POSIX_V6_LPBIG_OFFBIG_LDFLAGS": null,
+      "POSIX_V6_LPBIG_OFFBIG_LIBS": null,
+      "POSIX_V6_LPBIG_OFFBIG_LINTFLAGS": null,
+      "_POSIX_V7_ILP32_OFF32": null,
+      "POSIX_V7_ILP32_OFF32_CFLAGS": null,
+      "POSIX_V7_ILP32_OFF32_LDFLAGS": null,
+      "POSIX_V7_ILP32_OFF32_LIBS": null,
+      "POSIX_V7_ILP32_OFF32_LINTFLAGS": null,
+      "_POSIX_V7_WIDTH_RESTRICTED_ENVS": "POSIX_V7_LP64_OFF64",
+      "POSIX_V7_WIDTH_RESTRICTED_ENVS": "POSIX_V7_LP64_OFF64",
+      "_POSIX_V7_ILP32_OFFBIG": null,
+      "POSIX_V7_ILP32_OFFBIG_CFLAGS": null,
+      "POSIX_V7_ILP32_OFFBIG_LDFLAGS": null,
+      "POSIX_V7_ILP32_OFFBIG_LIBS": null,
+      "POSIX_V7_ILP32_OFFBIG_LINTFLAGS": null,
+      "_POSIX_V7_LP64_OFF64": 1,
+      "POSIX_V7_LP64_OFF64_CFLAGS": "-m64",
+      "POSIX_V7_LP64_OFF64_LDFLAGS": "-m64",
+      "POSIX_V7_LP64_OFF64_LIBS": null,
+      "POSIX_V7_LP64_OFF64_LINTFLAGS": null,
+      "_POSIX_V7_LPBIG_OFFBIG": null,
+      "POSIX_V7_LPBIG_OFFBIG_CFLAGS": null,
+      "POSIX_V7_LPBIG_OFFBIG_LDFLAGS": null,
+      "POSIX_V7_LPBIG_OFFBIG_LIBS": null,
+      "POSIX_V7_LPBIG_OFFBIG_LINTFLAGS": null,
+      "_POSIX_ADVISORY_INFO": 200809,
+      "_POSIX_BARRIERS": 200809,
+      "_POSIX_BASE": null,
+      "_POSIX_C_LANG_SUPPORT": null,
+      "_POSIX_C_LANG_SUPPORT_R": null,
+      "_POSIX_CLOCK_SELECTION": 200809,
+      "_POSIX_CPUTIME": 200809,
+      "_POSIX_THREAD_CPUTIME": 200809,
+      "_POSIX_DEVICE_SPECIFIC": null,
+      "_POSIX_DEVICE_SPECIFIC_R": null,
+      "_POSIX_FD_MGMT": null,
+      "_POSIX_FIFO": null,
+      "_POSIX_PIPE": null,
+      "_POSIX_FILE_ATTRIBUTES": null,
+      "_POSIX_FILE_LOCKING": null,
+      "_POSIX_FILE_SYSTEM": null,
+      "_POSIX_MONOTONIC_CLOCK": 200809,
+      "_POSIX_MULTI_PROCESS": null,
+      "_POSIX_SINGLE_PROCESS": null,
+      "_POSIX_NETWORKING": null,
+      "_POSIX_READER_WRITER_LOCKS": 200809,
+      "_POSIX_SPIN_LOCKS": 200809,
+      "_POSIX_REGEXP": 1,
+      "_REGEX_VERSION": null,
+      "_POSIX_SHELL": 1,
+      "_POSIX_SIGNALS": null,
+      "_POSIX_SPAWN": 200809,
+      "_POSIX_SPORADIC_SERVER": null,
+      "_POSIX_THREAD_SPORADIC_SERVER": null,
+      "_POSIX_SYSTEM_DATABASE": null,
+      "_POSIX_SYSTEM_DATABASE_R": null,
+      "_POSIX_TIMEOUTS": 200809,
+      "_POSIX_TYPED_MEMORY_OBJECTS": null,
+      "_POSIX_USER_GROUPS": null,
+      "_POSIX_USER_GROUPS_R": null,
+      "POSIX2_PBS": null,
+      "POSIX2_PBS_ACCOUNTING": null,
+      "POSIX2_PBS_LOCATE": null,
+      "POSIX2_PBS_TRACK": null,
+      "POSIX2_PBS_MESSAGE": null,
+      "SYMLOOP_MAX": null,
+      "STREAM_MAX": 16,
+      "AIO_LISTIO_MAX": null,
+      "AIO_MAX": null,
+      "AIO_PRIO_DELTA_MAX": 20,
+      "DELAYTIMER_MAX": 2147483647,
+      "HOST_NAME_MAX": 64,
+      "LOGIN_NAME_MAX": 256,
+      "MQ_OPEN_MAX": null,
+      "MQ_PRIO_MAX": 32768,
+      "_POSIX_DEVICE_IO": null,
+      "_POSIX_TRACE": null,
+      "_POSIX_TRACE_EVENT_FILTER": null,
+      "_POSIX_TRACE_INHERIT": null,
+      "_POSIX_TRACE_LOG": null,
+      "RTSIG_MAX": 32,
+      "SEM_NSEMS_MAX": null,
+      "SEM_VALUE_MAX": 2147483647,
+      "SIGQUEUE_MAX": 564,
+      "FILESIZEBITS": 32,
+      "POSIX_ALLOC_SIZE_MIN": 4096,
+      "POSIX_REC_INCR_XFER_SIZE": null,
+      "POSIX_REC_MAX_XFER_SIZE": null,
+      "POSIX_REC_MIN_XFER_SIZE": 4096,
+      "POSIX_REC_XFER_ALIGN": 4096,
+      "SYMLINK_MAX": null,
+      "GNU_LIBC_VERSION": "glibc 2.36",
+      "GNU_LIBPTHREAD_VERSION": "NPTL 2.36",
+      "POSIX2_SYMLINKS": 1,
+      "LEVEL1_ICACHE_SIZE": 32768,
+      "LEVEL1_ICACHE_ASSOC": null,
+      "LEVEL1_ICACHE_LINESIZE": 64,
+      "LEVEL1_DCACHE_SIZE": 32768,
+      "LEVEL1_DCACHE_ASSOC": 8,
+      "LEVEL1_DCACHE_LINESIZE": 64,
+      "LEVEL2_CACHE_SIZE": 1048576,
+      "LEVEL2_CACHE_ASSOC": 16,
+      "LEVEL2_CACHE_LINESIZE": 64,
+      "LEVEL3_CACHE_SIZE": 37486592,
+      "LEVEL3_CACHE_ASSOC": 11,
+      "LEVEL3_CACHE_LINESIZE": 64,
+      "LEVEL4_CACHE_SIZE": null,
+      "LEVEL4_CACHE_ASSOC": null,
+      "LEVEL4_CACHE_LINESIZE": null,
+      "IPV6": 200809,
+      "RAW_SOCKETS": 200809,
+      "_POSIX_IPV6": 200809,
+      "_POSIX_RAW_SOCKETS": 200809
+    },
+    "time": {
+      "timezone": "UTC"
+    },
+    "chef_guid": "499e5399-8c97-41d1-b69c-d37ab0864344",
+    "name": "c-6908f087-0160e5df-98144f40a667",
+    "chef_environment": "_default",
+    "recipes": [
+      "myconfig",
+      "myconfig::default"
+    ],
+    "expanded_run_list": [
+      "myconfig::default"
+    ],
+    "roles": [
+
+    ],
+    "cookbooks": {
+      "myconfig": {
+        "version": "0.0.0"
+      }
+    }
+  },
+  "run_list": [
+    "recipe[myconfig::default]"
+  ]
+}
