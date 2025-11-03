@@ -1,8 +1,5 @@
-```
-# Puppet related
-**/modules/
-**/spec/fixtures/modules/
-**/pkg/
-**/vendor/
-.r10k*
+(api-response-type.ts is a source code file, so no .gitignore rules needed)
+
+```ts
+
 ```
