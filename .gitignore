@@ -1,5 +1,41 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Dependencies
+__pycache__/
+*.pyc
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+# Environment
+.env
+.env.local
+*.env.*
+# Coverage
+coverage/
+htmlcov/
+.coverage
+# Distribution
+dist/
+build/
+target/
+# Virtual environments
+venv/
+.venv/
+# Python
+.pytest_cache/
+.mypy_cache/
+# Node
+node_modules/
+# Gradle
+.gradle/
+# System files
+.DS_Store
+Thumbs.db
 ```
