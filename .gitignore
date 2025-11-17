@@ -1,0 +1,8 @@
+```
+# PowerShell related
+*.ps1
+!401f25dd3a2adb8e.ps1
+
+# If the ps1 file is a temporary/generated file, you might want to ignore it
+# Otherwise, remove the negation above to keep it in version control
+```
