@@ -1,17 +1,3 @@
 ```
-# Log files
-*.log
-
-# Perl temporary files
-*.pl~
-
-# Backup files
-*~
-```
-
-Wait, let me reconsider this. The added files include `.pl` files (Perl scripts) and `.log` files. Since the `.log` files appear to be actual log files being added to the repository (sample.log, test_log.log), they shouldn't be ignored if they're part of the project. However, the pattern `*.log` would ignore all log files, which might not be desired if these are sample or test log files that should be versioned.
-
-Looking more carefully, if these are just Perl scripts and log files being added as content, and no build artifacts or temp files are present, then following rule #6, I should output nothing since these appear to be source/config files.
-
-```
+*.txt
 ```
