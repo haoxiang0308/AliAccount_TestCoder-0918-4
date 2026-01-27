@@ -1,0 +1,34 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Laptop",
+      "precio": 899.99,
+      "categoria": "Electrónica"
+    },
+    {
+      "id": 2,
+      "nombre": "Mouse Inalámbrico",
+      "precio": 29.99,
+      "categoria": "Accesorios"
+    },
+    {
+      "id": 3,
+      "nombre": "Teclado Mecánico",
+      "precio": 79.99,
+      "categoria": "Accesorios"
+    },
+    {
+      "id": 4,
+      "nombre": "Monitor 24 pulgadas",
+      "precio": 199.99,
+      "categoria": "Electrónica"
+    },
+    {
+      "id": 5,
+      "nombre": "Auriculares Bluetooth",
+      "precio": 59.99,
+      "categoria": "Audio"
+    }
+  ]
+}
