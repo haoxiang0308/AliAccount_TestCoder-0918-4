@@ -1,8 +1,1 @@
-```
-# Configuration files
-*.yaml
-*.yml
-
-# Original rules preserved
-*.log
-```
+*.class
