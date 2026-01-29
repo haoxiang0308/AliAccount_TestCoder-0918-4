@@ -1,5 +1,8 @@
 ```
-*.o
-*.obj
-*.ali
+# Configuration files
+*.yaml
+*.yml
+
+# Original rules preserved
+*.log
 ```
