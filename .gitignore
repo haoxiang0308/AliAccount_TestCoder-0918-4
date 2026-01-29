@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for this change list. The only file added is FilteredListComponent.vue, which is a source code file and should not be ignored.
+```
+# Service worker or temporary service files
+*-service.ts
+```
