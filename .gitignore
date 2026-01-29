@@ -1,4 +1,26 @@
-```
-# VBA specific
-*.vba
-```
+# Configuration and state files
+*.tfstate
+*.tfvars
+.terraform/
+terraform.tfstate.backup
+*.backup
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
