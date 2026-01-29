@@ -1,14 +1,7 @@
-```
+```bash
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.o
-*.obj
-
-# Dependencies
-.venv/
-venv/
-node_modules/
 
 # Logs and temp files
 *.log
@@ -24,25 +17,17 @@ node_modules/
 .vscode/
 .idea/
 
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Testing
-.coverage
-coverage/
-htmlcov/
-.pytest_cache/
-.mypy_cache/
+# OS generated files
+.DS_Store
+Thumbs.db
 
-# Distribution / packaging
+# Build directories
 dist/
 build/
-*.egg
-*.egg-info/
-*.whl
+target/
 ```
