@@ -1,12 +1,6 @@
 ```
-# VBA specific
-*.vba~
-
-# Editor/IDE files
-*.swp
-*.swo
+# Compiled files
+*.class
+# Temp files
 *.tmp
-
-# Logs
-*.log
 ```
