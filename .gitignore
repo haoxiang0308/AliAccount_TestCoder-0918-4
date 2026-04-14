@@ -1,21 +1,25 @@
-# Configuration and state files
-*.tfstate
-*.tfvars
-.terraform/
-terraform.tfstate.backup
-*.backup
+# Erlang specific
+*.beam
+*.app
+*.app.src
+ebin/
+deps/
 
-# Logs and temporary files
+# Dependencies
+rebar3/
+_build/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
@@ -24,3 +28,5 @@ terraform.tfstate.backup
 # OS generated files
 .DS_Store
 Thumbs.db
+eh_stable_*
+erl_crash.dump
