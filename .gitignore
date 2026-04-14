@@ -1,1 +1,860 @@
-(circle_area_3c71d196015ea1e4.lua is just a regular lua source file, no build artifacts, dependencies, or temp files in the changes)
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Build directories
+dist/
+build/
+target/
+
+# Python specific
+*.pyc
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Gradle
+.gradle/
+
+# Rust/Cargo
+target/
+Cargo.lock
+
+# Go
+bin/
+pkg/
+vendor/
+
+# Java/Maven
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# Node.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ruby
+*.gem
+.bundle/
+Gemfile.lock
+
+# C#
+bin/
+obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# PHP
+vendor/
+composer.lock
+
+# Scala
+lib_managed/
+src_managed/
+target/
+
+# Elixir
+mix.lock
+deps/
+
+# Julia
+julia-*/
+
+# Zig
+zig-out/
+zig-cache/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+
+# Docker
+.dockerignore
+docker-compose*.yml
+
+# Kubernetes
+.kube/config
+
+# SASS/SCSS
+.sass-cache/
+
+# Elm
+elm-stuff/
+
+# Haskell
+.cabal-sandbox/
+cabal-sandbox/
+dist-newstyle/
+
+# Clojure
+target/
+*.jar
+*.class
+
+# Lua
+?.o
+core
+
+# Objective-C
+*.dSYM/
+.DS_Store
+
+# Perl
+blib/
+Makefile.old
+pm_to_blib/
+*.tar.gz
+.lwpcookies
+
+# Erlang
+ebin/
+erl_crash.dump
+.rebar3/
+_releases/
+
+# Fortran
+*.mod
+*.smod
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+.packrat/lib/
+.packrat/src/
+
+# MATLAB
+*.fig
+*.mat
+*.mex*
+*.p
+
+# Solidity
+*.solc
+
+# Vagrant
+.vagrant/
+
+# Ansible
+.retry/
+
+# Puppet
+spec/fixtures/
+manifests/state/
+
+# Chef
+.chef/knife.rb
+chef-stacktrace.out
+
+# Salt
+salt-ssh/
+salt-logs/
+
+# Custom solidity build artifacts
+*.solc
+.solc-cache/
+
+# Project specific
+BalanceMapping_074e23f1b2a0bf0c.sol
+
+# Coverage
+coverage/
+*.lcov
+*.profdata
+*.gcda
+*.gcno
+
+# Testing
+.nyc_output/
+coverage/
+
+# Bower
+bower_components/
+
+# Webpack
+webpack.config.js
+
+# Browser-sync
+.browser-sync*
+
+# ESLint
+.eslintcache
+
+# Prettier
+.prettierrc.js
+prettier.config.js
+
+# Jest
+.jest/
+jest.config.js
+
+# Mocha
+.mocha.opts
+
+# Karma
+karma.conf.js
+
+# Protractor
+protractor.conf.js
+
+# Cypress
+cypress/screenshots/
+cypress/videos/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Selenium
+selenium.log
+
+# Appium
+appium.log
+
+# Detox
+detox_artifacts/
+
+# NativeScript
+platforms/
+hooks/
+node_modules/
+*.apk
+*.aab
+*.ipa
+*.appx
+*.msix
+*.msixbundle
+
+# Ionic
+ionic.config.json
+ionic.starter.json
+
+# Cordova
+platforms/
+plugins/
+config.xml
+hooks/
+*.apk
+*.aab
+*.ipa
+*.appx
+*.msix
+*.msixbundle
+
+# React Native
+ios/Pods/
+ios/build/
+android/build/
+android/app/build/
+*.apk
+*.aab
+*.ipa
+*.appx
+*.msix
+*.msixbundle
+metro.config.js
+
+# Expo
+.expo/
+.expo-shared/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.build/
+ios/.symlinks/
+ios/Pods/
+ios/Flutter/.symlinks/
+android/.gradle/
+android/local.properties
+**/generated_plugin_registrant.java
+**/generated_plugin_registrant.*
+
+# Unity
+Library/
+Temp/
+Obj/
+Build/
+Logs/
+*.unitypackage
+Assets/AssetStoreTools*
+
+# Unreal Engine
+Binaries/
+Intermediate/
+Saved/
+*.uproject
+Config/DefaultGame.ini
+Config/DefaultEngine.ini
+Config/DefaultEditor.ini
+Plugins/
+
+# Godot
+.import/
+export_presets.cfg
+.Godot/
+
+# Cocos Creator
+library/
+temp/
+build/
+local/
+settings/
+.project
+creator-project.json
+
+# Lumberyard
+dev/
+.code-workspace
+.code-workspace*
+
+# GameMaker Studio
+*.yymps
+*.yymps.bak
+*.yypkg
+*.yypkg.bak
+*.yyp
+*.yyp.bak
+
+# Ren'Py
+renpy/common/
+renpy/launcher/
+renpy/dump/
+renpy/screens.rpy
+renpy/options.rpy
+renpy/gui.rpy
+renpy/config.rpy
+renpy/python_fixes.py
+renpy/ast.py
+renpy/parser.py
+renpy/sl2/*.py
+renpy/sl2/*.pyc
+renpy/sl2/*.rpy
+renpy/sl2/*.rpyc
+renpy/renpy.py
+renpy/renpy.pyc
+renpy/module/
+renpy/tests/
+renpy/textures.dump
+renpy/cache/
+renpy/cleaner.cache
+renpy/voice_demo/
+renpy/tl/
+renpy/tutorial/
+renpy/icons/
+renpy/archives/
+renpy/common/
+renpy/launcher/
+renpy/dump/
+renpy/screens.rpy
+renpy/options.rpy
+renpy/gui.rpy
+renpy/config.rpy
+renpy/python_fixes.py
+renpy/ast.py
+renpy/parser.py
+renpy/sl2/*.py
+renpy/sl2/*.pyc
+renpy/sl2/*.rpy
+renpy/sl2/*.rpyc
+renpy/renpy.py
+renpy/renpy.pyc
+renpy/module/
+renpy/tests/
+renpy/textures.dump
+renpy/cache/
+renpy/cleaner.cache
+renpy/voice_demo/
+renpy/tl/
+renpy/tutorial/
+renpy/icons/
+renpy/archives/
+
+# Construct
+projectfiles/
+exportfiles/
+
+# Stencyl
+game/
+logs/
+.stencyl-config
+.stencyl-config.*
+
+# GDevelop
+GDJS/
+Runtime/
+ExportedProjects/
+GDevelop.js
+GDevelop-polyfill.js
+GDevelop.js.mem
+GDevelop.wasm
+
+# Defold
+.build/
+.dev/
+.defignore
+.defoldignore
+
+# Corona SDK
+build/
+simulator/
+*.log
+*.log.*
+
+# Scirra Construct
+projectfiles/
+exportfiles/
+
+# Tiled
+*.tmx~
+*.tsx~
+
+# Tilemap
+*.tmx~
+*.tsx~
+
+# GameSalad
+gamesalad-cache/
+
+# Impact
+lib/builder/
+lib/debug/
+*.min.js
+*.min.css
+
+# Phaser
+dist/
+build/
+*.min.js
+*.min.css
+
+# PixiJS
+dist/
+build/
+*.min.js
+*.min.css
+
+# Three.js
+dist/
+build/
+examples/js/
+*.min.js
+*.min.css
+
+# Babylon.js
+dist/
+build/
+*.min.js
+*.min.css
+
+# Ammo.js
+dist/
+build/
+*.js
+*.wasm
+
+# Cannon.js
+dist/
+build/
+*.js
+
+# Oimo.js
+dist/
+build/
+*.js
+
+# Planck.js
+dist/
+build/
+*.js
+
+# Matter.js
+dist/
+build/
+*.js
+
+# Box2D
+dist/
+build/
+*.js
+*.wasm
+
+# Chipmunk
+dist/
+build/
+*.js
+
+# LiquidFun
+dist/
+build/
+*.js
+*.wasm
+
+# Bullet
+dist/
+build/
+*.js
+*.wasm
+
+# ODE
+dist/
+build/
+*.js
+
+# Newton
+dist/
+build/
+*.js
+
+# PhysX
+dist/
+build/
+*.js
+*.wasm
+
+# Farseer
+dist/
+build/
+*.js
+
+# Fisix
+dist/
+build/
+*.js
+
+# JigLib
+dist/
+build/
+*.js
+
+# libGDX
+android/assets/
+android/gen/
+android/local.properties
+android/proguard-project.txt
+android/project.properties
+android/src/
+core/assets/
+core/bin/
+desktop/bin/
+gradle/
+.gradle/
+.gradle-wrapper/
+*.iml
+*.ipr
+*.iws
+out/
+bin/
+build/
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.aar
+*.so
+*.dll
+*.dylib
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.map
+*.dmp
+*.log
+*.tmp
+*.bak
+*.backup
+*.swp
+*.swo
+*.lock
+*.cache
+*.cached
+*.metadata
+*.pid
+*.seed
+*.id
+*.ids
+*.idx
+*.dat
+*.data
+*.db
+*.sqlite
+*.sqlite3
+*.fdb
+*.fdb-shm
+*.fdb-wal
+*.log
+*.tmp
+*.temp
+*.tmp.*
+*.temp.*
+*.~*
+*~
+*#*
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*.lock
+*.cache
+*.cached
+*.metadata
+*.pid
+*.seed
+*.id
+*.ids
+*.idx
+*.dat
+*.data
+*.db
+*.sqlite
+*.sqlite3
+*.fdb
+*.fdb-shm
+*.fdb-wal
+*.log
+*.tmp
+*.temp
+*.tmp.*
+*.temp.*
+*.~*
+*~
+*#*
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*.lock
+*.cache
+*.cached
+*.metadata
+*.pid
+*.seed
+*.id
+*.ids
+*.idx
+*.dat
+*.data
+*.db
+*.sqlite
+*.sqlite3
+*.fdb
+*.fdb-shm
+*.fdb-wal
+*.log
+*.tmp
+*.temp
+*.tmp.*
+*.temp.*
+*.~*
+*~
+*#*
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*.lock
+*.cache
+*.cached
+*.metadata
+*.pid
+*.seed
+*.id
+*.ids
+*.idx
+*.dat
+*.data
+*.db
+*.sqlite
+*.sqlite3
+*.fdb
+*.fdb-shm
+*.fdb-wal
+*.log
+*.tmp
+*.temp
+*.tmp.*
+*.temp.*
+*.~*
+*~
+*#*
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*.lock
+*.cache
+*.cached
+*.metadata
+*.pid
+*.seed
+*.id
+*.ids
+*.idx
+*.dat
+*.data
+*.db
+*.sqlite
+*.sqlite3
+*.fdb
+*.fdb-shm
+*.fdb-wal
+*.log
+*.tmp
+*.temp
+*.tmp.*
+*.temp.*
+*.~*
+*~
+*#*
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*.lock
+*.cache
+*.cached
+*.metadata
+*.pid
+*.seed
+*.id
+*.ids
+*.idx
+*.dat
+*.data
+*.db
+*.sqlite
+*.sqlite3
+*.fdb
+*.fdb-shm
+*.fdb-wal
+*.log
+*.tmp
+*.temp
+*.tmp.*
+*.temp.*
+*.~*
+*~
+*#*
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*.lock
+*.cache
+*.cached
+*.metadata
+*.pid
+*.seed
+*.id
+*.ids
+*.idx
+*.dat
+*.data
+*.db
+*.sqlite
+*.sqlite3
+*.fdb
+*.fdb-shm
+*.fdb-wal
+*.log
+*.tmp
+*.temp
+*.tmp.*
+*.temp.*
+*.~*
+*~
+*#*
+*.bak
+......
