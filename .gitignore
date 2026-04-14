@@ -1,27 +1,2 @@
-# Ruby related
-*.gem
-*.rbc
-coverage/
-InstalledFiles
-pkg/
-spec/reports/
-test/tmp/
-test/version_tmp/
-tmp/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Dependencies
-vendor/bundle/
-.bundle/
-
-# Logs
-*.log
-*.tmp
-
-# System
-.DS_Store
-Thumbs.db
+*.yml
+*.yaml
