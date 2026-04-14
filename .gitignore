@@ -1,24 +1,31 @@
 ```
 # Compiled and build artifacts
 *.beam
-*.o
-*.obj
+*.ez
+ebin/
+_build/
 
 # Dependencies
-ebin/
 deps/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+node_modules/
+*.lock
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Test files
+.coverage
+cover/
 ```
