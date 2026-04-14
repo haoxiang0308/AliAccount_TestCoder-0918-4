@@ -1,5 +1,4 @@
 ```
-*.o
-*.obj
-*.ali
+# Compiled files
+*.class
 ```
